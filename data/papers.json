@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.pdf",
+    "pages": 31,
+    "sha256": "50d9436ee1d526622625584790b538e672c25bd1e030382470738d0e28291264",
+    "subjects": [],
+    "year": 2025,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Different language course.",
+    "extraction": {
+      "OCR": 31
+    },
+    "pageTextDigest": "ed3ae7cb5ad4a35e2e5b9f63209027e8c95e3fcd7e7670a88b4d23da87a5f139"
+  },
+  {
+    "id": "english-ar-axr-07-sle-set-c-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.pdf",
+    "pages": 7,
+    "sha256": "651270589f3c08d7a10e2523f75c278d43032311c0c80a351f7606b173410664",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 32,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "716c554bc6fe723c0fa0563328416646f22b08e67f04eff621e0253f5b1fb989"
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-a-2026.pdf",
+    "pages": 8,
+    "sha256": "947e36b60ed5f367c050cc56aeba8a1f8b9bc148bba9a999e10c06f1dc84ff90",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 4,
+    "extraction": {
+      "OCR": 8
+    },
+    "pageTextDigest": "44b5c8290963cc1615470bc00930ab1c94b0fd62cc8dde533e952419b98089ed"
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-b-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-b-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-b-2026.pdf",
+    "pages": 7,
+    "sha256": "0465f927b948336d7871afa9bead02f493abb1a1f3ccfa8657a335af0cf9f12d",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "2725d3b9807d4e831926b0aa4e33f3edc325b0885cdac8215ab48a9dadddd1d9"
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-c-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-c-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-07-set-c-2026.pdf",
+    "pages": 8,
+    "sha256": "6dc6085f940be6685a97ad4d3211b4e07029be57b8aa3268bb274f29dfc3011e",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 5,
+    "extraction": {
+      "OCR": 8
+    },
+    "pageTextDigest": "f5a11831cef0112b79d6de1c4f5faceaf56d1e7818836de5d0448ba966036982"
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-a-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.pdf",
+    "pages": 6,
+    "sha256": "e519553e2b0407c81db6690aa4258fd609cf501de44be4af604682ca96b90ab4",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 26,
+    "extraction": {
+      "OCR": 6
+    },
+    "pageTextDigest": "a5d1da7528a0ed3b363d5d7c6042389b455a74a50c8ec0950609d54159b2a4dc"
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-c-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-c-2025.pdf",
+    "pages": 6,
+    "sha256": "65be0e0be550a761d6a5bfd29e7b86d973bc6e790e974c1916e24021e387657d",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 6
+    },
+    "pageTextDigest": "493abadf61b2d877cb0562131d2490bb0ceb2ae055956c1b5a9cdb074345d114"
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.pdf",
+    "pages": 6,
+    "sha256": "705142362972698ce4ead5d80abdaebeaf77f737c10708506290da3e84b30f59",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 6
+    },
+    "pageTextDigest": "8435be0715a1549c6ac75cb84c3e57eda0296bc6b5f43130e3389eec22078b8f"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-a-2026.pdf",
+    "pages": 21,
+    "sha256": "da8171c2313a9c19cc551342e4d26d285138907fa5ba4f86c04746538e6bae2f",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 13,
+    "extraction": {
+      "OCR": 21
+    },
+    "pageTextDigest": "f86768bf0cee47f3f8f35ea304bc37bed0042878f6491043c15b1c3fa0689c63"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-c-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-c-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-c-2026.pdf",
+    "pages": 21,
+    "sha256": "2f3127b4d915995a0df56579c9160b29b2fd88e490b50cbd00c80601862ae6c8",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 21
+    },
+    "pageTextDigest": "bf5e60f94b5be4c8127ff96a2f7e78b859d2f6d069895ac13d5ae0b639d1064c"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-d-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-d-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-general-science-gsc-part-1-ar-axr-15-set-d-2026.pdf",
+    "pages": 21,
+    "sha256": "165804e709b4c47bdf7895d0a4c0e01c2ba9d05fe862b04483bb12073284b217",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 21
+    },
+    "pageTextDigest": "3e229ac948b9aaa383440b5db345f074747f84f4c1bc1bd0dae11d35b98bf91d"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-geography-social-science-part-1-ar-17-set-d-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-geography-social-science-part-1-ar-17-set-d-2026.pdf",
+    "pages": 7,
+    "sha256": "9d25bf2a5069fa699524a0de1665e21b9e81f3bce10053bfa6dbc9b0c2d5f255",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "359740b5ab1cbb16398910ac971ecb37693c71c5849e3a085a709d4d21fe027a"
+  },
+  {
+    "id": "half-yearly-mathematics-set-1-141125-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-mathematics-set-1-141125-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-mathematics-set-1-141125-2026.pdf",
+    "pages": 4,
+    "sha256": "484bbe219f2e6884cc9af5dfb489b70129143b79e8a532245f276a66634bcebf",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2026,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Half-yearly examination printed on the cover.",
+    "extraction": {
+      "OCR": 4
+    },
+    "pageTextDigest": "1a2801bad0074b188a4a8531f2633989328ae07ba517fa4b92d3e2e04c5961d8"
+  },
+  {
+    "id": "half-yearly-social-science-set-1-141125-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-social-science-set-1-141125-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-social-science-set-1-141125-2026.pdf",
+    "pages": 7,
+    "sha256": "53986819a2e5abad9a7b4f7034ca1c36107b530b0eb724c354d715dfd5e78efa",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2026,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Half-yearly examination printed on the cover.",
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "509ddb4821688c74a74c1f78d015eecadfa39d0d8a882137ebf5d36de1ad98a9"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.pdf",
+    "pages": 5,
+    "sha256": "ceb56d8c479d30ec3e0bd6fd448a686793ecdac08d95e3dcf52d871f7c04974f",
+    "subjects": [
+      "TLH"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 9,
+    "extraction": {
+      "OCR": 5
+    },
+    "pageTextDigest": "5d8422bebd191b8191aab0f65899137cc9dbc0af76da7ff0c3604733ee7ce63a"
+  },
+  {
+    "id": "hindi-sanskrit-ar-axr-10-11-set-a-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.pdf",
+    "pages": 15,
+    "sha256": "2b5f9ac8a375739ddf7315d2d4b76ffc6449df084801011518e56beee6adc8cc",
+    "subjects": [
+      "TLH",
+      "TLS"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 6,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "e4d0499c34f08cbe8541bc4212f04f7b083a76d8147e9be97ace2262973dd988"
+  },
+  {
+    "id": "hindi-sanskrit-ar-axr-10-11-set-b-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-b-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-b-2026.pdf",
+    "pages": 15,
+    "sha256": "63fe654011d63aafca10a008f519597a5c245068559287428deffe42469da19f",
+    "subjects": [
+      "TLH",
+      "TLS"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 10,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "f0cd4b104fc01a9b364bda25748a4f312fdad1cc095cc71522ef04412c51c90e"
+  },
+  {
+    "id": "hindi-sanskrit-tl-ar-10-and-11-set-b-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-tl-ar-10-and-11-set-b-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-tl-ar-10-and-11-set-b-2025.pdf",
+    "pages": 19,
+    "sha256": "5918ef6db456b2a47ba7ff60196b139c65f74e0c7ff997806cddb4076c3174a2",
+    "subjects": [
+      "TLH",
+      "TLS"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "II",
+    "set": "B",
+    "reviewedItems": 3,
+    "extraction": {
+      "OCR": 19
+    },
+    "pageTextDigest": "97803b5509e3a1cf6a6d68132a93a840bd163ab05fe16b651da37a2cb996edec"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-history-social-science-part-1-ar-17-set-d-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-history-social-science-part-1-ar-17-set-d-2026.pdf",
+    "pages": 8,
+    "sha256": "5e2a4a9aa945adaae39579f37b146eb49c379093d6c7857ca5cd0fe1ed144f39",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 8
+    },
+    "pageTextDigest": "0d86d18b17bb9435b93b9263a7ab3e3f821ce68d504d0dacdb0a2ba701f78e58"
+  },
+  {
+    "id": "hy-social-science-004-set-a-140424-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-hy-social-science-004-set-a-140424-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-hy-social-science-004-set-a-140424-2023.pdf",
+    "pages": 4,
+    "sha256": "f8b7a31ed7f440b1f4273f7b1ed1303e7f13ce62feeba0ced3c6abf4661014f0",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2023,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Half-yearly examination printed on the cover.",
+    "extraction": {
+      "OCR": 4
+    },
+    "pageTextDigest": "72afd301253e856638c7070250fe12d06edad3def2ab01994d18b2a0047a8609"
+  },
+  {
+    "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.pdf",
+    "pages": 10,
+    "sha256": "ea7dd716a821e5a9a6bdb6ae601ff03984367404ddc611e6344d230091599334",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 10
+    },
+    "pageTextDigest": "a89c9c8a4f8e8157e57e9ead560ab2c58df6b73561ddf526e36be772c7e10cc1"
+  },
+  {
+    "id": "mathematics-ar-axr-15-mth-set-d-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.pdf",
+    "pages": 15,
+    "sha256": "842a40e585bec6ed79ad20381b83aea674147db23c1a72f2201e68deba152170",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 3,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "c9d43082db01101182059f02204ea75e10e47a6fc40650333b3c4088b7369e13"
+  },
+  {
+    "id": "mathematics-code-ar-axr-15-2019",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-code-ar-axr-15-2019.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-code-ar-axr-15-2019.pdf",
+    "pages": 14,
+    "sha256": "a264a0897f3134cfd34c52f669f51a0ba229e8466668d713e9c18509aa21a9a9",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2019,
+    "exam": "annual",
+    "status": "unconfirmed",
+    "note": "Publisher-labelled excerpt or worked solutions. An original annual header with this year was not established.",
+    "extraction": {
+      "embedded text": 14
+    },
+    "pageTextDigest": "d568b7f82ecadbc0b3c3fd9c89173ad789c5f1c62365c4698a09469f2397fd78"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-a-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.pdf",
+    "pages": 15,
+    "sha256": "1d91cf0e82eb252557343afb8f5dfb0a63c4febee51e3e0ea0cf69e5beb5e74d",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "6ea296fc564094f48747ec3fab708b0c35fa65ef6cf14c6115390a912a3da37e"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-b-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.pdf",
+    "pages": 15,
+    "sha256": "2d5919d739adea0010ccb79c46c0a029786501c9dc69e5b2e7d64c180014d427",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "527b45a0bf3108b687b5ca2d5fc7b6886932820b55f8cdf87eb2b3c9a6bd246c"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-c-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.pdf",
+    "pages": 15,
+    "sha256": "f9b1876e63afb29a89a7a5655d4243a656438a75822c68c51a4606789458de89",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "498e9570d1dadf87e7bafe5878b8e05d41f9585f9d14266f9b9313ec573cc7ad"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2023.pdf",
+    "pages": 13,
+    "sha256": "25fae826a535c2bc1651fc57709e99af3eabe27dda17e7884946f34db934e88a",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2023,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 13
+    },
+    "pageTextDigest": "b69e9fc57715f1354686e6f3dda014c5880432670494c2e172833e00cda4b748"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.pdf",
+    "pages": 15,
+    "sha256": "b20f016bc0b5186c13efb947f11abd4ffcaebe701e3f817d9026a5e74a4bf669",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "40c760880aaabcc3ad3e2fdb8dda092f6ad0065741c3c15b98d43e75b6eddc86"
+  },
+  {
+    "id": "mathematics-mth-part-1-ar-15-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-15-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-15-set-a-2026.pdf",
+    "pages": 15,
+    "sha256": "6b8c2c8c7b307c2d4caceab276fb5c4028985cf5c76eb68d07a6768ef055da9d",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "ffbd46b0cc3ed820793b0d52a031d3b2c03f9a0ff636f259636e0d593ee3c8a1"
+  },
+  {
+    "id": "mathematics-mth-part-1-ar-axr-16-set-b-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.pdf",
+    "pages": 22,
+    "sha256": "d927313568f96fc3e3e14d5880f4adba0a61c331e190b7d403542445191f35c2",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 2,
+    "extraction": {
+      "OCR": 22
+    },
+    "pageTextDigest": "003bbd16d5cf36e499c48710bf888225fa1062ac12963dcb800eaacbd60bf5ba"
+  },
+  {
+    "id": "mathematics-mth-part-2-ar-15-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.pdf",
+    "pages": 12,
+    "sha256": "be0c675a6226215e20a1ca2e41384615548066ea16aed7861ffb898df4b89043",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "II",
+    "set": "A",
+    "reviewedItems": 22,
+    "extraction": {
+      "OCR": 12
+    },
+    "pageTextDigest": "d247ad55eeb6f3d3f7ac1c4da3bc89918cf6374667a7b54492c85661a702ddcc"
+  },
+  {
+    "id": "odia-14-2019",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-14-2019.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-14-2019.pdf",
+    "pages": 7,
+    "sha256": "55e8e8f85d299d8c7ced99f8216d594d0d0906c3a41a6ab396024cef53853919",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2019,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Series JMS, code 14. No BSE Odisha annual HSC header.",
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "6f5bebba765278595749e462ff89342ccfa3acc0e1a1174c2f134e49f01fa4f4"
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.pdf",
+    "pages": 7,
+    "sha256": "2a1e44ec3dc06bbcc9d54bb207df7a80219a7e6d4d2f60c461d6f0b1e704af31",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "9f49f8d86dfaffffb116a51f6e9da620bc7557ed28fb83388da73d06a8c7d6b0"
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2025.pdf",
+    "pages": 11,
+    "sha256": "1ff59c67fcab2d5afb2b906dd09fe6d6319669304fb34fde975cf26ea535dc92",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 3,
+    "extraction": {
+      "OCR": 11
+    },
+    "pageTextDigest": "0a61474164f4e1a1f513fe2fe2340421f35023b6d082d1a90dd93808af830e43"
+  },
+  {
+    "id": "odia-flo-ar-01-set-b-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-b-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-b-2025.pdf",
+    "pages": 11,
+    "sha256": "f26391b973255c29ccf8d55e22591f42ac8688d9daba7a0ed9de573a4c5a6106",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 11
+    },
+    "pageTextDigest": "060e69eac7a63d8403dcc82d7d5cb5545085bdc52e26127fbecf2d2ffd13ce09"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2022",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2022.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2022.pdf",
+    "pages": 10,
+    "sha256": "4a491eb888e0e5f99b702d22022b8e73a9d60a970f49cbe150d567727b4f0274",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2022,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 9,
+    "extraction": {
+      "OCR": 10
+    },
+    "pageTextDigest": "68a3237f3f8506a512709a724004a5291d2580e16293b1104109b86d7db0c6e3"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2025.pdf",
+    "pages": 11,
+    "sha256": "a555987e41b02bc06367f570740124aeb76080e36db749c9682e936bb0f4e830",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 11
+    },
+    "pageTextDigest": "52dc6d332fb2719af884b79ca616b660c905ceb09726df403d007b06107ac5b2"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.pdf",
+    "pages": 9,
+    "sha256": "d1b95a26bfdc9b089ea5d30937cd5fb14ab3da63c8d17fdf8c2f7105bcd19e5d",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 9
+    },
+    "pageTextDigest": "d851d9a59c3ba0d0e04af44bdb2764f692c06448a2fe332128218ec8fc1a2260"
+  },
+  {
+    "id": "odia-part-1-ar-01-flo-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.pdf",
+    "pages": 9,
+    "sha256": "31498a9de9de994f94c12a7971a1b5c7a8aad93a385c50a481699f5dced16c45",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 10,
+    "extraction": {
+      "OCR": 9
+    },
+    "pageTextDigest": "b4cd24ca54ad395ca6be097913376b9dba58a7789d483548f48479ab9bf7a27f"
+  },
+  {
+    "id": "odia-part-1-ar-01-flo-set-b-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.pdf",
+    "pages": 9,
+    "sha256": "6cebd33c2e6f95e4404b254c22bcbdd4460545afc7dbf74e421f042b6d81ade3",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 9
+    },
+    "pageTextDigest": "5e4be8a79ec4cc5cb95e5f2b7f66f6143305d8e25046662d7ba501224782a60f"
+  },
+  {
+    "id": "odia-tl-persian-and-tl-ar-12-and-13-tlp-tlo-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-tl-persian-and-tl-ar-12-and-13-tlp-tlo-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-odia-tl-persian-and-tl-ar-12-and-13-tlp-tlo-2025.pdf",
+    "pages": 14,
+    "sha256": "f5844b0c23e78074846150dd064e0b0ad72180348aa50c5c3254f9c1d3266775",
+    "subjects": [],
+    "year": 2025,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Different language course.",
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "ab13db6c0cb30ba88230ac15b3d887bc9ccce0e25dddd0c82b55ba6e53016956"
+  },
+  {
+    "id": "persian-and-tlo-odia-ar-tlp-12-and-13-2022",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-persian-and-tlo-odia-ar-tlp-12-and-13-2022.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-persian-and-tlo-odia-ar-tlp-12-and-13-2022.pdf",
+    "pages": 15,
+    "sha256": "2248142368f6413d0b36d6fbf73eb69ef5dff9531cee825f40842101aa38458f",
+    "subjects": [],
+    "year": 2022,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Different language course.",
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "71faac067ed6f61f1bd4478c6e1ae18cd608424b0b4aadeedf3e58692f37112b"
+  },
+  {
+    "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.pdf",
+    "pages": 12,
+    "sha256": "9e29eea904a564cfe273c4da743987b5acbdd098bde19e426be14b48ef6e8e35",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 12
+    },
+    "pageTextDigest": "43e1e01305fc5fd3e123f6b550b9e16d0ec96b999fd19f8b9cb8439da4de9a29"
+  },
+  {
+    "id": "sa1-mathematics-ar-15-mth-set-c-2022",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa1-mathematics-ar-15-mth-set-c-2022.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa1-mathematics-ar-15-mth-set-c-2022.pdf",
+    "pages": 15,
+    "sha256": "a642f6300a501d4cb16cc0747b6b0497f6919dd22ce0e1b10b02e2a65d2ae945",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2022,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "SA-I printed on the cover. First-term assessment.",
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "f189256eb07f26f76558e552d4887083a329d7084a66845982760d6aea4d5cb6"
+  },
+  {
+    "id": "sa1-odia-ar-01-flo-set-d-2022",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa1-odia-ar-01-flo-set-d-2022.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa1-odia-ar-01-flo-set-d-2022.pdf",
+    "pages": 8,
+    "sha256": "fb60c8e741890621395c56b0f9f816935362aa436722c971f96ac38f3d518004",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2022,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "SA-I printed on the cover. First-term assessment.",
+    "extraction": {
+      "OCR": 8
+    },
+    "pageTextDigest": "d6f571dc0f3dd4bd4aaeb7229b0a38fb91c06dd79cd1765849852dca3cbcc3a7"
+  },
+  {
+    "id": "sa2-english-ar-axr-07-sle-set-d-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-english-ar-axr-07-sle-set-d-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-english-ar-axr-07-sle-set-d-2023.pdf",
+    "pages": 7,
+    "sha256": "384b278c07b29701e0841584e6013543abefd03c84d5ab132d1b0838256aac97",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2023,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "D",
+    "reviewedItems": 12,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "76d3c64f183b1bd81054330c2794b793418050e1f3747f0e73d7c02bd175e11f"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023.pdf",
+    "pages": 15,
+    "sha256": "4ea2d8677033c8a3144a2834bbe4674daa41f6b6fd9c6d0d694a999799c0deef",
+    "subjects": [
+      "TLH",
+      "TLS"
+    ],
+    "year": 2023,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "2d8f5375e9d72e8d45da0f47e72866d5cd152ce173f20e4c3a9eda9f42fd8835"
+  },
+  {
+    "id": "sa2-odia-ar-01-flo-set-c-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-odia-ar-01-flo-set-c-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-odia-ar-01-flo-set-c-2023.pdf",
+    "pages": 8,
+    "sha256": "2e0b8df7519dee9f7544719ca2ec758138d61d501f505689fcab3d038512de2c",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2023,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 8
+    },
+    "pageTextDigest": "53ecdd1dcf0f94c65cf81b164f49f8f7cb4ef206e0951ecfc99ef4bb5b363fee"
+  },
+  {
+    "id": "sa2-social-science-ar-17-ssc-set-c-2023",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-social-science-ar-17-ssc-set-c-2023.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sa2-social-science-ar-17-ssc-set-c-2023.pdf",
+    "pages": 15,
+    "sha256": "4c8ed6f5d38790f1127b38173f03ef13ba7ada1a255993b71c141015641e9000",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2023,
+    "exam": "year-end SA-II",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 1,
+    "extraction": {
+      "OCR": 15
+    },
+    "pageTextDigest": "bd8d105746db8d5d531834882579211cca7b53558e327b444d3de0512b983548"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.pdf",
+    "pages": 10,
+    "sha256": "8d6202eadcba62703a6c6a8e01c596c99e720db4b100f3562684cd495ba60df3",
+    "subjects": [
+      "TLS"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 7,
+    "extraction": {
+      "OCR": 10
+    },
+    "pageTextDigest": "9b93238b8a6f342716339c1b0532c6680ecb5daa2721f3d48dfdb22628c5262b"
+  },
+  {
+    "id": "science-general-ar-16-gsc-set-b-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.pdf",
+    "pages": 14,
+    "sha256": "7008abb703fb23e446c51d36aa55f61781d2e96797c4093a7c7fec124e772930",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 6,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "6ff223e2c8bdc74876134a6c741de8045f7b58b6c54771aa6247b626dcff8de4"
+  },
+  {
+    "id": "science-general-gsc-ar-axr-15-set-a-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-a-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-a-2025.pdf",
+    "pages": 14,
+    "sha256": "6dddae44e8a538a522502e85610e3312b69139c5abe9f54b9c65febcce40471d",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 2,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "777f4efe37ae61266add67f5f68c1b5380fae8638ef33abdd78406d185e3b01e"
+  },
+  {
+    "id": "science-general-gsc-ar-axr-15-set-b-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-b-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-b-2025.pdf",
+    "pages": 14,
+    "sha256": "13acb436d9becd11295d384023fdd7d854eafdfa2ebcaaa648121da7c9ef1e61",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "1cecc4765670394709bee2b7c3948a250f151a2d0edaa354828b8dd16ec90094"
+  },
+  {
+    "id": "social-science-ar-17-ssc-set-c-2024",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.pdf",
+    "pages": 14,
+    "sha256": "9d3affd68c62260f611111e0d06871601c15e29822b2019742ebe8b922ad48eb",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2024,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 4,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "94ba96f35a5a027009a638e13367da061cf206da9ddcb44e185bd085afd9c198"
+  },
+  {
+    "id": "social-science-ssc-ar-17-set-c-2025",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-ar-17-set-c-2025.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-ar-17-set-c-2025.pdf",
+    "pages": 14,
+    "sha256": "b63c8d793947daded7b414f7c8252721204b0fbec9100a5e24ee02703818e3a9",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2025,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 4,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "5ac1acc6fa2638be418c8deaeccc031aa0ef7336a7eb3f9df6f5c0c31f23fca0"
+  },
+  {
+    "id": "social-science-ssc-part-1-ar-17-set-c-2026",
+    "url": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.html",
+    "fileUrl": "https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.pdf",
+    "pages": 14,
+    "sha256": "17953dd6afeb3730cc98f3db6a619cabafd354f60e31ed5d3af6b4569e98eb54",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2026,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 3,
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "1fb841f672d08fd9ae4d1461303700c9139363751cbf226a36ea7fd53395a667"
+  },
+  {
+    "id": "8ssc-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/03/odisha-hsc-exam-2018-ssc-social-science-download-pdf.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1Ljd_r4hb48SZF7OlekKGjyFYDEJbXnMC",
+    "pages": 15,
+    "sha256": "42f27ff09c4fa00ecad4dc277590a4777a5bfad9625bdb475849087af98276ff",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 3,
+      "embedded text": 12
+    },
+    "pageTextDigest": "638461b461e16cbf8ec41819a2cac06e175883ff03a2f64701c0666aab41a1c9"
+  },
+  {
+    "id": "8gsc-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/03/odisha-hsc-exam-2018-gsc-physical-and-life-science-download.pdf.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=14OC5lqb84cSPd3bCiDL3pZ9rw8H12zLo",
+    "pages": 15,
+    "sha256": "212200974a6e07c64840a89ecc54736757146a34bc620fa7f6303d13f6d16a62",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 2,
+    "extraction": {
+      "embedded text": 12,
+      "OCR": 3
+    },
+    "pageTextDigest": "6125702376e7a9ee06eb990371fa6e8c294be59fae9c63ff2561a16604b9ec80"
+  },
+  {
+    "id": "8mth-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/03/odisha-hsc-exam-2018-mth-mathematics.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1xIRFJxHHVSCtv4CyDxAYZmFwe8TQbaQh",
+    "pages": 16,
+    "sha256": "a82f5b5bb9085d3e59c0a69bd0df14cc4bb67931f8bcb9f7224c613704d50816",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 3,
+    "extraction": {
+      "embedded text": 15,
+      "OCR": 1
+    },
+    "pageTextDigest": "38f74805032049cb4cf467c319af33b9e5428eb8c88995f68ec67bc0d0f5acf2"
+  },
+  {
+    "id": "8flo-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/02/Odisha-HSC-Exam-2018-FLO-ODIA-Question.pdf.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1RbcC7vp7Psh9-hEGixM3iysKFZo7mcZs",
+    "pages": 7,
+    "sha256": "76f7ff656fbdf6620976f949b614b0f9933561bec51d24af1705da1b68ebc394",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "C",
+    "reviewedItems": 0,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "0223140cadd406b66a4d2f337ecbc840d600fb03c71a3a780d8b0a24426fa249"
+  },
+  {
+    "id": "8tls-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/02/odisha-hsc-exam-2018-tls-sanskrit.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1LBWDLYQe-MI9EDGgkuiZYqYTL3jJNMX5",
+    "pages": 9,
+    "sha256": "3709f29311274230779b39158978ad1209c46ffe33eba90ea8ac811b175ef3c4",
+    "subjects": [
+      "TLS"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 3,
+    "extraction": {
+      "OCR": 9
+    },
+    "pageTextDigest": "6e1d3d573dd4c890225f282a6a4ad94a2a2dbfec9fdea07b1c68c8d6cbc60e9b"
+  },
+  {
+    "id": "8tlh-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/02/odisha-hsc-exam-2018-tlh-hindi.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1wz6a-Kh_iAm5VJHI1wOTORmlbAT4GTn6",
+    "pages": 7,
+    "sha256": "8ce6b0392f2e46a597d03968d25ee44808f8819a1bae8b64999db48e0cdaa148",
+    "subjects": [
+      "TLH"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "B",
+    "reviewedItems": 2,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "4d865b94420b314a1512166f4cf58e27bb17d106dbc592f9079c7fbf08bee1a5"
+  },
+  {
+    "id": "8sle-portal-1-2018",
+    "url": "https://study.odiaportal.in/2018/02/odisha-hsc-exam-2018-sle-english.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=15xCbSiVsJUFuVQyMlmROiZgF3EkZeOGJ",
+    "pages": 10,
+    "sha256": "e60bc22119c662287857beba4feb517e8d8a9fa417650095acbbc972348437d5",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2018,
+    "exam": "annual",
+    "status": "scan",
+    "part": "I",
+    "set": "A",
+    "reviewedItems": 2,
+    "extraction": {
+      "OCR": 10
+    },
+    "pageTextDigest": "0776c58c6d6f0e65a4ec29035ad244e12007fd3fc68a1dbda9ae59742305fad8"
+  },
+  {
+    "id": "mathematics-byjus-2017",
+    "url": "https://byjus.com/bse-odisha/odisha-board-hsc-class-10-previous-year-question-papers/",
+    "fileUrl": "https://cdn1.byjus.com/wp-content/uploads/2019/09/Odisha-Board-HSC-Class-10-Maths-Part-1-Previous-Year-Paper-2017.pdf",
+    "pages": 16,
+    "sha256": "17aa994c5e54a352a1e7574f0d4a1a47b1205179e374009240770ec836860288",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "unconfirmed",
+    "note": "Publisher-labelled excerpt or worked solutions. An original annual header with this year was not established.",
+    "extraction": {
+      "OCR": 16
+    },
+    "pageTextDigest": "2ec2d84f846d19b43e25f253e24db9bec625e14d4f70b82a399994a7fc4b91db"
+  },
+  {
+    "id": "science-byjus-2017",
+    "url": "https://byjus.com/bse-odisha/odisha-board-hsc-class-10-previous-year-question-papers/",
+    "fileUrl": "https://cdn1.byjus.com/wp-content/uploads/2019/09/Odisha-Board-HSC-Class-10-General-Science-Previous-Year-Question-Paper-2017.pdf",
+    "pages": 19,
+    "sha256": "fb15eecfb57b49ffcfc6e1bee9839b9b4f5a3b1ccfef6bcf142c2fc95fa4c594",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "unconfirmed",
+    "note": "Publisher-labelled excerpt or worked solutions. An original annual header with this year was not established.",
+    "extraction": {
+      "OCR": 19
+    },
+    "pageTextDigest": "a05dfa626476feaa387cbeeaddd414e831f2a1973cda5ca10eb9f0b2c8a2e980"
+  },
+  {
+    "id": "flo-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/Odisha-HSC-Exam-2017-FLO-Odia-Question-Download-PDF.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0Bxw_YsBn280Gd29kd2NYM0NCd1k",
+    "viewer": "https://drive.google.com/open?id=0Bxw_YsBn280Gd29kd2NYM0NCd1k",
+    "error": "Download returned HTML",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "Publisher link returned HTML or sign-in instead of a PDF."
+  },
+  {
+    "id": "english-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/Odisha-HSC-Exam-2017-SLE-Odia-Question-Download-PDF.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0B7m2_zhggrc0b2JodVVBNmVwSkU",
+    "viewer": "https://drive.google.com/open?id=0B7m2_zhggrc0b2JodVVBNmVwSkU",
+    "error": "Download returned HTML",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "Publisher link returned HTML or sign-in instead of a PDF."
+  },
+  {
+    "id": "hindi-sanskrit-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/HSC-Odisha-Matric-Third-Language-Hindi-Sanskrit-Question-Paper-PDF.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0B7m2_zhggrc0ellKRWZHYTlFUEk",
+    "viewer": "https://drive.google.com/open?id=0B7m2_zhggrc0ellKRWZHYTlFUEk",
+    "error": "HTTP Error 404: Not Found",
+    "subjects": [
+      "TLH",
+      "TLS"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "mth-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/Odisha-HSC-Exam-2017-MTH-Odia-Question-Download-PDF.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0B7m2_zhggrc0S2FGbzhONkl4Q0k",
+    "viewer": "https://drive.google.com/open?id=0B7m2_zhggrc0S2FGbzhONkl4Q0k",
+    "error": "Download returned HTML",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "Publisher link returned HTML or sign-in instead of a PDF."
+  },
+  {
+    "id": "gsc-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/HSC-Odisha-Download-GSC-SCP-SCL-Question-Papers-PDF.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0B7m2_zhggrc0QUZ3SFNSXzA4Tzg",
+    "viewer": "https://drive.google.com/open?id=0B7m2_zhggrc0QUZ3SFNSXzA4Tzg",
+    "error": "Download returned HTML",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "Publisher link returned HTML or sign-in instead of a PDF."
+  },
+  {
+    "id": "ssc-portal-1-2017",
+    "url": "https://study.odiaportal.in/2017/03/Odisha-HSC-10th-SSc-SSG-SSH-Question-2017.pdf.html",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=0Bxw_YsBn280GY19UamUyZXVCeGM",
+    "viewer": "https://drive.google.com/open?id=0Bxw_YsBn280GY19UamUyZXVCeGM",
+    "error": "Download returned HTML",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2017,
+    "exam": "annual",
+    "status": "listed",
+    "note": "Publisher link returned HTML or sign-in instead of a PDF."
+  },
+  {
+    "id": "english-selfstudys-2020",
+    "url": "https://www.selfstudys.com/advance-pdf-viewer/odisha/state-books/class-10th/2020/english-sle-2020/995364",
+    "fileUrl": "https://www.selfstudys.com/sitepdfs/tajIua91QWmgpdIrch3U",
+    "pages": 5,
+    "sha256": "99bae182bd62c7a6bdb884bb7d743f7a948429835dbbbc46a097843b54b17f86",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2020,
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Cover explicitly states sample question for AHSC 2020.",
+    "extraction": {
+      "embedded text": 5
+    },
+    "pageTextDigest": "72954da25496debed3f2e66c9e590aed19fd1f1406a2986d98467623cbcb30b8"
+  },
+  {
+    "id": "ndli-9862-2015",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9926-2015",
+    "subjects": [
+      "SLE"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9928-2015",
+    "subjects": [
+      "TLH"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9927-2015",
+    "subjects": [
+      "TLS"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9863-2015",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9864-2015",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9864",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "ndli-9865-2015",
+    "subjects": [
+      "SSC"
+    ],
+    "year": 2015,
+    "exam": "annual",
+    "part": "II",
+    "status": "listed",
+    "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9865",
+    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+  },
+  {
+    "id": "video-mth-2020",
+    "subjects": [
+      "MTH"
+    ],
+    "year": 2020,
+    "exam": "unconfirmed",
+    "status": "listed",
+    "url": "https://www.youtube.com/watch?v=hmiTqMfrdlI",
+    "note": "Video listing only. An original downloadable paper and its annual header have not been verified."
+  },
+  {
+    "id": "video-gsc-2023",
+    "subjects": [
+      "GSC"
+    ],
+    "year": 2023,
+    "exam": "unconfirmed",
+    "status": "listed",
+    "url": "https://www.youtube.com/watch?v=VZJFCaG0TZc",
+    "note": "Video listing only. An original downloadable paper and its annual header have not been verified."
+  }
+]

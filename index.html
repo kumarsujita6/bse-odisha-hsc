@@ -1,1 +1,24 @@
-<!doctype html><html lang="or"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Odisha HSC 2027</title><style>*{box-sizing:border-box}body{margin:auto;max-width:900px;padding:20px;font:17px/1.7 system-ui,sans-serif;background:#f5f8f7;color:#173b32}header{background:#16483d;color:white;padding:24px;border-radius:18px}h1{line-height:1.3}section{background:white;padding:20px;margin:16px 0;border-radius:14px;border:1px solid #dce6e1}a{color:#08674e}select{font:inherit;padding:10px;width:100%}li{margin:8px 0}small{color:#52665e}</style><header><small style="color:white">BSE ODISHA | HSC 2027</small><h1>ଦଶମ ଶ୍ରେଣୀ ପରୀକ୍ଷା ପ୍ରସ୍ତୁତି</h1>Previous year papers and chapter-wise revision</header><section><h2>ପୂର୍ବବର୍ଷର ପ୍ରଶ୍ନପତ୍ର</h2><label for="subject">ବିଷୟ ବାଛନ୍ତୁ / Subject</label><select id="subject"></select><div id="papers"></div><small>Third-party catalogue entries, not individually authenticated papers.</small></section><section><h2>ପାଠ୍ୟକ୍ରମ / Syllabus</h2><p>The board's 16 March 2026 notice confirms that the 2025–26 syllabus and examination pattern continue in 2026–27.</p><a href="https://bseodisha.nic.in/wp-content/uploads/2026/03/continuous-of-syllabus-26-27-1.pdf">Official notification</a> · <a href="https://previousyearquestions.app/odisha-board-class-10/model-papers/">Pattern and historical model papers</a></section><section><h2>ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନ / Important questions</h2><p>Question verification and chapter mapping are pending. No repetition statistics or predictions have been published yet.</p><p>Verified questions: <strong>0</strong></p></section><footer>Independent educational project, not affiliated with BSE Odisha.</footer><script>const subjects=[['ଓଡ଼ିଆ / Odia FL',[2025,2026]],['ଇଂରାଜୀ / English',[2024,2025,2026]],['ଗଣିତ / Mathematics',[2024,2025,2026]],['ବିଜ୍ଞାନ / Science',[2024,2025,2026]],['ସାମାଜିକ ବିଜ୍ଞାନ / Social Science',[2024,2025,2026]],['ସଂସ୍କୃତ / Sanskrit',[2024,2025,2026]],['ହିନ୍ଦୀ / Hindi',[2024,2025,2026]]];const s=document.querySelector('#subject');subjects.forEach((x,i)=>s.add(new Option(x[0],i)));function show(){document.querySelector('#papers').innerHTML='<p>Catalogue lists papers for: '+subjects[s.value][1].join(', ')+'</p><a href="https://schools.aglasem.com/odisha-class-10-question-paper/">Open subject and year archive</a>'}s.onchange=show;show()</script></html>
+<!doctype html>
+<html lang="or"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ପରୀକ୍ଷା ସାଥୀ · Odisha HSC 2027</title><meta name="description" content="BSE Odisha Class 10 study questions, source scans, chapter revision and MCQ practice.">
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><header class="mast"><div class="wrap"><div class="topline"><span>ODISHA HSC</span><span>୨୦୨୭ &nbsp; / &nbsp; 2027</span></div><h1>ପରୀକ୍ଷା ସାଥୀ</h1><p>ଦଶମ ଶ୍ରେଣୀ · ଓଡ଼ିଆ ମାଧ୍ୟମ · ବାର୍ଷିକ ପରୀକ୍ଷା</p></div></header>
+<main class="wrap"><nav id="tabs" aria-label="Study sections">
+<button data-view="practice" aria-pressed="true">୨୦୨୭ ଅଭ୍ୟାସ <small>Practice</small></button>
+<button data-view="history">ପୂର୍ବ ପ୍ରଶ୍ନ <small>Question bank</small></button>
+<button data-view="priorities">ପୁନରାବୃତ୍ତି <small>Revision priorities</small></button>
+<button data-view="quiz">ନିଜକୁ ପରଖ <small>MCQ test</small></button>
+<button data-view="archive">ପ୍ରଶ୍ନପତ୍ର <small>Paper archive</small></button></nav>
+<section class="filters" aria-label="Filters">
+<label>ବିଷୟ / Subject<select id="subject"><option value="">All subjects</option></select></label>
+<label id="chapter-box">ଅଧ୍ୟାୟ / Chapter<select id="chapter"></select></label>
+<label><span id="year-label">Evidence year</span><select id="year"></select></label>
+<label id="marks-box">ନମ୍ବର / Marks<select id="marks"></select></label>
+<label class="search">ଖୋଜନ୍ତୁ / Search<input id="search" type="search" placeholder="Chapter, topic or keyword"></label>
+<button id="clear">Clear filters</button>
+</section>
+<section id="panel" aria-labelledby="title"><div class="heading"><div><h2 id="title">୨୦୨୭ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ</h2><p id="intro"></p></div><button id="print" type="button">Print bank</button></div>
+<p id="status" role="status" lang="en">Loading study records…</p><div id="results"></div><button id="more" hidden>Show more</button></section>
+<details id="method"><summary>ପଦ୍ଧତି ଓ ଉତ୍ସ / How the evidence is counted</summary><div id="method-body"></div></details>
+<footer lang="en">Independent student resource · BSE Odisha Annual HSC 2027 · <a href="https://github.com/kumarsujita6/bse-odisha-hsc">Project on GitHub</a></footer></main>
+<noscript>JavaScript is needed for filters and tests. <a href="./COVERAGE.md">Open the coverage register</a>.</noscript></body></html>

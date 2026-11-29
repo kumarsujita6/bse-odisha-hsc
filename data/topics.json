@@ -1,0 +1,427 @@
+{
+  "rain": {
+    "subject": "SLE",
+    "chapter": "A Letter to God",
+    "topic": "Lencho and the rain"
+  },
+  "letter": {
+    "subject": "SLE",
+    "chapter": "A Letter to God",
+    "topic": "The post office and the letters"
+  },
+  "nature": {
+    "subject": "SLE",
+    "chapter": "All Things Bright & Beautiful",
+    "topic": "Images of nature"
+  },
+  "song": {
+    "subject": "SLE",
+    "chapter": "Village Song",
+    "topic": "The daughter and the songs she hears"
+  },
+  "converter": {
+    "subject": "SLE",
+    "chapter": "Air Pollution: A Hidden Menace",
+    "topic": "Catalytic converters"
+  },
+  "industry": {
+    "subject": "SLE",
+    "chapter": "Air Pollution: A Hidden Menace",
+    "topic": "Industrial pollution"
+  },
+  "vehicle": {
+    "subject": "SLE",
+    "chapter": "Air Pollution: A Hidden Menace",
+    "topic": "Automobile share of pollution"
+  },
+  "voice": {
+    "subject": "SLE",
+    "chapter": "The Passive",
+    "topic": "Changing voice"
+  },
+  "speech": {
+    "subject": "SLE",
+    "chapter": "Direct and Indirect Speech",
+    "topic": "Reporting speech"
+  },
+  "school": {
+    "subject": "SLE",
+    "chapter": "The Flower-School",
+    "topic": "The imagined lives of flowers"
+  },
+  "reaper": {
+    "subject": "SLE",
+    "chapter": "The Solitary Reaper",
+    "topic": "The meaning of the song"
+  },
+  "fest": {
+    "subject": "SLE",
+    "chapter": "Festivals of North-East India",
+    "topic": "Festivals and their settings"
+  },
+  "gandhi": {
+    "subject": "SLE",
+    "chapter": "At the High School",
+    "topic": "Gandhi’s school experiences"
+  },
+  "jar": {
+    "subject": "SLE",
+    "chapter": "From the Formalin Jar",
+    "topic": "Vicky’s experience"
+  },
+  "leave": {
+    "subject": "SLE",
+    "chapter": "School’s Goodbye",
+    "topic": "Advice to school leavers"
+  },
+  "verbs": {
+    "subject": "SLE",
+    "chapter": "Non-finite Verb Forms",
+    "topic": "Choosing the infinitive"
+  },
+  "prep": {
+    "subject": "SLE",
+    "chapter": "Prepositions",
+    "topic": "Prepositions in context"
+  },
+  "agree": {
+    "subject": "SLE",
+    "chapter": "Subject Verb Agreement",
+    "topic": "Agreement with the subject"
+  },
+  "clause": {
+    "subject": "SLE",
+    "chapter": "Adverb Clauses",
+    "topic": "Purpose clauses"
+  },
+  "noun": {
+    "subject": "SLE",
+    "chapter": "Noun Clauses & Relative Clauses",
+    "topic": "Function of a noun clause"
+  },
+  "phrasal": {
+    "subject": "SLE",
+    "chapter": "Phrasal Verbs",
+    "topic": "Meaning in context"
+  },
+  "judge": {
+    "subject": "SLE",
+    "chapter": "The Village Judge",
+    "topic": "Algu and Samjhoo Sahu"
+  },
+  "stats": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "କେନ୍ଦ୍ରୀୟ ପ୍ରବଣତା"
+  },
+  "quad": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "ମୂଳ ଓ ସହଗ"
+  },
+  "linear": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "ଦୁଇଟି ଅଜ୍ଞାତ ରାଶି"
+  },
+  "ap": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "ପଦ ଓ ଯୋଗଫଳ"
+  },
+  "prob": {
+    "subject": "MTH",
+    "chapter": "ସମ୍ଭାବ୍ୟତା",
+    "topic": "ଘଟଣାର ସମ୍ଭାବନା"
+  },
+  "coord": {
+    "subject": "MTH",
+    "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+    "topic": "ସମରେଖୀ ବିନ୍ଦୁ"
+  },
+  "circle": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତ",
+    "topic": "ଜ୍ୟା ଓ ବୃତ୍ତସ୍ଥ କୋଣ"
+  },
+  "tangent": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "ସ୍ପର୍ଶକ ଖଣ୍ଡ"
+  },
+  "draw": {
+    "subject": "MTH",
+    "chapter": "ଅଙ୍କନ",
+    "topic": "ଜ୍ୟାମିତିକ ଅଙ୍କନ"
+  },
+  "similar": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "ସଦୃଶ ତ୍ରିଭୁଜର ଅନୁପାତ"
+  },
+  "trig": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "ତ୍ରିକୋଣମିତିକ ସମ୍ପର୍କ"
+  },
+  "measure": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "କ୍ଷେତ୍ରଫଳ ଓ ଆୟତନ"
+  },
+  "equation": {
+    "subject": "GSC",
+    "chapter": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+    "topic": "ସମୀକରଣ ଲେଖନ"
+  },
+  "rancid": {
+    "subject": "GSC",
+    "chapter": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+    "topic": "ଖାଦ୍ୟର ଜାରଣ"
+  },
+  "base": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "ଦ୍ରବଣୀୟ କ୍ଷାରକ"
+  },
+  "ketone": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "କିଟୋନ୍ ଶ୍ରେଣୀ"
+  },
+  "utkal": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+    "topic": "ଉତ୍କଳୀୟ ଚେତନା ଓ ସଙ୍ଗଠନ"
+  },
+  "territories": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "ଫରାସୀ ଅଧୀନ ଅଞ୍ଚଳର ମିଶ୍ରଣ"
+  },
+  "linguistic": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "ଭାଷାଭିତ୍ତିକ ରାଜ୍ୟ ଗଠନ"
+  },
+  "states": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "ଦେଶୀୟ ରାଜ୍ୟର ମିଶ୍ରଣ"
+  },
+  "plan": {
+    "subject": "SSC",
+    "chapter": "୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ",
+    "topic": "ଯୋଜନାବଦ୍ଧ ବିକାଶ"
+  },
+  "sentence": {
+    "subject": "FLO",
+    "chapter": "ବାକ୍ୟ ବିଚାର",
+    "topic": "ବାକ୍ୟର ଅର୍ଥ ଓ ପ୍ରକାର"
+  },
+  "idiom": {
+    "subject": "FLO",
+    "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+    "topic": "ପ୍ରସଙ୍ଗ ଅନୁସାରେ ଅର୍ଥ"
+  },
+  "figure": {
+    "subject": "FLO",
+    "chapter": "ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+    "topic": "ଅଳଙ୍କାର ଓ ଛନ୍ଦ ଚିହ୍ନଟ"
+  },
+  "retro": {
+    "subject": "FLO",
+    "chapter": "‘ଣ’ତ୍ୱ ବିଧି ଓ ‘ଷ’ତ୍ୱ ବିଧି",
+    "topic": "ବନାନର ନିୟମ"
+  },
+  "mother": {
+    "subject": "FLO",
+    "chapter": "ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା",
+    "topic": "ମାତୃଭାଷାର ମୂଲ୍ୟ"
+  },
+  "doha": {
+    "subject": "TLH",
+    "chapter": "अनमोल वाणी",
+    "topic": "दोहों का भाव"
+  },
+  "gillu": {
+    "subject": "TLH",
+    "chapter": "गिल्लू",
+    "topic": "गिल्लू और लेखिका"
+  },
+  "bodh": {
+    "subject": "TLH",
+    "chapter": "बोध",
+    "topic": "पात्र और घटनाएँ"
+  },
+  "gender": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "लिंग और वचन परिवर्तन"
+  },
+  "adj": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्ययों का सामान्य परिचय",
+    "topic": "विशेषण का प्रयोग"
+  },
+  "vivek": {
+    "subject": "TLH",
+    "chapter": "देशप्रेमी संन्यासी",
+    "topic": "स्वामी विवेकानंद"
+  },
+  "viveka": {
+    "subject": "TLS",
+    "chapter": "स्वामी विवेकानन्दः",
+    "topic": "विवेकानन्दस्य जीवनम्"
+  },
+  "upamanyu": {
+    "subject": "TLS",
+    "chapter": "सुशिष्यः उपमन्युः",
+    "topic": "गुरुभक्तिः"
+  },
+  "jackal": {
+    "subject": "TLS",
+    "chapter": "सिंहशृगालशिशुकथा",
+    "topic": "कथायाः पात्राणि"
+  },
+  "rama": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "वनगमनम्"
+  },
+  "env": {
+    "subject": "TLS",
+    "chapter": "भौतिकं पर्यावरणम्",
+    "topic": "भूमिः वायुश्च"
+  },
+  "child": {
+    "subject": "TLS",
+    "chapter": "शिशुवात्सल्यम्",
+    "topic": "सर्वदमनस्य परिचयः"
+  },
+  "yaksha": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "यक्षप्रश्नाः"
+  },
+  "man": {
+    "subject": "TLH",
+    "chapter": "मनुष्यता",
+    "topic": "मानवता का अर्थ"
+  },
+  "straw": {
+    "subject": "TLH",
+    "chapter": "एक तिनका",
+    "topic": "अहंकार और विवेक"
+  },
+  "moon": {
+    "subject": "TLH",
+    "chapter": "चाँद का झिंगोला",
+    "topic": "चाँद की इच्छा"
+  },
+  "nest": {
+    "subject": "TLH",
+    "chapter": "नीड़ का निर्माण फिर फिर",
+    "topic": "विपत्ति और आशा"
+  },
+  "thorn": {
+    "subject": "TLH",
+    "chapter": "काँटे कम-से-कम मत बोओ",
+    "topic": "मानवीय व्यवहार"
+  },
+  "period": {
+    "subject": "GSC",
+    "chapter": "ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ",
+    "topic": "ତ୍ରୟୀ ବର୍ଗୀକରଣ"
+  },
+  "salt": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "ଲବଣ ଦ୍ରବଣର pH"
+  },
+  "bond": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "ସହସଂଯୋଗ୍ୟ ବନ୍ଧ"
+  },
+  "eye": {
+    "subject": "GSC",
+    "chapter": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+    "topic": "ଦୃଷ୍ଟିଦୋଷର ସଂଶୋଧନ"
+  },
+  "metal": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "କ୍ଷୟରୁ ସୁରକ୍ଷା"
+  },
+  "redox": {
+    "subject": "GSC",
+    "chapter": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+    "topic": "ଜାରଣ ଓ ବିଜାରଣ"
+  },
+  "odGrowth": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତା ପରେ ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "ଶିକ୍ଷା, ଗବେଷଣା ଓ ଶିଳ୍ପ"
+  },
+  "decomp": {
+    "subject": "GSC",
+    "chapter": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+    "topic": "ତାପୀୟ ବିଘଟନ"
+  },
+  "neutral": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "ପ୍ରଶମନ ପ୍ରତିକ୍ରିୟା"
+  },
+  "indicator": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "ସୂଚକ ଓ pH"
+  },
+  "antacid": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "ଦୈନନ୍ଦିନ ଜୀବନରେ ପ୍ରଶମନ"
+  },
+  "property": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "ଧାତୁ ଓ ଅଧାତୁର ଭୌତିକ ଧର୍ମ"
+  },
+  "ore": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "ଧାତୁ ନିଷ୍କାସନ"
+  },
+  "reactivity": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "ସକ୍ରିୟତା ଶ୍ରେଣୀ"
+  },
+  "aldehyde": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "ଆଲଡିହାଇଡ୍ କ୍ରିୟାଶୀଳ ଗୋଷ୍ଠୀ"
+  },
+  "flame": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "ହାଇଡ୍ରୋକାର୍ବନର ଦହନ"
+  },
+  "vinegar": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "ଏଥାନୋଇକ୍ ଅମ୍ଳର ବ୍ୟବହାର"
+  },
+  "octaves": {
+    "subject": "GSC",
+    "chapter": "ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ",
+    "topic": "ନ୍ୟୁଲାଣ୍ଡଙ୍କ ଅଷ୍ଟକ ନିୟମ"
+  },
+  "trends": {
+    "subject": "GSC",
+    "chapter": "ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ",
+    "topic": "ପର୍ଯ୍ୟାୟ ସାରଣୀରେ ଧର୍ମର ପରିବର୍ତ୍ତନ"
+  }
+}

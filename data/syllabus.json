@@ -1,0 +1,49 @@
+{
+  "session": "2026–27",
+  "url": "https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf",
+  "sha256": "ee68e2cb3a251c18e4904a505bd7fe7314d91781a0f3e64c41e598f17aff935b",
+  "subjects": {
+    "FLO": {
+      "name": "ଓଡ଼ିଆ",
+      "english": "First Language Odia",
+      "page": 2,
+      "lang": "or"
+    },
+    "SLE": {
+      "name": "ଇଂରାଜୀ",
+      "english": "English",
+      "page": 1,
+      "lang": "en"
+    },
+    "MTH": {
+      "name": "ଗଣିତ",
+      "english": "Mathematics",
+      "page": 3,
+      "lang": "or"
+    },
+    "GSC": {
+      "name": "ସାଧାରଣ ବିଜ୍ଞାନ",
+      "english": "General Science",
+      "page": 4,
+      "lang": "or"
+    },
+    "SSC": {
+      "name": "ସାମାଜିକ ବିଜ୍ଞାନ",
+      "english": "Social Science",
+      "page": 5,
+      "lang": "or"
+    },
+    "TLS": {
+      "name": "ସଂସ୍କୃତ",
+      "english": "Sanskrit",
+      "page": 7,
+      "lang": "sa"
+    },
+    "TLH": {
+      "name": "ହିନ୍ଦୀ",
+      "english": "Hindi",
+      "page": 6,
+      "lang": "hi"
+    }
+  }
+}

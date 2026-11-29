@@ -1,0 +1,394 @@
+[
+  {
+    "id": "practice-1",
+    "topic": "song",
+    "marks": 2,
+    "prompt": "Why can songs of celebration sound sad to the daughter in Village Song?",
+    "answer": "Her mother hears the promise of a wedding and family life. The daughter longs for the call of the forest, so those same songs suggest the life she would have to leave her longing for."
+  },
+  {
+    "id": "practice-2",
+    "topic": "converter",
+    "marks": 1,
+    "prompt": "Which device in a vehicle’s exhaust system helps convert harmful gases into less harmful substances?",
+    "answer": "A catalytic converter speeds up reactions that reduce harmful exhaust emissions.",
+    "options": [
+      "Radiator",
+      "Silencer alone",
+      "Catalytic converter",
+      "Fuel gauge"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-3",
+    "topic": "speech",
+    "marks": 1,
+    "prompt": "Report the question. Mira asked Arun, “Did you finish your drawing yesterday?”",
+    "answer": "Mira asked Arun whether he had finished his drawing the previous day. A reported yes-or-no question uses whether or if and statement word order."
+  },
+  {
+    "id": "practice-4",
+    "topic": "voice",
+    "marks": 1,
+    "prompt": "Which sentence gives the passive form of “The librarian has displayed the maps”?",
+    "answer": "The present perfect passive is have or has + been + past participle. The plural subject maps takes have.",
+    "options": [
+      "The maps have displayed the librarian.",
+      "The maps have been displayed by the librarian.",
+      "The maps are displaying the librarian.",
+      "The maps had displayed the librarian."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-5",
+    "topic": "rain",
+    "marks": 2,
+    "prompt": "Why do the first raindrops make Lencho hopeful?",
+    "answer": "His field needs water for a good harvest. He imagines the rain turning into money because a healthy crop will support his family."
+  },
+  {
+    "id": "practice-6",
+    "topic": "letter",
+    "marks": 2,
+    "prompt": "Why is Lencho angry even though he receives help?",
+    "answer": "He asks for one hundred pesos and receives seventy. His faith that God would send the full amount leads him to blame the postal workers for the difference."
+  },
+  {
+    "id": "practice-7",
+    "topic": "nature",
+    "marks": 1,
+    "prompt": "Which pair best illustrates the poet’s attention to small living things?",
+    "answer": "The poem points to the colour of a flower and the wings of a little bird.",
+    "options": [
+      "A mountain and a river",
+      "A flower and a bird",
+      "Sunset and morning",
+      "Winter and summer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-8",
+    "topic": "reaper",
+    "marks": 2,
+    "prompt": "How does the ending of The Solitary Reaper show the effect of the song?",
+    "answer": "The traveller walks on after the singing fades. He still carries its music in his heart, showing that the feeling has outlasted the sound."
+  },
+  {
+    "id": "practice-9",
+    "topic": "school",
+    "marks": 2,
+    "prompt": "How does imagining a school for flowers help the child describe rain?",
+    "answer": "The child imagines the flowers studying indoors. When rain arrives, it is like a holiday that lets them rush outside and play."
+  },
+  {
+    "id": "practice-10",
+    "topic": "agree",
+    "marks": 1,
+    "prompt": "Choose the verb. The pupils, as well as their monitor, ___ ready.",
+    "answer": "Pupils is the plural subject. The phrase as well as their monitor does not change the verb.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "are"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "practice-11",
+    "topic": "quad",
+    "marks": 1,
+    "prompt": "2x² + 7x + k = 0 ସମୀକରଣର ମୂଳଦ୍ୱୟ ପରସ୍ପରର ବ୍ୟସ୍ତ ହେଲେ k କେତେ?",
+    "answer": "ମୂଳଦ୍ୱୟର ଗୁଣଫଳ k/2 । ପରସ୍ପରର ବ୍ୟସ୍ତ ହେତୁ k/2 = 1, ତେଣୁ k = 2 ।",
+    "options": [
+      "7",
+      "2",
+      "1/2",
+      "−2"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-12",
+    "topic": "quad",
+    "marks": 5,
+    "prompt": "ପୂର୍ଣ୍ଣବର୍ଗ ପଦ୍ଧତିରେ 2x² − 7x + 3 = 0 ସମାଧାନ କର।",
+    "answer": "ଉଭୟ ପାର୍ଶ୍ୱକୁ ୨ ଦ୍ୱାରା ହରିଲେ x² − 7x/2 = −3/2 । ଉଭୟ ପାର୍ଶ୍ୱରେ 49/16 ଯୋଗ କଲେ (x − 7/4)² = 25/16 । ତେଣୁ x − 7/4 = ±5/4 । ମୂଳଦ୍ୱୟ 3 ଓ 1/2 ।"
+  },
+  {
+    "id": "practice-13",
+    "topic": "stats",
+    "marks": 1,
+    "prompt": "3, 4, 4, 6, 8, 11 ର ମଧ୍ୟମା କେତେ?",
+    "answer": "ଛଅଟି ପଦ କ୍ରମରେ ଅଛି। ମଝିର ଦୁଇ ପଦ 4 ଓ 6 । ମଧ୍ୟମା = (4 + 6)/2 = 5 ।",
+    "options": [
+      "4",
+      "4.5",
+      "5",
+      "6"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-14",
+    "topic": "stats",
+    "marks": 4,
+    "prompt": "0 ରୁ 10, 10 ରୁ 20 ଓ 20 ରୁ 30 ଶ୍ରେଣୀର ବାରମ୍ବାରତା ଯଥାକ୍ରମେ 2, 5 ଓ 3 । ମାଧ୍ୟ ନିର୍ଣ୍ଣୟ କର।",
+    "answer": "ଶ୍ରେଣୀମଧ୍ୟ 5, 15, 25 । ବାରମ୍ବାରତା ସହ ସେଗୁଡ଼ିକର ଗୁଣଫଳ 10, 75, 75 । ମୋଟ ବାରମ୍ବାରତା 10 । ମାଧ୍ୟ = 160/10 = 16 ।"
+  },
+  {
+    "id": "practice-15",
+    "topic": "prob",
+    "marks": 1,
+    "prompt": "ଏକ ନିରପେକ୍ଷ ଲୁଡୁ ଗୋଟି ଥରେ ଗଡ଼ାଇଲେ ଯୁଗ୍ମ ସଂଖ୍ୟା କିମ୍ବା ୫ ଆସିବାର ସମ୍ଭାବନା କେତେ?",
+    "answer": "ଅନୁକୂଳ ଫଳ ୨, ୪, ୫, ୬ । ତେଣୁ ସମ୍ଭାବନା ୪/୬ = ୨/୩ ।",
+    "options": [
+      "୧/୩",
+      "୧/୨",
+      "୨/୩",
+      "୫/୬"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-16",
+    "topic": "circle",
+    "marks": 2,
+    "prompt": "ଗୋଟିଏ ବୃତ୍ତରେ ଏକ ଜ୍ୟା ଦ୍ୱାରା ଏକେ ବୃତ୍ତଖଣ୍ଡରେ ଦୁଇଟି କୋଣ ସୃଷ୍ଟି ହୋଇଛି। ଗୋଟିଏ ୩୮° ହେଲେ ଅନ୍ୟଟି କେତେ? କାରଣ ଦିଅ।",
+    "answer": "ଅନ୍ୟ କୋଣଟି ୩୮° । ଏକେ ଜ୍ୟା ଏକେ ବୃତ୍ତଖଣ୍ଡରେ ସମାନ କୋଣ ଉତ୍ପନ୍ନ କରେ।"
+  },
+  {
+    "id": "practice-17",
+    "topic": "ap",
+    "marks": 4,
+    "prompt": "ସମାନ୍ତର ପ୍ରଗତିର ତିନିଟି କ୍ରମିକ ପଦର ଯୋଗଫଳ ୨୧ ଓ ଗୁଣଫଳ ୩୧୫ । ପଦଗୁଡ଼ିକ ନିର୍ଣ୍ଣୟ କର।",
+    "answer": "ପଦ ତିନୋଟି a−d, a, a+d ଧର। 3a=21 ରୁ a=7 । 7(49−d²)=315 ରୁ d²=4 । ତେଣୁ ପଦଗୁଡ଼ିକ ୫, ୭, ୯ କିମ୍ବା ବିପରୀତ କ୍ରମରେ ୯, ୭, ୫ ।"
+  },
+  {
+    "id": "practice-18",
+    "topic": "measure",
+    "marks": 4,
+    "prompt": "ଗୋଟିଏ କୋନ୍‌ର ବ୍ୟାସାର୍ଦ୍ଧ ୭ ସେମି ଓ ଉଚ୍ଚତା ୨୪ ସେମି। ଏହାର ବକ୍ରପୃଷ୍ଠ କ୍ଷେତ୍ରଫଳ ନିର୍ଣ୍ଣୟ କର। π = 22/7 ନିଅ।",
+    "answer": "ତିର୍ଯ୍ୟକ ଉଚ୍ଚତା l = √(7²+24²) = 25 ସେମି। ବକ୍ରପୃଷ୍ଠ କ୍ଷେତ୍ରଫଳ πrl = (22/7) × 7 × 25 = 550 ବର୍ଗ ସେମି।"
+  },
+  {
+    "id": "practice-19",
+    "topic": "equation",
+    "marks": 1,
+    "prompt": "Al + O₂ → Al₂O₃ କୁ ସମତୁଲ କଲେ Al, O₂ ଓ Al₂O₃ ର କ୍ଷୁଦ୍ରତମ ପୂର୍ଣ୍ଣସଂଖ୍ୟା ସହଗ କେତେ?",
+    "answer": "4Al + 3O₂ → 2Al₂O₃ । ଉଭୟ ପାର୍ଶ୍ୱରେ ୪ଟି Al ଓ ୬ଟି O ପରମାଣୁ ଅଛି।",
+    "options": [
+      "2, 1, 1",
+      "4, 3, 2",
+      "2, 3, 1",
+      "4, 2, 3"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-20",
+    "topic": "equation",
+    "marks": 2,
+    "prompt": "ରାସାୟନିକ ସମୀକରଣ ସମତୁଲ କଲାବେଳେ ସୂତ୍ରର ତଳସୂଚକ ବଦଳାଇବା କାହିଁକି ଭୁଲ?",
+    "answer": "ତଳସୂଚକ ବଦଳିଲେ ପଦାର୍ଥର ସଂଯୋଜନ ବଦଳିଯାଏ। ସୂତ୍ର ସାମ୍ନାରେ ସହଗ ବସାଇଲେ ସେହି ପଦାର୍ଥର ପରିମାଣ ବଦଳେ ଓ ପ୍ରତି ମୌଳିକର ପରମାଣୁ ସଂଖ୍ୟା ଦୁଇ ପାର୍ଶ୍ୱରେ ସମାନ ହୁଏ।"
+  },
+  {
+    "id": "practice-21",
+    "topic": "base",
+    "marks": 1,
+    "prompt": "ନିମ୍ନରୁ କେଉଁଟି ଜଳରେ ଦ୍ରବୀଭୂତ ହୋଇ OH⁻ ଆୟନ ଦିଏ?",
+    "answer": "KOH ଜଳରେ K⁺ ଓ OH⁻ ଆୟନ ଦିଏ।",
+    "options": [
+      "NaCl",
+      "HCl",
+      "KOH",
+      "ଗ୍ଲୁକୋଜ"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-22",
+    "topic": "bond",
+    "marks": 1,
+    "prompt": "ମିଥେନ୍ ଅଣୁରେ କେତୋଟି C–H ବନ୍ଧ ଅଛି?",
+    "answer": "CH₄ ରେ ଗୋଟିଏ କାର୍ବନ ସହ ଚାରୋଟି ହାଇଡ୍ରୋଜେନ ପୃଥକ୍ ଏକବନ୍ଧରେ ଯୁକ୍ତ।",
+    "options": [
+      "୧",
+      "୨",
+      "୩",
+      "୪"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "practice-23",
+    "topic": "rancid",
+    "marks": 2,
+    "prompt": "ବାୟୁରୋଧୀ ପାତ୍ରରେ ତେଲିଆ ଖାଦ୍ୟ ରଖିଲେ ତାହାର ସ୍ୱାଦ ଅଧିକ ଦିନ ଭଲ ରହେ କାହିଁକି?",
+    "answer": "ବାୟୁର ଅମ୍ଳଜାନ ସହିତ ତେଲ ବା ଚର୍ବିର ଜାରଣ ହେଲେ ଦୁର୍ଗନ୍ଧ ଓ ଖରାପ ସ୍ୱାଦ ହୁଏ। ବାୟୁରୋଧୀ ପାତ୍ର ବାହାରୁ ଅମ୍ଳଜାନର ପ୍ରବେଶ କମାଏ।"
+  },
+  {
+    "id": "practice-24",
+    "topic": "utkal",
+    "marks": 1,
+    "prompt": "ଉତ୍କଳ ଦୀପିକାର ସମ୍ପାଦନା ସହ କାହାର ନାମ ଜଡ଼ିତ?",
+    "answer": "ଗୌରୀଶଙ୍କର ରାୟ ଉତ୍କଳ ଦୀପିକାର ସମ୍ପାଦକ ଥିଲେ।",
+    "options": [
+      "ମଧୁସୂଦନ ଦାସ",
+      "ଗୌରୀଶଙ୍କର ରାୟ",
+      "ଫକୀରମୋହନ ସେନାପତି",
+      "ଗୋପବନ୍ଧୁ ଦାସ"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-25",
+    "topic": "states",
+    "marks": 2,
+    "prompt": "ସ୍ୱାଧୀନତା ପରେ ଦେଶୀୟ ରାଜ୍ୟଗୁଡ଼ିକର ମିଶ୍ରଣ ଭାରତ ପାଇଁ କାହିଁକି ଜରୁରୀ ଥିଲା?",
+    "answer": "ବିଭିନ୍ନ ଶାସକଙ୍କ ଅଧୀନ ଅଞ୍ଚଳକୁ ଏକ ଭାରତୀୟ ସଂଘରେ ଯୋଡ଼ିବା ଆବଶ୍ୟକ ଥିଲା। ମିଶ୍ରଣ ଦ୍ୱାରା ଦେଶର ରାଜନୈତିକ ଏକତା ସୁଦୃଢ଼ ହେଲା।"
+  },
+  {
+    "id": "practice-26",
+    "topic": "plan",
+    "marks": 1,
+    "prompt": "ଭାରୀ ଶିଳ୍ପର ବିକାଶକୁ କେଉଁ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାରେ ବିଶେଷ ଗୁରୁତ୍ୱ ଦିଆଯାଇଥିଲା?",
+    "answer": "ଦ୍ୱିତୀୟ ଯୋଜନାରେ ଯନ୍ତ୍ର ଓ ଇସ୍ପାତ ଭଳି ମୌଳିକ ଶିଳ୍ପକୁ ଗୁରୁତ୍ୱ ଦିଆଯାଇଥିଲା।",
+    "options": [
+      "ପ୍ରଥମ",
+      "ତୃତୀୟ",
+      "ଦ୍ୱିତୀୟ",
+      "ପଞ୍ଚମ"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-27",
+    "topic": "sentence",
+    "marks": 1,
+    "prompt": "“ଆହା! ବଗିଚାଟି କେତେ ସୁନ୍ଦର!” ଏହା କେଉଁ ପ୍ରକାରର ବାକ୍ୟ?",
+    "answer": "ଏଠାରେ ସୌନ୍ଦର୍ଯ୍ୟ ଦେଖି ବକ୍ତାଙ୍କ ଭାବାବେଗ ପ୍ରକାଶ ପାଇଛି। ତେଣୁ ଏହା ବିସ୍ମୟସୂଚକ ବାକ୍ୟ।",
+    "options": [
+      "ପ୍ରଶ୍ନସୂଚକ",
+      "ଆଦେଶସୂଚକ",
+      "ବିସ୍ମୟସୂଚକ",
+      "ନାସ୍ତିସୂଚକ"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-28",
+    "topic": "sentence",
+    "marks": 2,
+    "prompt": "“ମାଳୀ ଫୁଲ ତୋଳୁଛି।” ବାକ୍ୟର କର୍ତ୍ତା ଓ କର୍ମ ଚିହ୍ନଟ କର।",
+    "answer": "ମାଳୀ କାମଟି କରୁଛି, ତେଣୁ ମାଳୀ କର୍ତ୍ତା। କ’ଣ ତୋଳୁଛି ପଚାରିଲେ ଉତ୍ତର ଫୁଲ, ତେଣୁ ଫୁଲ କର୍ମ।"
+  },
+  {
+    "id": "practice-29",
+    "topic": "figure",
+    "marks": 1,
+    "prompt": "“ତାର ମୁହଁ ଚାନ୍ଦ ପରି ସୁନ୍ଦର।” ଏଠାରେ କେଉଁ ଅଳଙ୍କାର ଅଛି?",
+    "answer": "ଉପମା ଅଳଙ୍କାର। ସୌନ୍ଦର୍ଯ୍ୟ ଗୁଣକୁ ଆଧାର କରି “ପରି” ଶବ୍ଦ ଦ୍ୱାରା ମୁହଁକୁ ଚାନ୍ଦ ସହ ତୁଳନା କରାଯାଇଛି।",
+    "options": [
+      "ଯମକ",
+      "ଉପମା",
+      "ଅନୁପ୍ରାସ",
+      "ଶ୍ଳେଷ"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-30",
+    "topic": "idiom",
+    "marks": 2,
+    "prompt": "“ଓଟ ମୁହଁରେ ଜିରା” ଉକ୍ତିଟି ବ୍ୟବହାର କରି ଗୋଟିଏ ବାକ୍ୟ ଲେଖ ଓ ଅର୍ଥ ବୁଝାଅ।",
+    "answer": "ଏତେ ଲୋକଙ୍କ ଭୋଜି ପାଇଁ ଏତିକି ଚାଉଳ ତ ଓଟ ମୁହଁରେ ଜିରା। ଅର୍ଥାତ୍ ଆବଶ୍ୟକତା ତୁଳନାରେ ପରିମାଣ ଅତି କମ୍।"
+  },
+  {
+    "id": "practice-31",
+    "topic": "gillu",
+    "marks": 1,
+    "prompt": "महादेवी वर्मा के संस्मरण में गिल्लू किस जीव का नाम है?",
+    "answer": "गिल्लू एक नन्ही गिलहरी है जिसकी लेखिका ने देखभाल की।",
+    "options": [
+      "खरगोश",
+      "गिलहरी",
+      "चिड़िया",
+      "बिल्ली"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-32",
+    "topic": "gillu",
+    "marks": 2,
+    "prompt": "सोनजुही देखकर लेखिका को गिल्लू की याद क्यों आती है?",
+    "answer": "गिल्लू को सोनजुही की लता प्रिय थी। उसकी मृत्यु के बाद उसे उसी लता के नीचे मिट्टी दी गई थी। इसलिए पीली कली लेखिका के मन में उसकी स्मृति जगा देती है।"
+  },
+  {
+    "id": "practice-33",
+    "topic": "doha",
+    "marks": 2,
+    "prompt": "तुलसीदास संतोष को धन क्यों कहते हैं? अपने शब्दों में समझाइए।",
+    "answer": "जिसे संतोष है, वह अपनी आवश्यकताओं को समझकर प्रसन्न रहता है। उसके लिए पशु, धन और रत्नों का वैसा आकर्षण नहीं रहता। इसीलिए कवि संतोष को सबसे मूल्यवान धन मानते हैं।"
+  },
+  {
+    "id": "practice-34",
+    "topic": "gender",
+    "marks": 2,
+    "prompt": "वचन बदलकर पूरा वाक्य लिखिए। “लड़की मैदान में खेल रही है।”",
+    "answer": "लड़कियाँ मैदान में खेल रही हैं। संज्ञा का बहुवचन लड़कियाँ है और उसके साथ सहायक क्रिया हैं आती है।"
+  },
+  {
+    "id": "practice-35",
+    "topic": "gender",
+    "marks": 1,
+    "prompt": "कौन-सा वाक्य लिंग और क्रिया की दृष्टि से सही है?",
+    "answer": "छात्रा स्त्रीलिंग एकवचन है, इसलिए पढ़ रही है सही रूप है।",
+    "options": [
+      "छात्रा पढ़ रहा है।",
+      "छात्रा पढ़ रहे हैं।",
+      "छात्रा पढ़ रही है।",
+      "छात्रा पढ़ती हूँ।"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-36",
+    "topic": "viveka",
+    "marks": 1,
+    "prompt": "नरेन्द्रनाथः संन्यासानन्तरं केन नाम्ना प्रसिद्धः अभवत्?",
+    "answer": "नरेन्द्रनाथः स्वामी विवेकानन्दः इति नाम्ना प्रसिद्धः अभवत्।",
+    "options": [
+      "उपमन्युः",
+      "सर्वदमनः",
+      "स्वामी विवेकानन्दः",
+      "युधिष्ठिरः"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "practice-37",
+    "topic": "jackal",
+    "marks": 1,
+    "prompt": "सिंहस्य गृहे कः शिशुः अवर्धत?",
+    "answer": "सिंहस्य गृहे शृगालशिशुः अवर्धत।",
+    "options": [
+      "गजशिशुः",
+      "शृगालशिशुः",
+      "अश्वशिशुः",
+      "मृगशिशुः"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "practice-38",
+    "topic": "env",
+    "marks": 2,
+    "prompt": "वायुः जीवनाय किमर्थम् आवश्यकः? संस्कृतेन उत्तरं लिखत।",
+    "answer": "मनुष्याः पशवश्च श्वसनाय वायुम् उपयुञ्जते। शुद्धः वायुः तेषां स्वास्थ्याय आवश्यकः।"
+  }
+]

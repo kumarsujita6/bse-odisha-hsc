@@ -1,0 +1,735 @@
+[
+  {
+    "subject": "FLO",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9862-2015"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "FLO",
+    "year": 2017,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "flo-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8flo-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": [
+      "odia-14-2019"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "FLO",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "FLO",
+    "year": 2022,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "odia-flo-ar-01-set-d-2022",
+      "sa1-odia-ar-01-flo-set-d-2022"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "sa2-odia-ar-01-flo-set-c-2023"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "odia-flo-ar-01-set-a-2024"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "odia-flo-ar-01-set-a-2025",
+      "odia-flo-ar-01-set-b-2025",
+      "odia-flo-ar-01-set-d-2025"
+    ]
+  },
+  {
+    "subject": "FLO",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "odia-flo-ar-01-set-d-2026",
+      "odia-part-1-ar-01-flo-set-a-2026",
+      "odia-part-1-ar-01-flo-set-b-2026"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9926-2015"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "SLE",
+    "year": 2017,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "english-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8sle-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": []
+  },
+  {
+    "subject": "SLE",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": [
+      "english-selfstudys-2020"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "SLE",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "SLE",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "sa2-english-ar-axr-07-sle-set-d-2023"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "english-ar-axr-07-sle-set-c-2024"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "english-sle-ar-axr-15-set-a-2025",
+      "english-sle-ar-axr-15-set-c-2025",
+      "english-sle-ar-axr-15-set-d-2025"
+    ]
+  },
+  {
+    "subject": "SLE",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "english-sle-ar-axr-07-set-a-2026",
+      "english-sle-ar-axr-07-set-b-2026",
+      "english-sle-ar-axr-07-set-c-2026"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9863-2015"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "MTH",
+    "year": 2017,
+    "status": "Year or original unconfirmed",
+    "note": "Secondary material located. Original annual booklet or header still needed.",
+    "papers": [
+      "mathematics-byjus-2017",
+      "mth-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8mth-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2019,
+    "status": "Year or original unconfirmed",
+    "note": "Secondary material located. Original annual booklet or header still needed.",
+    "papers": [
+      "mathematics-code-ar-axr-15-2019"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2020,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "video-mth-2020"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "MTH",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": [
+      "sa1-mathematics-ar-15-mth-set-c-2022"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "mathematics-mth-ar-axr-15-set-d-2023"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "mathematics-ar-axr-15-mth-set-d-2024",
+      "mathematics-mth-ar-axr-15-set-c-2024"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "mathematics-mth-ar-axr-15-set-a-2025",
+      "mathematics-mth-ar-axr-15-set-b-2025",
+      "mathematics-mth-ar-axr-15-set-d-2025"
+    ]
+  },
+  {
+    "subject": "MTH",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "half-yearly-mathematics-set-1-141125-2026",
+      "mathematics-mth-part-1-ar-15-set-a-2026",
+      "mathematics-mth-part-1-ar-axr-16-set-b-2026",
+      "mathematics-mth-part-2-ar-15-set-a-2026"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9864-2015"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "GSC",
+    "year": 2017,
+    "status": "Year or original unconfirmed",
+    "note": "Secondary material located. Original annual booklet or header still needed.",
+    "papers": [
+      "science-byjus-2017",
+      "gsc-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8gsc-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": []
+  },
+  {
+    "subject": "GSC",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "GSC",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "GSC",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "GSC",
+    "year": 2023,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "video-gsc-2023"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "science-general-ar-16-gsc-set-b-2024"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "science-general-gsc-ar-axr-15-set-a-2025",
+      "science-general-gsc-ar-axr-15-set-b-2025"
+    ]
+  },
+  {
+    "subject": "GSC",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "general-science-gsc-part-1-ar-axr-15-set-a-2026",
+      "general-science-gsc-part-1-ar-axr-15-set-c-2026",
+      "general-science-gsc-part-1-ar-axr-15-set-d-2026",
+      "life-science-gsc-part-1-ar-axr-15-set-a-2026",
+      "physical-science-gsc-part-1-ar-axr-15-set-a-2026"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9865-2015"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "SSC",
+    "year": 2017,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ssc-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8ssc-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": []
+  },
+  {
+    "subject": "SSC",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "SSC",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "SSC",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "SSC",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hy-social-science-004-set-a-140424-2023",
+      "sa2-social-science-ar-17-ssc-set-c-2023"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "social-science-ar-17-ssc-set-c-2024"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "social-science-ssc-ar-17-set-c-2025"
+    ]
+  },
+  {
+    "subject": "SSC",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "geography-social-science-part-1-ar-17-set-d-2026",
+      "half-yearly-social-science-set-1-141125-2026",
+      "history-social-science-part-1-ar-17-set-d-2026",
+      "social-science-ssc-part-1-ar-17-set-c-2026"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9927-2015"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLS",
+    "year": 2017,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "hindi-sanskrit-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8tls-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": []
+  },
+  {
+    "subject": "TLS",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLS",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "TLS",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLS",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "sanskrit-tlh-tls-11-set-a-2024"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hindi-sanskrit-ar-axr-10-11-set-a-2025",
+      "hindi-sanskrit-tl-ar-10-and-11-set-b-2025"
+    ]
+  },
+  {
+    "subject": "TLS",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hindi-sanskrit-ar-axr-10-11-set-b-2026"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2015,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "ndli-9928-2015"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2016,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLH",
+    "year": 2017,
+    "status": "Source lead only",
+    "note": "Original annual scan unavailable or unverified.",
+    "papers": [
+      "hindi-sanskrit-portal-1-2017"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2018,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "8tlh-portal-1-2018"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2019,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "papers": []
+  },
+  {
+    "subject": "TLH",
+    "year": 2020,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLH",
+    "year": 2021,
+    "status": "Regular sitting cancelled",
+    "note": "Scheduled May HSC cancelled. The optional offline sitting is a separate cohort.",
+    "papers": [],
+    "notice": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf"
+  },
+  {
+    "subject": "TLH",
+    "year": 2022,
+    "status": "Missing",
+    "note": "No qualifying annual scan located in the sources searched.",
+    "papers": []
+  },
+  {
+    "subject": "TLH",
+    "year": 2023,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2024,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hindi-ar-axr-10-set-a-2024"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2025,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hindi-sanskrit-ar-axr-10-11-set-a-2025",
+      "hindi-sanskrit-tl-ar-10-and-11-set-b-2025"
+    ]
+  },
+  {
+    "subject": "TLH",
+    "year": 2026,
+    "status": "Scan located",
+    "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
+    "papers": [
+      "hindi-sanskrit-ar-axr-10-11-set-b-2026"
+    ]
+  }
+]

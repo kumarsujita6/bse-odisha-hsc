@@ -1,6 +1,6 @@
 {
   "targetExam": 2027,
-  "verifiedQuestionCount": 0,
+  "verifiedQuestionCount": 208,
   "sources": [
     {
       "url": "https://schools.aglasem.com/odisha-class-10-question-paper/",
@@ -19,7 +19,60 @@
     {
       "url": "https://previousyearquestions.app/odisha-board-class-10/model-papers/",
       "type": "model paper catalogue; exclude from historical frequency"
+    },
+    {
+      "url": "https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf",
+      "type": "official 2026–27 HSC subject schedule"
+    },
+    {
+      "url": "https://www.odishaboard.com/",
+      "type": "independent scan publisher, multiple sets and excluded assessments"
+    },
+    {
+      "url": "https://www.odiaportal.in/2017/03/Download-Matric-10th-HSC-2017-Exam-All-Question-Paper-PDF.html",
+      "type": "2017, 2018 and 2019 source index"
+    },
+    {
+      "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863",
+      "type": "2015 Board records at NDLI, seven linked subjects"
+    },
+    {
+      "url": "https://www.selfstudys.com/books/odisha/state-books/class-10th/2020/43898",
+      "type": "2020 listed English file identified as a sample on its cover"
+    },
+    {
+      "url": "https://www.selfstudys.com/books/odisha/state-books/class-10th/2019/46392",
+      "type": "2019 secondary catalogue. Subject and year labels alone do not authenticate a paper"
+    },
+    {
+      "url": "https://byjus.com/bse-odisha/odisha-board-hsc-class-10-previous-year-question-papers/",
+      "type": "2017 excerpts"
+    },
+    {
+      "url": "https://rozgarpatrika.com/bse-odisha-class-10-sahitya-sindhu-question-papers/",
+      "type": "year labels including 2016, no corresponding scan links established"
+    },
+    {
+      "url": "https://img.freejobalert.com/uploads/2021/06/Exam-Cancelled-BSE-Odisha-Annual-HSC-2021.pdf",
+      "type": "Board notification on cancellation of May 2021 examination"
+    },
+    {
+      "url": "https://bseodisha.ac.in/images12/General_Instruction_Offline.pdf",
+      "type": "Board instructions for optional offline 2021 sitting"
+    },
+    {
+      "url": "https://bseodisha.ac.in/images12/Assesment-final-09-08-2021.pdf",
+      "type": "Board assessment scheme for 2022"
+    },
+    {
+      "url": "https://onlineapp.bseodisha.ac.in/formfillupHSCSA2_X_202223/General_%26%20Step_by_Step_Instruction_2022_23_SA-II.pdf",
+      "type": "Board instructions for year-end SA-II in 2023"
     }
   ],
-  "questions": []
+  "questions": "questions.json",
+  "coverage": "coverage.json",
+  "papers": "papers.json",
+  "syllabus": "syllabus.json",
+  "status": "Partial question-level review",
+  "checked": "2026-11-29"
 }
