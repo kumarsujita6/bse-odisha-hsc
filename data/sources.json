@@ -1,0 +1,25 @@
+{
+  "targetExam": 2027,
+  "verifiedQuestionCount": 0,
+  "sources": [
+    {
+      "url": "https://schools.aglasem.com/odisha-class-10-question-paper/",
+      "type": "third-party catalogue",
+      "verifiedPapers": 0
+    },
+    {
+      "url": "https://docs.aglasem.com/org/odisha-board/odisha-class-10/question-paper",
+      "type": "third-party catalogue",
+      "verifiedPapers": 0
+    },
+    {
+      "url": "https://bseodisha.nic.in/wp-content/uploads/2026/03/continuous-of-syllabus-26-27-1.pdf",
+      "type": "official syllabus continuity notice"
+    },
+    {
+      "url": "https://previousyearquestions.app/odisha-board-class-10/model-papers/",
+      "type": "model paper catalogue; exclude from historical frequency"
+    }
+  ],
+  "questions": []
+}
