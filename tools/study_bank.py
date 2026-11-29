@@ -1,0 +1,143 @@
+"""Validate the public student edition and generate a chapter-level continuation register."""
+import argparse
+from collections import Counter, defaultdict
+from pathlib import Path
+import json
+import re
+import unicodedata
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+TARGET = {'FLO':150, 'SLE':150, 'MTH':200, 'GSC':200, 'SSC':200, 'TLS':100, 'TLH':100}
+
+def read(name):
+    return json.loads((DATA / (name + '.json')).read_text(encoding='utf-8'))
+
+def norm(s):
+    return ''.join(ch for ch in unicodedata.normalize('NFC', s).casefold() if ch.isalnum() or unicodedata.category(ch).startswith('M'))
+
+def valid_web(url):
+    return urlsplit(url).scheme in ('http','https') and bool(urlsplit(url).netloc)
+
+def inspect():
+    syllabus, chapters, keywords = read('syllabus'), read('chapters'), read('keywords')
+    papers = {p['id']:p for p in read('papers')}
+    history = {r['id']:r for r in read('questions')}
+    topics = read('topics')
+    groups = {k:defaultdict(list) for k in ['exact','similar','topic']}
+    for h in history.values():
+        for k in groups:
+            if h.get(k): groups[k][h[k]].append(h)
+    def years(rows):
+        return {papers[r['paper']]['year'] for r in rows}
+    bank = {}
+    assert set(TARGET)==set(syllabus['subjects'])==set(chapters)==set(keywords)==set(read('revision'))
+    ids, prompts, linked = set(), set(), set()
+    for s in TARGET:
+        bank[s] = read('bank/'+s)
+        assert set(chapters[s])==set(keywords[s])
+        for q in bank[s]:
+            msg = q['id']
+            assert msg not in ids, f'Duplicate ID {msg}'
+            ids.add(msg)
+            assert q['chapter'] in chapters[s], f'Invalid chapter {msg}'
+            assert q['type'] in set('MSLNG RDWCFVAKB'.replace(' ','')) and q['marks'] in {1,2,3,4,5,10}, msg
+            assert q['priority'] in {'very','high','moderate','extra'}, msg
+            prompt, ans = q['prompt'].strip(), q['answer'].strip()
+            assert len(prompt)>=16 and len(ans)>=12, f'Incomplete {msg}'
+            assert norm(prompt) not in prompts, f'Duplicate wording {msg}'
+            prompts.add(norm(prompt))
+            for text in [prompt,ans]:
+                assert not re.search(r'\b(?:TODO|TBD|lorem ipsum|refer to page|questions? (?:related to|based on))\b|�', text, re.I), msg
+            assert 'http' not in prompt and 'http' not in ans, msg
+            if q['type']=='M':
+                assert q['marks']==1 and len(q.get('options',[]))==4, msg
+                assert len({' '.join(unicodedata.normalize('NFC',o).casefold().split()) for o in q['options']})==4, msg
+                assert all(isinstance(o,str) and o.strip() for o in q['options']),msg
+                assert type(q.get('correct')) is int and 0<=q['correct']<4,msg
+            else:
+                assert 'options' not in q and 'correct' not in q, msg
+            if q.get('figure'):
+                assert (DATA/'figures'/(q['figure']+'.svg')).is_file(),msg
+            refs = q.get('evidence',[])
+            assert len(refs)==len(set(refs)),msg
+            for ref in refs:
+                assert ref in history, f'Broken historical reference {ref}'
+                h = history[ref]; p=papers[h['paper']]
+                assert p['status']=='scan' and p['exam'] in {'annual','year-end SA-II'},msg
+                assert s in p['subjects'] and topics[h['topic']]['subject']==s,msg
+                assert 1<=h['page']<=p['pages'] and valid_web(p['fileUrl']),msg
+                linked.add(ref)
+            ys=years([history[r] for r in refs])
+            if q['priority'] in {'high','very'}:
+                assert len(ys)>=2 and chapters[s][q['chapter']]['scope']=='exam',msg
+            if q['priority']=='very': assert len(ys)>=3 and max(ys)>=2025,msg
+            if q.get('family'): assert all(history[r].get('similar')==q['family'] for r in refs),msg
+    for s,b in read('mock').items():
+        assert b['minutes']>0
+        sections=b['sections']; covered=set(); total_mcq=total_written=0
+        for section in sections:
+            cs=set(section['chapters']);assert cs<=set(chapters[s]) and not cs & covered
+            covered.update(cs)
+            pool=[q for q in bank[s] if q['chapter'] in cs and chapters[s][q['chapter']]['scope']=='exam']
+            assert sum(q['type']=='M' for q in pool)>=section['mcq']
+            total_mcq+=section['mcq']
+            written=Counter(q['marks'] for q in pool if q['type']!='M')
+            for n,m in section['written']:
+                assert written[m]>=2*n,(s,section['name'],n,m)
+                total_written+=n*m
+        assert (total_mcq,total_written)==(50,50)
+    return bank,chapters,papers,history,groups,years,linked
+
+def register():
+    bank,chapters,papers,history,groups,years,linked=inspect()
+    def stats(qs,s):
+        m=sum(q['type']=='M' for q in qs)
+        pr=sum(q['priority']!='extra' and chapters[s][q['chapter']]['scope']=='exam' for q in qs)
+        scope=set(q['chapter'] for q in qs)
+        return [len(qs),TARGET[s],m,len(qs)-m,pr,len(scope),len(chapters[s])]
+    table={s:stats(qs,s) for s,qs in bank.items()}
+    allqs=[q for qs in bank.values() for q in qs]
+    exact=sum(len(years(r))>=2 for r in groups['exact'].values())
+    similar=sum(len(years(r))>=2 for r in groups['similar'].values())
+    concepts=sum(len(years(r))>=2 for r in groups['topic'].values())
+    acquired=[p for p in papers.values() if p.get('sha256')]
+    eligible=[p for p in acquired if p['status']=='scan']
+    out=['# Student edition coverage and continuation register','',
+        'The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. A chapter with a single exercise still needs substantial development. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.','',
+        '| Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |',
+        '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
+    for s,row in table.items():out.append('| '+' | '.join(map(str,[s,*row]))+' |')
+    out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
+        f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
+        f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. The Repetitions view only shows groups with an authored representative. It includes the sources for every year used.','',
+        '## Remaining historical review','',
+        'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table below gives the next page with no indexed item and the number of indexed locations per file. Pages with indexed locations can still contain additional questions.','',
+        '| File | Pages | Indexed locations | Pages with an indexed location | First page with no indexed item |',
+        '| --- | ---: | ---: | --- | ---: |']
+    for p in eligible:
+        hs=[h for h in history.values() if h['paper']==p['id']];pp=sorted({h['page'] for h in hs})
+        empty=next((i for i in range(1,p['pages']+1) if i not in pp),None)
+        out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',empty or 'None']))+' |')
+    out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+        '## Chapter coverage','',
+        '| Subject | Chapter or teaching unit | Current items | Board scope |','| --- | --- | ---: | --- |']
+    for s,ch in chapters.items():
+        c=Counter(q['chapter'] for q in bank[s])
+        for k,v in ch.items():out.append(f'| {s} | {v["name"]} | {c[k]} | {v["scope"]} |')
+    out+=['','## Continuation priorities','',
+        '1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.',
+        '2. Use the subject target differences and the chapter counts above to write the next questions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.',
+        '3. Extend the timed mock collection beyond the subjects listed in data/mock.json only when the required mark bands, section quotas and alternatives exist. Expand the seven revision sheets alongside that work.',
+        '4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.','',
+        '[Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Pattern](https://bseodisha.ac.in/images12/Pattern%20of%20syllabus_2026.pdf) · [Source archive](COVERAGE.md)']
+    return '\n'.join(out)+'\n'
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('--write-register',action='store_true');args=parser.parse_args()
+    text=register()
+    if args.write_register:(ROOT/'CONTINUATION.md').write_text(text,encoding='utf-8')
+    else:assert (ROOT/'CONTINUATION.md').read_text(encoding='utf-8')==text, 'Regenerate CONTINUATION.md'
+    print(next(line for line in text.splitlines() if line.startswith('| **Total**')))
+

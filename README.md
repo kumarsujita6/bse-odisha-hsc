@@ -1,34 +1,33 @@
-# ପରୀକ୍ଷା ସାଥୀ | Odisha Annual HSC 2027
+# ପରୀକ୍ଷା ସାଥୀ
 
-An independent Odia medium revision site for Class 10. Choose a subject to browse scan-checked past questions, practise with model answers, take an MCQ test or print a filtered bank. English, Hindi and Sanskrit practice uses the corresponding language. Mathematics, General Science, Social Science and First Language Odia practice uses Odia.
+Study and practise for the BSE Odisha Annual HSC Examination 2027 in the language of each subject. Open the [student website](https://kumarsujita6.github.io/bse-odisha-hsc/) or see the [chapter counts and outstanding work](CONTINUATION.md).
 
-## What is available
+Students can select a chapter, attempt a complete question, reveal its model answer, bookmark it and track progress on their own device. The previous-year, repetition and 2027 priority views use the same question cards. The archive gives access to the evidence behind the cards. Printable selections include the entire filtered question set, answers and citations. No account or API key is required.
 
-The [coverage register](COVERAGE.md) documents each subject and year from 2015 through 2026. It lists located scans, incomplete booklets, inaccessible sources, exclusions and reviewed question counts. All seven subjects have reviewed entries and original 2027 practice. This release is a partial historical question index.
+## Curriculum and evidence
 
-* The archive records the publisher URL, PDF URL when available, file hash, page count and extraction method.
-* A history entry points to a PDF page, set, part and printed question number. Expand a source to see the original options, equations and diagrams at the publisher. Worked answers are editorial.
-* Practice questions have original wording, model answers, suggested marks and topic evidence. The evidence-year filter selects practice items whose underlying topic was seen in that year.
-* Revision priorities show exact matches, specific semantic matches and topic frequencies separately. Each subject and year contributes once per group, including when alternative sets or translations exist. The denominator is the number of distinct years containing reviewed items for that subject. A single observed occurrence is thin evidence for a forecast.
-* Use Print bank for the full filtered selection, including answers and source references. Mobile and desktop layouts share the same data.
+* [Annual syllabus for Class X, 2026–27](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf). The seven subject pages identify the texts, chapters and teaching units. First Language Odia writing units marked for practice and the English reading unit *A Great Son of India* have explicit scope labels.
+* [Board continuity notice](https://bseodisha.nic.in/wp-content/uploads/2026/03/continuous-of-syllabus-26-27-1.pdf) and [official pattern and marks distribution](https://bseodisha.ac.in/images12/Pattern%20of%20syllabus_2026.pdf). Regular students have an 80% year-end assessment weight. The General Science practice paper itself carries 100 raw marks, with 50 objective and 50 written marks. It provides 150 minutes and a choice for each written item. The browser grades objective answers and the student compares written responses with model solutions.
+* [School and Mass Education textbook catalogue](https://sme.odisha.gov.in/or/text-books-for-class-x), [OSEPA English](https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-02A-English_Text_Class_X.pdf), [Odia](https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-01A-MIL_Odia_Class_X.pdf), [Hindi](https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/97%20-%20OD_HINDI_HINDI_CLASS10_TERM1.pdf), and [Sanskrit](https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf). Earlier editions assist with retained lessons. The annual subject schedule controls inclusion.
+* [Historical acquisition and missing papers](COVERAGE.md). Annual sittings and identified year-end SA-II papers enter the historical index. Sets, duplicated booklets and alternative languages can supply several citations in a single year. Each year contributes once within a group. Model papers, SA-I and unauthenticated excerpts do not contribute.
+* [Additional 2019 Odia catalogue entry](https://www.examsiri.com/board/odisha/class10/odia/2019/odisha-class10-odia-2019). The linked viewer’s owner disabled downloads. The archive identifies the lead and its limits.
 
-## Historical scope
+Student questions and model answers are independently worded. Historical citations identify the paper, set when established, part, printed item number, PDF page and original marks. An equivalent may use different values, examples, distractors or wording. A recurring concept is broader than an exact or similar question. The repetition view distinguishes these relationships and shows the dates, source pages and number of reviewed years for the subject. Practice marks represent the expected depth for that exercise. No prediction percentages are assigned.
 
-The scheduled regular 2021 HSC examination was cancelled. The optional offline sitting is recorded separately in the sources and is outside these annual frequency counts. The 2022 and 2023 year-end SA-II papers are identifiable in every source citation. SA-I, half-yearly tests, model questions, unauthenticated excerpts and other language courses are excluded. Publisher marks and handwritten ticks are not answer keys.
+## Files and checks
 
-The [official 2026–27 subject schedule](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) is the curriculum reference. Each mapped topic points to its subject and chapter. The site links that subject's syllabus page on each question. Older questions with unclear mappings stay out of the reviewed bank. Topic labels describe the indexed concepts and do not imply complete coverage of that chapter.
+The student edition is edited in the seven JSON files in `data/bank/`. Each question has a stable ID, chapter, prompt, model answer, type, suggested marks and priority. MCQs also store four options and a zero-based answer index. The optional evidence array contains IDs from `data/questions.json`, the historical location register. The original practice register in `data/practice.json` is retained for provenance. The application counts only questions in the student edition.
 
-## Run and test
-
-From the repository root:
+`data/chapters.json` specifies the scope of each unit. `data/keywords.json` adds search terms in Odia or English. `data/mock.json` lists the timed papers and section quotas that the bank currently supports. The study-bank validator checks references, chapter membership, required answer fields, normalised duplicate prompts, option integrity, restricted units, source years and mock capacity. The continuation register is generated from the same data.
 
 ```sh
 python3 tools/validate.py
+python3 tools/study_bank.py
 node --check app.js
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000 in a browser. The site uses static files and relative URLs, including on the GitHub Pages repository path. The browser smoke test runs all views, combined filters, the quiz, printing and the mobile layout:
+After editing the bank run `python3 tools/study_bank.py --write-register`. Run the interaction tests with Python Playwright and Chromium.
 
 ```sh
 python3 -m pip install playwright
@@ -36,26 +35,18 @@ python3 -m playwright install chromium
 python3 tools/test_site.py
 ```
 
-To publish, choose **Settings > Pages > Build and deployment > Source > GitHub Actions**, then run **Validate and prepare Pages** on main from Actions. Pushes validate and build the site. The manual workflow also deploys it. Alternatively the static site works with Pages set to the root of the main branch.
+A local existing Chromium can be selected with `CHROMIUM_PATH`. Set `HSC_TEST_URL` to check the deployed site with the same tests. The website uses relative paths and runs at the GitHub Pages repository subpath. The workflow validates pushes to main and builds a static Pages artifact. The configured main-branch Pages publication also serves the root files.
 
-## Reproduce the acquisition and review
+## Acquiring and reviewing source material
 
-Use Python 3.11 or newer, PyMuPDF and Tesseract. Keep working PDFs, images and OCR inside the ignored private directory. The source manifest stores the exact downloaded PDF hashes. A source can subsequently change, remove a file or require sign-in.
+Downloaded papers and raw OCR are private research material. Their hashes, sources, page counts and extraction methods are public. Use PyMuPDF and Tesseract with the Odia, English, Hindi and Sanskrit models recorded in [the OCR manifest](data/ocr.json).
 
 ```sh
-python3 -m pip install PyMuPDF==1.26.6
 python3 tools/download.py private/pdfs --all-acquired
-mkdir -p private/tessdata
-for lang in ori eng hin san; do
-  curl -fL "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/${lang}.traineddata" -o "private/tessdata/${lang}.traineddata"
-done
 python3 tools/extract.py private/pdfs private/drafts --tessdata private/tessdata
 python3 tools/review.py private/drafts private/review.csv
 python3 tools/candidates.py private/drafts private/candidates
 ```
 
-The [OCR environment](data/ocr.json) records model hashes and software versions. The extractor prefers plausible embedded text and OCRs the remaining pages using the subject's scripts. A normalized page-text hash for each file can be compared against the manifest. The private review CSV links every qualifying page and its OCR to the scan, including pages with no indexed questions. The candidate splitter saves unverified question blocks and a shortlist of cross-year matching OCR strings with four ordered option markers. Neither file contributes to public frequencies. Page drafts retain text that could not be segmented. Text from columns, diagrams, Devanagari, Odia conjuncts, equations and answer choices always needs a visual check.
+A candidate requires examination-header, page, question, marks, symbols, options, curriculum and answer review against the original. Some scans carry handwritten marks that disagree with the textbook. Keep unresolved readings in the research register. Do not distribute publisher scans or complete paper transcriptions without republication rights.
 
-When adding a historical entry, verify the source and question number on the original scan, read the marks and options, map it to the current syllabus, then write a brief independent description. Record the actual PDF page. Use an exact group only after comparing wording, values and ordered choices on both scans. Set a similar group for a shared specific question and a topic for broader concept frequency. Update the source's reviewed count and run the validator.
-
-The repository publishes original practice and explanations, short editorial descriptions, source links and factual metadata. The public repository does not distribute the downloaded papers, facsimiles or raw OCR. No blanket republication permission was established for these scans.

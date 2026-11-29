@@ -1,64 +1,112 @@
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+"""Exercise the published static entry point, including a GitHub Pages subpath."""
 from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import json, os, tempfile, threading
+import json
+import os
+import threading
+
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
-base = root.parent
+def data(name):
+    return json.loads((root/'data'/f'{name}.json').read_text())
+
 class Quiet(SimpleHTTPRequestHandler):
- def log_message(self,*args): pass
-server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=base))
+    def log_message(self,*args):
+        pass
+
+server = ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=root.parent))
 threading.Thread(target=server.serve_forever,daemon=True).start()
-def data(name):return json.loads((root/'data'/(name+'.json')).read_text())
-with sync_playwright() as p:
- browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
- page=browser.new_page();errors=[]
- page.on('pageerror',lambda e:errors.append(str(e)))
- page.on('response',lambda r:errors.append(r.url) if r.status>=400 else None)
- page.goto(f'http://127.0.0.1:{server.server_port}/{root.name}/')
- page.wait_for_selector('.card')
- tab=lambda name:page.locator('[data-view="'+name+'"]').click()
- sel=lambda field,value:page.locator('#'+field).select_option(value)
- status=lambda:page.locator('#status').inner_text()
- assert status()==f"15 of {len(data('practice'))} practice questions"
- while page.locator('#more').is_visible():
-  page.click('#more')
- assert page.locator('.card').count()==len(data('practice'))
- tab('history');sel('subject','MTH');sel('year','2026');sel('marks','5')
- assert page.locator('.card').count()>0
- page.locator('#results .card a').first.wait_for()
- assert '2026' in page.locator('.card').first.inner_text()
- opts=page.locator('#chapter option').all_text_contents()
- sel('chapter',opts[-1]);sel('subject','SLE')
- assert page.locator('#chapter').input_value()==''
- page.click('#clear');page.fill('#search','catalytic converter');assert page.locator('.card').count()>=2
- page.click('#clear');page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
- assert page.locator('.card').count()==len(data('questions'))
- assert page.locator('.card details:not([open])').count()==0
- assert page.pdf(format='A4').startswith(b'%PDF-')
- page.evaluate("window.dispatchEvent(new Event('afterprint'))");assert page.locator('.card').count()==15
- tab('priorities'); cards=page.locator('#results .card').all_text_contents()
- assert any('catalytic converter' in x and '2023' in x and '2025' in x for x in cards)
- tab('archive'); assert page.locator('.archive-row').count()==84
- sel('year','2021');assert page.locator('.archive-row').count()==7 and 'cancelled' in page.locator('#results').inner_text().lower()
- page.click('#clear');tab('quiz')
- practice=[i for i in data('practice') if 'options' in i];assert page.locator('fieldset').count()==len(practice)
- for i,q in enumerate(practice[:2]):
-  j=(q['correct']+i)%4
-  page.locator('input[name="'+q['id']+'"][value="'+str(j)+'"]').check()
- page.click('#grade');assert f'Score 1 / {len(practice)}' in page.locator('#results').inner_text()
- page.click('#grade');assert page.locator('input:checked').count()==0
- for sub in data('syllabus')['subjects']:
-  sel('subject',sub);assert page.locator('fieldset').count()>0
- page.click('#clear')
- page.set_viewport_size({'width':360,'height':800})
- for name in ['practice','history','priorities','quiz','archive']:
-  tab(name)
-  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),name
- page.locator('.archive-row').first.click()
- assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),'open archive'
- assert not errors,errors
- browser.close()
-server.shutdown()
-print('PASS: all five views, seven quiz subjects, combined filters, pagination, print, distinct-year evidence, grading, cancellation and 360px viewport.')
+local_url=f'http://127.0.0.1:{server.server_port}/{root.name}/'
+url=os.environ.get('HSC_TEST_URL',local_url)
+errors=[]
+def run():
+    with sync_playwright() as driver:
+        browser=driver.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
+        p=browser.new_page(viewport={'width':1280,'height':850})
+        p.on('pageerror',lambda e:errors.append(str(e)))
+        p.on('response',lambda r:errors.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+        p.goto(url)
+        p.locator('.hero').wait_for()
+        def view(name):
+            p.evaluate('(v)=>location.hash=v',name)
+            p.wait_for_function('(v)=>document.querySelector("nav [aria-current=page]")?.dataset.view===v',arg=name)
+        def select(field,value):
+            p.locator('#'+field).select_option(value)
+        def count(selector):
+            return p.locator(selector).count()
+        view('subjects')
+        for s,sub in data('syllabus')['subjects'].items():
+            select('subject',s)
+            assert count('.grid .subject')==len(data('chapters')[s])
+        p.locator('[data-chdone]').first.click()
+        assert p.locator('[data-chdone]').first.get_attribute('aria-pressed')=='true'
+        p.locator('.subject a').first.click()
+        p.wait_for_selector('.card')
+        assert p.locator('#chapter').input_value().startswith('TLH/')
+        p.click('#clear')
+        select('subject','GSC');select('chapter','GSC/current');select('marks','3')
+        p.fill('#search','ଓମ୍')
+        assert count('.card')==1
+        p.locator('[data-act=answer]').click()
+        assert 'V = IR' in p.locator('.response').inner_text(), (p.locator('.card').inner_text(), errors)
+        p.locator('[data-act=book]').click();p.locator('[data-act=done]').click()
+        select('state','book'); assert count('.card')==1
+        select('state','todo'); assert count('.card')==0
+        p.click('#clear');p.fill('#search','electricity');assert count('.card')>0
+        p.reload();p.wait_for_selector('.card');select('state','book');assert count('.card')==1
+        p.click('#clear');p.click('#all');assert count('.response .answer')==count('.card')
+        p.click('#all');assert count('.response .answer')==0
+        p.click('#more');assert count('.card')>15
+        select('subject','MTH')
+        p.evaluate("window.dispatchEvent(new Event('beforeprint'))")
+        assert count('.card')==len(data('bank/MTH')) and count('.response .answer')==count('.card')
+        assert p.pdf(format='A4').startswith(b'%PDF-')
+        p.evaluate("window.dispatchEvent(new Event('afterprint'))")
+        view('history');select('subject','SLE');select('year','2024');p.fill('#search','oasis')
+        assert count('.card')==1 and '#page=3' in p.locator('.card .evidence a').first.get_attribute('href')
+        view('repeats');select('category','exact');text=p.locator('#results').inner_text()
+        assert '2023, 2025' in text
+        view('probable')
+        assert count('.card')>0 and count('.card [data-act=answer]')==count('.card')
+        view('quiz')
+        for s in data('syllabus')['subjects']:
+            select('subject',s);p.click('#startquiz');assert 0<count('.card')<=10
+        first=p.locator('.card').first
+        q=next(q for q in data('bank/TLH') if q['id']==first.get_attribute('data-q'))
+        first.locator('input').nth(q['correct']).check();first.locator('[data-act=check]').click()
+        assert '✓' in first.locator('.response').inner_text() and '1 /' in p.locator('#status').inner_text()
+        view('archive');assert count('.archive-row')==84
+        select('year','2021');assert count('.archive-row')==7 and 'ବାତିଲ' in p.locator('#results').inner_text()
+        select('year','2019');select('subject','FLO');p.locator('.archive-row summary').click()
+        assert 'disabled' in p.locator('#results').inner_text()
+        view('sheets');select('subject','MTH');assert 'π' in p.locator('.sheet').inner_text()
+        view('mock');p.locator('[data-startexam="GSC"]').click()
+        assert count('[data-examq]')==50 and count('[data-slot]')==18
+        p.locator('[data-examq] input').first.check()
+        p.locator('[data-alt="0-0"]').nth(1).check()
+        p.locator('textarea').first.fill('ମୋର ଲିଖିତ ଉତ୍ତର')
+        p.reload();p.wait_for_selector('#clock')
+        assert p.locator('textarea').first.input_value()=='ମୋର ଲିଖିତ ଉତ୍ତର'
+        assert count('[data-examq] :checked')==1
+        p.click('#examfinish');p.click('#cancelfinish');assert count('#clock')==1
+        p.evaluate("""() => { const k='hsc27-exam-v1', e=JSON.parse(localStorage.getItem(k)); e.deadline=Date.now()-1000; localStorage.setItem(k,JSON.stringify(e)); }""")
+        p.reload();p.wait_for_selector('#examtotal')
+        assert count('textarea')==0
+        for item in p.locator('[data-self]').all(): item.select_option('0')
+        assert '/ 100' in p.locator('#examtotal').inner_text()
+        p.click('#resetexam')
+        p.set_viewport_size({'width':360,'height':800})
+        for v in ['home','subjects','bank','history','repeats','probable','quiz','mock','sheets','archive']:
+            view(v)
+            assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'),v
+        p.locator('#menu summary').click();assert p.locator('nav').is_visible()
+        assert not errors,errors
+        browser.close()
+try:
+    run()
+finally:
+    server.shutdown()
+print('PASS: 10 views, 7 subject banks, chapter navigation and tracking, combined filters, search, references, repeat evidence, persistent bookmarks and answers, print, all-subject quizzes, 100-mark timed mock, alternative selection, reload, expiry, scoring and mobile layout.')
+

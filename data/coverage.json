@@ -36,10 +36,11 @@
   {
     "subject": "FLO",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
+    "status": "Source lead only",
+    "note": "ExamSiri lists a 2019 Odia PDF. Its owner disabled downloads. Annual identity is unconfirmed.",
     "papers": [
-      "odia-14-2019"
+      "odia-14-2019",
+      "examsiri-flo-2019"
     ]
   },
   {

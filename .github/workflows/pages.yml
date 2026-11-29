@@ -14,9 +14,10 @@ jobs:
       - name: Check source records and build static site
         run: |
           python3 tools/validate.py
+          python3 tools/study_bank.py
           node --check app.js
           mkdir -p _site
-          cp index.html app.js style.css COVERAGE.md .nojekyll _site/
+          cp index.html app.js style.css COVERAGE.md CONTINUATION.md .nojekyll _site/
           cp -r data _site/
       - name: Exercise student views in Chromium
         run: |

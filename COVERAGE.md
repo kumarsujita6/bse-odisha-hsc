@@ -8,7 +8,7 @@ Research snapshot, 29 November 2026. The register tracks all seven subjects from
 | 2016 | Missing | Missing | Missing | Missing | Missing | Missing | Missing |
 | 2017 | Lead | Lead | Unconfirmed | Unconfirmed | Lead | Lead | Lead |
 | 2018 | Scan | Scan | Scan | Scan | Scan | Scan | Scan |
-| 2019 | Missing | Missing | Unconfirmed | Missing | Missing | Missing | Missing |
+| 2019 | Lead | Missing | Unconfirmed | Missing | Missing | Missing | Missing |
 | 2020 | Missing | Missing | Lead | Missing | Missing | Missing | Missing |
 | 2021 | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled |
 | 2022 | Scan | Missing | Missing | Missing | Missing | Missing | Missing |
@@ -21,15 +21,15 @@ Research snapshot, 29 November 2026. The register tracks all seven subjects from
 
 ## Question review
 
-| Subject | Located examination years | Years with reviewed entries | Checked locations | Original practice |
+| Subject | Located examination years | Years with reviewed entries | Checked locations | Student questions with answers |
 |:---|:---|:---|---:|---:|
-| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 44 | 5 |
-| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 100 | 11 |
-| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 9 |
-| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 8 |
-| Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 5 |
-| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 4 |
-| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 6 |
+| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 44 | 41 |
+| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 118 | 131 |
+| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 76 |
+| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 98 |
+| Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 47 |
+| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 71 |
+| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 70 |
 
 ## Extraction and remaining verification
 
@@ -79,7 +79,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2025 | GSC | [science-general-gsc-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-a-2025.pdf) | scan, annual | 14 | 2 |
 | 2025 | GSC | [science-general-gsc-ar-axr-15-set-b-2025](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-b-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-gsc-ar-axr-15-set-b-2025.pdf) | scan, annual | 14 | 2 |
 | 2025 | SSC | [social-science-ssc-ar-17-set-c-2025](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-ar-17-set-c-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-ar-17-set-c-2025.pdf) | scan, annual | 14 | 4 |
-| 2024 | SLE | [english-ar-axr-07-sle-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.pdf) | scan, annual | 7 | 32 |
+| 2024 | SLE | [english-ar-axr-07-sle-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-ar-axr-07-sle-set-c-2024.pdf) | scan, annual | 7 | 50 |
 | 2024 | TLH | [hindi-ar-axr-10-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.pdf) | scan, annual | 5 | 9 |
 | 2024 | MTH | [mathematics-ar-axr-15-mth-set-d-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.pdf) | scan, annual | 15 | 3 |
 | 2024 | MTH | [mathematics-mth-ar-axr-15-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.pdf) | scan, annual | 15 | 2 |
@@ -126,3 +126,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2015 | TLH | [ndli-9928-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
 
 [Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Sources and notices](data/sources.json) · [Subject and year records](data/coverage.json) · [File hashes and extraction totals](data/papers.json)
+
+## Additional paper search
+
+The [2019 Odia catalogue entry](https://www.examsiri.com/board/odisha/class10/odia/2019/odisha-class10-odia-2019) links to a [restricted-download viewer](https://drive.google.com/file/d/1yNxt1nNHfbVncWdcmxATzGyhceFDk4am/preview). The owner does not permit downloading the file. It remains a documented lead. Searches for 2022 English and Mathematics also returned SA-I and pattern documents. These do not establish a year-end paper. The [continuation register](CONTINUATION.md) gives page-level work still open.

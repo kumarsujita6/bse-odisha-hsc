@@ -1,0 +1,68 @@
+{
+  "GSC": {
+    "minutes": 150,
+    "note": "ଭୌତିକ ଓ ଜୀବ ବିଜ୍ଞାନ ଉଭୟରେ ୨୫ଟି MCQ। ପ୍ରତି ଅଂଶରେ ୪ ଅଙ୍କର ୨ଟି, ୩ ଅଙ୍କର ୩ଟି ଓ ୨ ଅଙ୍କର ୪ଟି ଲିଖିତ ଉତ୍ତର। ପ୍ରତ୍ୟେକ ଲିଖିତ ସ୍ଥାନରେ ବିକଳ୍ପ ରହିଛି।",
+    "sections": [
+      {
+        "name": "ଭୌତିକ ବିଜ୍ଞାନ",
+        "chapters": [
+          "equation",
+          "base",
+          "metal",
+          "lens",
+          "eye",
+          "carbon",
+          "period",
+          "current",
+          "magnet"
+        ],
+        "mcq": 25,
+        "written": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ଜୀବ ବିଜ୍ଞାନ",
+        "chapters": [
+          "nutrition",
+          "resp",
+          "transport",
+          "excrete",
+          "control",
+          "repro",
+          "mendel",
+          "energy",
+          "environ",
+          "conserve",
+          "covid"
+        ],
+        "mcq": 25,
+        "written": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    ]
+  }
+}

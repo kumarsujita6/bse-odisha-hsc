@@ -1,0 +1,620 @@
+{
+  "FLO": {
+    "utkalPoem": {
+      "name": "ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ",
+      "scope": "exam"
+    },
+    "bhima": {
+      "name": "ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି",
+      "scope": "exam"
+    },
+    "kanta": {
+      "name": "କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର",
+      "scope": "exam"
+    },
+    "janma": {
+      "name": "ଜନ୍ମଭୂମି",
+      "scope": "exam"
+    },
+    "katha": {
+      "name": "କାଠ",
+      "scope": "exam"
+    },
+    "sentence": {
+      "name": "ବାକ୍ୟ ବିଚାର",
+      "scope": "exam"
+    },
+    "essay": {
+      "name": "ରଚନା",
+      "scope": "exam"
+    },
+    "raghab": {
+      "name": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ",
+      "scope": "exam"
+    },
+    "chilika": {
+      "name": "ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ",
+      "scope": "exam"
+    },
+    "civil": {
+      "name": "ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ",
+      "scope": "exam"
+    },
+    "kala": {
+      "name": "କାଳର କପୋଳ ତଳେ",
+      "scope": "exam"
+    },
+    "falgu": {
+      "name": "ଫଲ୍‌ଗୁ",
+      "scope": "exam"
+    },
+    "retro": {
+      "name": "‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି",
+      "scope": "exam"
+    },
+    "report": {
+      "name": "ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ",
+      "scope": "practice"
+    },
+    "para": {
+      "name": "ଅନୁଚ୍ଛେଦ",
+      "scope": "exam"
+    },
+    "letterwork": {
+      "name": "ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ",
+      "scope": "exam"
+    },
+    "usha": {
+      "name": "ମଙ୍ଗଳେ ଅଇଲା ଉଷା",
+      "scope": "exam"
+    },
+    "jaga": {
+      "name": "ଜାଗ ବନ୍ଧନହରା",
+      "scope": "exam"
+    },
+    "soil": {
+      "name": "ସର୍ବଂସହା ମାଟି",
+      "scope": "exam"
+    },
+    "mother": {
+      "name": "ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା",
+      "scope": "exam"
+    },
+    "naren": {
+      "name": "ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ",
+      "scope": "exam"
+    },
+    "konark": {
+      "name": "କୋଣାର୍କ",
+      "scope": "exam"
+    },
+    "figure": {
+      "name": "ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+      "scope": "exam"
+    },
+    "idiom": {
+      "name": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+      "scope": "exam"
+    },
+    "odiaLit": {
+      "name": "ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା",
+      "scope": "exam"
+    },
+    "trees": {
+      "name": "ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ",
+      "scope": "exam"
+    },
+    "note": {
+      "name": "ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି",
+      "scope": "practice"
+    }
+  },
+  "SLE": {
+    "nature": {
+      "name": "All Things Bright and Beautiful",
+      "scope": "exam"
+    },
+    "letter": {
+      "name": "A Letter to God",
+      "scope": "exam"
+    },
+    "gandhi": {
+      "name": "At the High School",
+      "scope": "exam"
+    },
+    "tiger": {
+      "name": "A Tiger in the House",
+      "scope": "exam"
+    },
+    "reaper": {
+      "name": "The Solitary Reaper",
+      "scope": "exam"
+    },
+    "fest": {
+      "name": "Festivals of North-East India",
+      "scope": "exam"
+    },
+    "beggar": {
+      "name": "The Beggar",
+      "scope": "exam"
+    },
+    "son": {
+      "name": "A Great Son of India",
+      "scope": "reading"
+    },
+    "air": {
+      "name": "Air Pollution: A Hidden Menace",
+      "scope": "exam"
+    },
+    "song": {
+      "name": "Village Song",
+      "scope": "exam"
+    },
+    "school": {
+      "name": "The Flower-School",
+      "scope": "exam"
+    },
+    "judge": {
+      "name": "The Village Judge",
+      "scope": "exam"
+    },
+    "grain": {
+      "name": "A Grain as Big as a Hen’s Egg",
+      "scope": "exam"
+    },
+    "jar": {
+      "name": "From the Formalin Jar",
+      "scope": "exam"
+    },
+    "leave": {
+      "name": "School’s Goodbye",
+      "scope": "exam"
+    },
+    "tense": {
+      "name": "Tense Revisited",
+      "scope": "exam"
+    },
+    "sent": {
+      "name": "Types of Sentences",
+      "scope": "exam"
+    },
+    "agree": {
+      "name": "Subject Verb Agreement",
+      "scope": "exam"
+    },
+    "essay": {
+      "name": "Essay",
+      "scope": "exam"
+    },
+    "translation": {
+      "name": "Translation and Reporting",
+      "scope": "exam"
+    },
+    "verbs": {
+      "name": "Non-finite Verb Forms",
+      "scope": "exam"
+    },
+    "prep": {
+      "name": "Prepositions",
+      "scope": "exam"
+    },
+    "letters": {
+      "name": "Letters and Applications",
+      "scope": "exam"
+    },
+    "passage": {
+      "name": "Unseen Passage",
+      "scope": "exam"
+    },
+    "phrasal": {
+      "name": "Phrasal Verbs",
+      "scope": "exam"
+    },
+    "noun": {
+      "name": "Noun Clauses and Relative Clauses",
+      "scope": "exam"
+    },
+    "clause": {
+      "name": "Adverb Clauses",
+      "scope": "exam"
+    },
+    "voice": {
+      "name": "The Passive",
+      "scope": "exam"
+    },
+    "speech": {
+      "name": "Direct and Indirect Speech",
+      "scope": "exam"
+    }
+  },
+  "MTH": {
+    "linear": {
+      "name": "ସରଳ ସହସମୀକରଣ",
+      "scope": "exam"
+    },
+    "quad": {
+      "name": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+      "scope": "exam"
+    },
+    "coord": {
+      "name": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+      "scope": "exam"
+    },
+    "ap": {
+      "name": "ସମାନ୍ତର ପ୍ରଗତି",
+      "scope": "exam"
+    },
+    "prob": {
+      "name": "ସମ୍ଭାବ୍ୟତା",
+      "scope": "exam"
+    },
+    "stats": {
+      "name": "ପରିସଂଖ୍ୟାନ",
+      "scope": "exam"
+    },
+    "roadmath": {
+      "name": "ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା",
+      "scope": "exam"
+    },
+    "circle": {
+      "name": "ବୃତ୍ତ",
+      "scope": "exam"
+    },
+    "tangent": {
+      "name": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+      "scope": "exam"
+    },
+    "similar": {
+      "name": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+      "scope": "exam"
+    },
+    "trig": {
+      "name": "ତ୍ରିକୋଣମିତି",
+      "scope": "exam"
+    },
+    "measure": {
+      "name": "ପରିମିତି",
+      "scope": "exam"
+    },
+    "draw": {
+      "name": "ଅଙ୍କନ",
+      "scope": "exam"
+    }
+  },
+  "GSC": {
+    "equation": {
+      "name": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+      "scope": "exam"
+    },
+    "base": {
+      "name": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+      "scope": "exam"
+    },
+    "metal": {
+      "name": "ଧାତୁ ଓ ଅଧାତୁ",
+      "scope": "exam"
+    },
+    "lens": {
+      "name": "ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ",
+      "scope": "exam"
+    },
+    "eye": {
+      "name": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+      "scope": "exam"
+    },
+    "carbon": {
+      "name": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+      "scope": "exam"
+    },
+    "period": {
+      "name": "ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ",
+      "scope": "exam"
+    },
+    "current": {
+      "name": "ବିଦ୍ୟୁତ୍",
+      "scope": "exam"
+    },
+    "magnet": {
+      "name": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+      "scope": "exam"
+    },
+    "nutrition": {
+      "name": "ପୋଷଣ",
+      "scope": "exam"
+    },
+    "resp": {
+      "name": "ଶ୍ୱସନ",
+      "scope": "exam"
+    },
+    "transport": {
+      "name": "ପରିବହନ",
+      "scope": "exam"
+    },
+    "excrete": {
+      "name": "ରେଚନ",
+      "scope": "exam"
+    },
+    "control": {
+      "name": "ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ",
+      "scope": "exam"
+    },
+    "repro": {
+      "name": "ଜନନ",
+      "scope": "exam"
+    },
+    "mendel": {
+      "name": "ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ",
+      "scope": "exam"
+    },
+    "energy": {
+      "name": "ଶକ୍ତିର ଉତ୍ସ",
+      "scope": "exam"
+    },
+    "environ": {
+      "name": "ଆମ ପରିବେଶ",
+      "scope": "exam"
+    },
+    "conserve": {
+      "name": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+      "scope": "exam"
+    },
+    "covid": {
+      "name": "କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା",
+      "scope": "exam"
+    }
+  },
+  "SSC": {
+    "gandhiage": {
+      "name": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+      "scope": "exam"
+    },
+    "utkal": {
+      "name": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+      "scope": "exam"
+    },
+    "plan": {
+      "name": "୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ",
+      "scope": "exam"
+    },
+    "odGrowth": {
+      "name": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+      "scope": "exam"
+    },
+    "states": {
+      "name": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+      "scope": "exam"
+    },
+    "democracy": {
+      "name": "ଭାରତରେ ଗଣତନ୍ତ୍ର",
+      "scope": "exam"
+    },
+    "road": {
+      "name": "ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ",
+      "scope": "exam"
+    },
+    "foreign": {
+      "name": "ଭାରତର ବୈଦେଶିକ ନୀତି",
+      "scope": "exam"
+    },
+    "resource": {
+      "name": "ସମ୍ବଳ",
+      "scope": "exam"
+    },
+    "biotic": {
+      "name": "ଜୈବ ସମ୍ବଳ",
+      "scope": "exam"
+    },
+    "water": {
+      "name": "ଜଳ ସମ୍ବଳ",
+      "scope": "exam"
+    },
+    "mineral": {
+      "name": "ଖଣିଜ ସମ୍ବଳ",
+      "scope": "exam"
+    },
+    "energy": {
+      "name": "ଶକ୍ତି ସମ୍ବଳ",
+      "scope": "exam"
+    },
+    "agri": {
+      "name": "କୃଷି",
+      "scope": "exam"
+    },
+    "industry": {
+      "name": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+      "scope": "exam"
+    },
+    "hazard": {
+      "name": "ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା",
+      "scope": "exam"
+    },
+    "trade": {
+      "name": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ",
+      "scope": "exam"
+    },
+    "develop": {
+      "name": "ଆର୍ଥିକ ବିକାଶ",
+      "scope": "exam"
+    },
+    "economy": {
+      "name": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+      "scope": "exam"
+    },
+    "entre": {
+      "name": "ଉଦ୍ୟୋଗ ବିକାଶ",
+      "scope": "exam"
+    }
+  },
+  "TLH": {
+    "doha": {
+      "name": "अनमोल वाणी",
+      "scope": "exam"
+    },
+    "man": {
+      "name": "मनुष्यता",
+      "scope": "exam"
+    },
+    "sweet": {
+      "name": "मधुर भाषण",
+      "scope": "exam"
+    },
+    "gender": {
+      "name": "संज्ञा, लिंग और वचन",
+      "scope": "exam"
+    },
+    "karak": {
+      "name": "कारक और परसर्ग",
+      "scope": "exam"
+    },
+    "trans": {
+      "name": "अनुवाद",
+      "scope": "exam"
+    },
+    "straw": {
+      "name": "एक तिनका",
+      "scope": "exam"
+    },
+    "bodh": {
+      "name": "बोध",
+      "scope": "exam"
+    },
+    "vivek": {
+      "name": "देशप्रेमी संन्यासी",
+      "scope": "exam"
+    },
+    "adj": {
+      "name": "सर्वनाम, विशेषण और अव्यय",
+      "scope": "exam"
+    },
+    "passage": {
+      "name": "अपठित अनुच्छेद",
+      "scope": "exam"
+    },
+    "moon": {
+      "name": "चाँद का झिंगोला",
+      "scope": "exam"
+    },
+    "nest": {
+      "name": "नीड़ का निर्माण फिर-फिर",
+      "scope": "exam"
+    },
+    "thorn": {
+      "name": "काँटे कम-से-कम मत बोओ",
+      "scope": "exam"
+    },
+    "gillu": {
+      "name": "गिल्लू",
+      "scope": "exam"
+    },
+    "verb": {
+      "name": "क्रिया, काल और क्रिया के भेद",
+      "scope": "exam"
+    },
+    "vocab": {
+      "name": "विलोम और पर्यायवाची",
+      "scope": "exam"
+    },
+    "janani": {
+      "name": "जननी जन्मभूमि",
+      "scope": "exam"
+    },
+    "affix": {
+      "name": "उपसर्ग और प्रत्यय",
+      "scope": "exam"
+    }
+  },
+  "TLS": {
+    "upamanyu": {
+      "name": "सुशिष्यः उपमन्युः",
+      "scope": "exam"
+    },
+    "child": {
+      "name": "शिशुवात्सल्यम्",
+      "scope": "exam"
+    },
+    "asadhya": {
+      "name": "असाध्यसाधनम्",
+      "scope": "exam"
+    },
+    "tyag": {
+      "name": "सन्निमित्ते वरं त्यागः",
+      "scope": "exam"
+    },
+    "buddhi": {
+      "name": "बुद्धिर्यस्य बलं तस्य",
+      "scope": "exam"
+    },
+    "stri": {
+      "name": "स्त्रीप्रत्ययाः",
+      "scope": "exam"
+    },
+    "trans": {
+      "name": "अनुवादः",
+      "scope": "exam"
+    },
+    "sandhi": {
+      "name": "सन्धिः",
+      "scope": "exam"
+    },
+    "karak": {
+      "name": "कारकविभक्तिः",
+      "scope": "exam"
+    },
+    "jackal": {
+      "name": "सिंहशृगालशिशुकथा",
+      "scope": "exam"
+    },
+    "rama": {
+      "name": "सीतायाः वनगमनम्",
+      "scope": "exam"
+    },
+    "yash": {
+      "name": "यशोदेहेन जीवति",
+      "scope": "exam"
+    },
+    "dam": {
+      "name": "हीराकुदबन्धः",
+      "scope": "exam"
+    },
+    "samas": {
+      "name": "समासः",
+      "scope": "exam"
+    },
+    "yaksha": {
+      "name": "युधिष्ठिरयक्षसंवादः",
+      "scope": "exam"
+    },
+    "env": {
+      "name": "भौतिकं पर्यावरणम्",
+      "scope": "exam"
+    },
+    "viveka": {
+      "name": "स्वामी विवेकानन्दः",
+      "scope": "exam"
+    },
+    "para": {
+      "name": "परबुद्धिर्भयङ्करी",
+      "scope": "exam"
+    },
+    "sarva": {
+      "name": "सर्वंसहा",
+      "scope": "exam"
+    },
+    "daan": {
+      "name": "किं फलमस्ति दानस्य?",
+      "scope": "exam"
+    },
+    "ahimsa": {
+      "name": "अहिंसाचरणम्",
+      "scope": "exam"
+    },
+    "flag": {
+      "name": "अस्माकं राष्ट्रियः ध्वजः",
+      "scope": "exam"
+    },
+    "krit": {
+      "name": "कृदन्ताः",
+      "scope": "exam"
+    }
+  }
+}

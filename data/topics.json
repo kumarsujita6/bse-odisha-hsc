@@ -488,5 +488,30 @@
     "subject": "MTH",
     "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
     "topic": "ସ୍ଥାନାଙ୍କ ଅକ୍ଷ ଓ ପାଦ"
+  },
+  "sle-grain": {
+    "subject": "SLE",
+    "chapter": "A Grain as Big as a Hen’s Egg",
+    "topic": "A Grain as Big as a Hen’s Egg"
+  },
+  "sle-tiger": {
+    "subject": "SLE",
+    "chapter": "A Tiger in the House",
+    "topic": "A Tiger in the House"
+  },
+  "sle-beggar": {
+    "subject": "SLE",
+    "chapter": "The Beggar",
+    "topic": "The Beggar"
+  },
+  "sle-sent": {
+    "subject": "SLE",
+    "chapter": "Types of Sentences",
+    "topic": "Types of Sentences"
+  },
+  "sle-tense": {
+    "subject": "SLE",
+    "chapter": "Tense Revisited",
+    "topic": "Tense Revisited"
   }
 }
