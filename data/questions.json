@@ -1267,7 +1267,9 @@
     "number": "42",
     "topic": "sentence",
     "marks": 1,
-    "summary": "ବାକ୍ୟାଂଶର ଲକ୍ଷଣ ଚିହ୍ନଟ।"
+    "summary": "ବାକ୍ୟାଂଶର ଲକ୍ଷଣ ଚିହ୍ନଟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "C"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:43",
@@ -1276,7 +1278,9 @@
     "number": "43",
     "topic": "sentence",
     "marks": 1,
-    "summary": "ପ୍ରଦତ୍ତ ବାକ୍ୟରୁ କର୍ମ ଚିହ୍ନଟ।"
+    "summary": "ପ୍ରଦତ୍ତ ବାକ୍ୟରୁ କର୍ମ ଚିହ୍ନଟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "B"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:44",
@@ -1285,7 +1289,16 @@
     "number": "44",
     "topic": "sentence",
     "marks": 1,
-    "summary": "ଗୋଟିଏ ସମାପିକା କ୍ରିୟା ଥିବା ବାକ୍ୟର ପ୍ରକାର।"
+    "summary": "ଗୋଟିଏ ସମାପିକା କ୍ରିୟା ଥିବା ବାକ୍ୟର ପ୍ରକାର।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "D",
+    "keyNote": "The handwritten tick is on option C. The printed definition describes a simple sentence, which is option D.",
+    "originalOptions": [
+      "ମିଶ୍ର",
+      "ଜଟିଳ",
+      "ଯୌଗିକ",
+      "ସରଳ"
+    ]
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:45",
@@ -1303,7 +1316,9 @@
     "number": "46",
     "topic": "figure",
     "marks": 1,
-    "summary": "ନଟବାଣୀ ଛନ୍ଦର ପ୍ରତି ପାଦରେ ଅକ୍ଷର ସଂଖ୍ୟା।"
+    "summary": "ନଟବାଣୀ ଛନ୍ଦର ପ୍ରତି ପାଦରେ ଅକ୍ଷର ସଂଖ୍ୟା।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "C"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:48",
@@ -1339,7 +1354,9 @@
     "number": "38",
     "topic": "sentence",
     "marks": 1,
-    "summary": "କଥକର ଭାବରୁ ଆଶ୍ଚର୍ଯ୍ୟ ପ୍ରକାଶ କରୁଥିବା ବାକ୍ୟ ଚିହ୍ନଟ।"
+    "summary": "କଥକର ଭାବରୁ ଆଶ୍ଚର୍ଯ୍ୟ ପ୍ରକାଶ କରୁଥିବା ବାକ୍ୟ ଚିହ୍ନଟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "D"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:40",
@@ -1348,7 +1365,9 @@
     "number": "40",
     "topic": "retro",
     "marks": 1,
-    "summary": "ଣତ୍ୱ ବିଧିର ଅର୍ଥ ଚିହ୍ନଟ।"
+    "summary": "ଣତ୍ୱ ବିଧିର ଅର୍ଥ ଚିହ୍ନଟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "A"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:41",
@@ -1411,7 +1430,9 @@
     "number": "49",
     "topic": "idiom",
     "marks": 1,
-    "summary": "ଓଟ ଓ ଜିରା ସମ୍ବନ୍ଧୀୟ ଉକ୍ତିର ଲାକ୍ଷଣିକ ଅର୍ଥ।"
+    "summary": "ଓଟ ଓ ଜିରା ସମ୍ବନ୍ଧୀୟ ଉକ୍ତିର ଲାକ୍ଷଣିକ ଅର୍ଥ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "D"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:50",
@@ -2328,7 +2349,9 @@
     "number": "1",
     "topic": "utkalPoem",
     "marks": 1,
-    "summary": "କବିତାରେ ଉତ୍କଳ ଜନନୀଙ୍କ ଶରୀରକୁ ଧୋଉଥିବା ଜଳର ପରିଚୟ।"
+    "summary": "କବିତାରେ ଉତ୍କଳ ଜନନୀଙ୍କ ଶରୀରକୁ ଧୋଉଥିବା ଜଳର ପରିଚୟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "C"
   },
   {
     "id": "odia-flo-ar-01-set-a-2024:FLO:2",
@@ -2337,7 +2360,9 @@
     "number": "2",
     "topic": "utkalPoem",
     "marks": 1,
-    "summary": "ଉତ୍କଳ କାହାର ବାସଭୂମି ବୋଲି କବି କହିଛନ୍ତି।"
+    "summary": "ଉତ୍କଳ କାହାର ବାସଭୂମି ବୋଲି କବି କହିଛନ୍ତି।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "B"
   },
   {
     "id": "odia-flo-ar-01-set-a-2024:FLO:3",
@@ -2346,7 +2371,9 @@
     "number": "3",
     "topic": "bhima",
     "marks": 1,
-    "summary": "ଶତ୍ରୁ ପ୍ରବେଶ କଲେ ଧ୍ୱଂସ ହେବାର ବର୍ଣ୍ଣନା ସହ ସମ୍ପୃକ୍ତ ସ୍ଥାନ ଚିହ୍ନଟ।"
+    "summary": "ଶତ୍ରୁ ପ୍ରବେଶ କଲେ ଧ୍ୱଂସ ହେବାର ବର୍ଣ୍ଣନା ସହ ସମ୍ପୃକ୍ତ ସ୍ଥାନ ଚିହ୍ନଟ।",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "A"
   },
   {
     "id": "odia-flo-ar-01-set-b-2025:FLO:2",
@@ -2849,5 +2876,27 @@
     "optionReview": "All four printed choices read against the scan.",
     "answerKey": "B",
     "keyNote": "Time context is under-specified on the printed paper. Letter is the conventional reading, alternatives are possible. Practice supplies explicit context."
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2024:FLO:5",
+    "paper": "odia-flo-ar-01-set-a-2024",
+    "page": 2,
+    "number": "5",
+    "topic": "raghab",
+    "marks": 1,
+    "summary": "Sound associated with the falling mountain pieces.",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "B"
+  },
+  {
+    "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:42",
+    "paper": "odia-part-1-ar-01-flo-set-a-2026",
+    "page": 8,
+    "number": "42",
+    "topic": "retro",
+    "marks": 1,
+    "summary": "Spelling of Draupadi’s patronymic.",
+    "optionReview": "All four original options read on the source page.",
+    "answerKey": "C"
   }
 ]

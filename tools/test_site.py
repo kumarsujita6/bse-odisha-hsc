@@ -23,8 +23,9 @@ url=os.environ.get('HSC_TEST_URL',local_url)
 errors=[]
 def run():
     with sync_playwright() as driver:
-        browser=driver.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
-        p=browser.new_page(viewport={'width':1280,'height':850})
+        proxy = os.environ.get('HSC_TEST_PROXY')
+        browser=driver.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'], proxy={'server':proxy} if proxy else None)
+        p=browser.new_page(viewport={'width':1280,'height':850}, ignore_https_errors=bool(os.environ.get('HSC_TEST_TRUST_PROXY')))
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.on('response',lambda r:errors.append(str(r.status)+' '+r.url) if r.status>=400 else None)
         p.goto(url)
@@ -82,7 +83,20 @@ def run():
         select('year','2019');select('subject','FLO');p.locator('.archive-row summary').click()
         assert 'disabled' in p.locator('#results').inner_text()
         view('sheets');select('subject','MTH');assert 'π' in p.locator('.sheet').inner_text()
-        view('mock');p.locator('[data-startexam="GSC"]').click()
+        view('mock')
+        for subject in data('mock'):
+            if subject=='GSC': continue
+            p.locator('[data-startexam="'+subject+'"]').click()
+            assert count('[data-examq]')==50
+            spec=data('mock')[subject]
+            exam=p.evaluate("JSON.parse(localStorage.getItem('hsc27-exam-v1'))")
+            source={q['id']:q for q in data('bank/'+subject)}
+            for part,plan in zip(exam['sections'],spec['sections']):
+                assert len(part['mcqs'])==plan['mcq']
+                for pair in part['blocks']:
+                    assert len(set(pair))==2 and all(source[k]['chapter'] in plan['chapters'] for k in pair)
+            p.click('#examfinish');p.click('#confirmfinish');p.click('#resetexam')
+        p.locator('[data-startexam="GSC"]').click()
         assert count('[data-examq]')==50 and count('[data-slot]')==18
         p.locator('[data-examq] input').first.check()
         p.locator('[data-alt="0-0"]').nth(1).check()

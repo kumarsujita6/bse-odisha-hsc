@@ -23,13 +23,13 @@ Research snapshot, 29 November 2026. The register tracks all seven subjects from
 
 | Subject | Located examination years | Years with reviewed entries | Checked locations | Student questions with answers |
 |:---|:---|:---|---:|---:|
-| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 44 | 41 |
-| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 118 | 131 |
-| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 76 |
-| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 98 |
-| Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 47 |
-| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 71 |
-| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 70 |
+| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 46 | 108 |
+| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 118 | 152 |
+| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 148 |
+| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 175 |
+| Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 127 |
+| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 101 |
+| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 100 |
 
 ## Extraction and remaining verification
 
@@ -59,7 +59,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2026 | MTH | [mathematics-mth-part-1-ar-axr-16-set-b-2026](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.pdf) | scan, annual | 22 | 2 |
 | 2026 | MTH | [mathematics-mth-part-2-ar-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.pdf) | scan, annual | 12 | 22 |
 | 2026 | FLO | [odia-flo-ar-01-set-d-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.pdf) | scan, annual | 9 | 2 |
-| 2026 | FLO | [odia-part-1-ar-01-flo-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.pdf) | scan, annual | 9 | 10 |
+| 2026 | FLO | [odia-part-1-ar-01-flo-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.pdf) | scan, annual | 9 | 11 |
 | 2026 | FLO | [odia-part-1-ar-01-flo-set-b-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.pdf) | scan, annual | 9 | 2 |
 | 2026 | GSC | [physical-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 12 | 2 |
 | 2026 | SSC | [social-science-ssc-part-1-ar-17-set-c-2026](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.pdf) | scan, annual | 14 | 3 |
@@ -83,7 +83,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2024 | TLH | [hindi-ar-axr-10-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-ar-axr-10-set-a-2024.pdf) | scan, annual | 5 | 9 |
 | 2024 | MTH | [mathematics-ar-axr-15-mth-set-d-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.pdf) | scan, annual | 15 | 3 |
 | 2024 | MTH | [mathematics-mth-ar-axr-15-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.pdf) | scan, annual | 15 | 2 |
-| 2024 | FLO | [odia-flo-ar-01-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.pdf) | scan, annual | 7 | 3 |
+| 2024 | FLO | [odia-flo-ar-01-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.pdf) | scan, annual | 7 | 4 |
 | 2024 | TLS | [sanskrit-tlh-tls-11-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.pdf) | scan, annual | 10 | 7 |
 | 2024 | GSC | [science-general-ar-16-gsc-set-b-2024](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.pdf) | scan, annual | 14 | 6 |
 | 2024 | SSC | [social-science-ar-17-ssc-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.pdf) | scan, annual | 14 | 4 |

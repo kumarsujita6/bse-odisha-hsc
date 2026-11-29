@@ -64,5 +64,103 @@
         ]
       }
     ]
+  },
+  "SSC": {
+    "minutes": 150,
+    "note": "ବୋର୍ଡ ଢାଞ୍ଚା ଅନୁଯାୟୀ ପ୍ରତି ଅର୍ଦ୍ଧରେ ୨୫ ଅଙ୍କର MCQ ଓ ୨୫ ଅଙ୍କର ଲିଖିତ ପ୍ରଶ୍ନ। ପ୍ରତି ଅର୍ଦ୍ଧରେ ରାଜନୀତି ବିଜ୍ଞାନ ବା ଅର୍ଥନୀତିର ଲିଖିତ ଅଙ୍କ ୩+୨+୨। ଏହି ଅଭ୍ୟାସରେ ଅର୍ଦ୍ଧ ପିଛା MCQ ୨୦+୫ ବାଛାଯାଇଛି।",
+    "sections": [
+      {
+        "name": "ଇତିହାସ",
+        "chapters": [
+          "gandhiage",
+          "utkal",
+          "plan",
+          "odGrowth",
+          "states"
+        ],
+        "mcq": 20,
+        "written": [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ରାଜନୀତି ବିଜ୍ଞାନ",
+        "chapters": [
+          "democracy",
+          "road",
+          "foreign"
+        ],
+        "mcq": 5,
+        "written": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ଭୂଗୋଳ",
+        "chapters": [
+          "resource",
+          "biotic",
+          "water",
+          "mineral",
+          "energy",
+          "agri",
+          "industry",
+          "hazard",
+          "trade"
+        ],
+        "mcq": 20,
+        "written": [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ଅର୍ଥନୀତି",
+        "chapters": [
+          "develop",
+          "economy",
+          "entre"
+        ],
+        "mcq": 5,
+        "written": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ]
   }
 }

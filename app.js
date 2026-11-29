@@ -96,7 +96,7 @@ function subjectsView(){
 
 function evidence(row,opened){
  const {q,refs,cat}=row,years=yearsOf(refs),n=stats.years[q.s].length;
- const e=refs.length?'<p>'+esc(cat==='concept'?'ଏଗୁଡ଼ିକ ବିଷୟଧାରଣାର ପ୍ରମାଣ। ଏହି ଅଭ୍ୟାସ ପ୍ରଶ୍ନଟି ପ୍ରତି ବର୍ଷ ଆସିଥିବାର ଅର୍ଥ ନୁହେଁ।':'ମୂଳ ପ୍ରଶ୍ନ ସ୍ଥାନ ସହ ଏହି ସ୍ୱରଚିତ ଅଭ୍ୟାସର ସମ୍ପର୍କ ଅଛି।')+'</p><p>'+years.length+'ଟି ଭିନ୍ନ ବର୍ଷ ('+years.join(', ')+') · ଏହି ବିଷୟରେ ଯାଞ୍ଚ ହୋଇଥିବା ବର୍ଷ '+n+' ('+stats.years[q.s].join(', ')+')।</p><ul>'+refs.map(h=>'<li>'+qsource(papers[h.paper],h)+(h.keyNote?' · '+esc(h.keyNote):'')+'</li>').join('')+'</ul>':'<p>ପାଠ୍ୟକ୍ରମ ଆଧାରିତ ସ୍ୱରଚିତ ଅଭ୍ୟାସ। ଏହି ପ୍ରଶ୍ନ ପାଇଁ ପରୀକ୍ଷା ବର୍ଷ ଦାବି କରାଯାଇନାହିଁ।</p>';
+ const e=refs.length?'<p>'+esc(cat==='concept'?'ଏଗୁଡ଼ିକ ବିଷୟଧାରଣାର ପ୍ରମାଣ। ଏହି ଅଭ୍ୟାସ ପ୍ରଶ୍ନଟି ପ୍ରତି ବର୍ଷ ଆସିଥିବାର ଅର୍ଥ ନୁହେଁ।':'ମୂଳ ପ୍ରଶ୍ନ ସ୍ଥାନ ସହ ଏହି ସ୍ୱରଚିତ ଅଭ୍ୟାସର ସମ୍ପର୍କ ଅଛି।')+'</p><p>'+years.length+'ଟି ଭିନ୍ନ ବର୍ଷ ('+years.join(', ')+') · ଏହି ବିଷୟରେ ଯାଞ୍ଚ ହୋଇଥିବା ବର୍ଷ '+n+' ('+stats.years[q.s].join(', ')+')।</p><ul>'+refs.map(h=>'<li>'+qsource(papers[h.paper],h)+(h.originalOptions?' · '+h.originalOptions.map((o,i)=>String.fromCharCode(65+i)+'. '+esc(o)).join(', '):'')+(h.answerKey?' · ମୂଳ ବିକଳ୍ପ '+esc(h.answerKey):'')+(h.keyNote?' · '+esc(h.keyNote):'')+'</li>').join('')+'</ul>':'<p>ପାଠ୍ୟକ୍ରମ ଆଧାରିତ ସ୍ୱରଚିତ ଅଭ୍ୟାସ। ଏହି ପ୍ରଶ୍ନ ପାଇଁ ପରୀକ୍ଷା ବର୍ଷ ଦାବି କରାଯାଇନାହିଁ।</p>';
  return '<details class="evidence"'+(opened?' open':'')+'><summary>ଉତ୍ସ ଓ ଗଣନା · Evidence</summary>'+e+link(syllabus.url+'#page='+syllabus.subjects[q.s].page,'ବୋର୍ଡ ପାଠ୍ୟକ୍ରମ')+' · '+link(books,'ପାଠ୍ୟପୁସ୍ତକ')+'</details>';
 }
 function reason(q){

@@ -4,16 +4,16 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 41 | 150 | 8 | 33 | 7 | 27 | 27 |
-| SLE | 131 | 150 | 54 | 77 | 42 | 29 | 29 |
-| MTH | 76 | 200 | 21 | 55 | 53 | 13 | 13 |
-| GSC | 98 | 200 | 53 | 45 | 25 | 20 | 20 |
-| SSC | 47 | 200 | 23 | 24 | 13 | 20 | 20 |
-| TLS | 71 | 100 | 24 | 47 | 2 | 23 | 23 |
-| TLH | 70 | 100 | 21 | 49 | 6 | 19 | 19 |
-| **Total** | 534 | 1100 | 204 | 330 | 148 | 151 | 151 |
+| FLO | 108 | 150 | 25 | 83 | 24 | 27 | 27 |
+| SLE | 152 | 150 | 58 | 94 | 44 | 29 | 29 |
+| MTH | 148 | 200 | 21 | 127 | 84 | 13 | 13 |
+| GSC | 175 | 200 | 94 | 81 | 40 | 20 | 20 |
+| SSC | 127 | 200 | 69 | 58 | 32 | 20 | 20 |
+| TLS | 101 | 100 | 28 | 73 | 2 | 23 | 23 |
+| TLH | 100 | 100 | 21 | 79 | 6 | 19 | 19 |
+| **Total** | 911 | 1100 | 316 | 595 | 232 | 151 | 151 |
 
-66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 304 historical locations have been indexed. 70 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 306 historical locations have been indexed. 82 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
 The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 43 granular topics observed in two or more years. Different sets in one year contribute once. The Repetitions view only shows groups with an authored representative. It includes the sources for every year used.
 
@@ -49,13 +49,13 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | mathematics-mth-part-1-ar-15-set-a-2026 | 15 | 1 | 2 | 1 |
 | mathematics-mth-part-1-ar-axr-16-set-b-2026 | 22 | 2 | 2 | 1 |
 | mathematics-mth-part-2-ar-15-set-a-2026 | 12 | 22 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1 |
-| odia-flo-ar-01-set-a-2024 | 7 | 3 | 2 | 1 |
+| odia-flo-ar-01-set-a-2024 | 7 | 4 | 2 | 1 |
 | odia-flo-ar-01-set-a-2025 | 11 | 3 | 2, 3 | 1 |
 | odia-flo-ar-01-set-b-2025 | 11 | 2 | 2 | 1 |
 | odia-flo-ar-01-set-d-2022 | 10 | 9 | 9, 10 | 1 |
 | odia-flo-ar-01-set-d-2025 | 11 | 1 | 2 | 1 |
 | odia-flo-ar-01-set-d-2026 | 9 | 2 | 2 | 1 |
-| odia-part-1-ar-01-flo-set-a-2026 | 9 | 10 | 8, 9 | 1 |
+| odia-part-1-ar-01-flo-set-a-2026 | 9 | 11 | 8, 9 | 1 |
 | odia-part-1-ar-01-flo-set-b-2026 | 9 | 2 | 8 | 1 |
 | physical-science-gsc-part-1-ar-axr-15-set-a-2026 | 12 | 2 | 3 | 1 |
 | sa2-english-ar-axr-07-sle-set-d-2023 | 7 | 12 | 6, 7 | 1 |
@@ -83,157 +83,157 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 
 | Subject | Chapter or teaching unit | Current items | Board scope |
 | --- | --- | ---: | --- |
-| FLO | ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ | 2 | exam |
-| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 2 | exam |
-| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 2 | exam |
-| FLO | ଜନ୍ମଭୂମି | 1 | exam |
-| FLO | କାଠ | 2 | exam |
-| FLO | ବାକ୍ୟ ବିଚାର | 4 | exam |
+| FLO | ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ | 7 | exam |
+| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 7 | exam |
+| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 5 | exam |
+| FLO | ଜନ୍ମଭୂମି | 3 | exam |
+| FLO | କାଠ | 4 | exam |
+| FLO | ବାକ୍ୟ ବିଚାର | 10 | exam |
 | FLO | ରଚନା | 1 | exam |
-| FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 2 | exam |
-| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 2 | exam |
-| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 1 | exam |
-| FLO | କାଳର କପୋଳ ତଳେ | 1 | exam |
-| FLO | ଫଲ୍‌ଗୁ | 1 | exam |
-| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 2 | exam |
-| FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 1 | practice |
-| FLO | ଅନୁଚ୍ଛେଦ | 1 | exam |
-| FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 1 | exam |
-| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 1 | exam |
-| FLO | ଜାଗ ବନ୍ଧନହରା | 1 | exam |
-| FLO | ସର୍ବଂସହା ମାଟି | 1 | exam |
-| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 1 | exam |
-| FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 1 | exam |
-| FLO | କୋଣାର୍କ | 1 | exam |
-| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 2 | exam |
-| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 4 | exam |
-| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 1 | exam |
-| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 1 | exam |
-| FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 1 | practice |
-| SLE | All Things Bright and Beautiful | 5 | exam |
-| SLE | A Letter to God | 7 | exam |
-| SLE | At the High School | 3 | exam |
+| FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 6 | exam |
+| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 4 | exam |
+| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 3 | exam |
+| FLO | କାଳର କପୋଳ ତଳେ | 3 | exam |
+| FLO | ଫଲ୍‌ଗୁ | 3 | exam |
+| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 6 | exam |
+| FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 2 | practice |
+| FLO | ଅନୁଚ୍ଛେଦ | 2 | exam |
+| FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 2 | exam |
+| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 5 | exam |
+| FLO | ଜାଗ ବନ୍ଧନହରା | 3 | exam |
+| FLO | ସର୍ବଂସହା ମାଟି | 3 | exam |
+| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 3 | exam |
+| FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 3 | exam |
+| FLO | କୋଣାର୍କ | 3 | exam |
+| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 6 | exam |
+| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 7 | exam |
+| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 2 | exam |
+| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 3 | exam |
+| FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 2 | practice |
+| SLE | All Things Bright and Beautiful | 6 | exam |
+| SLE | A Letter to God | 8 | exam |
+| SLE | At the High School | 4 | exam |
 | SLE | A Tiger in the House | 5 | exam |
-| SLE | The Solitary Reaper | 5 | exam |
-| SLE | Festivals of North-East India | 3 | exam |
+| SLE | The Solitary Reaper | 6 | exam |
+| SLE | Festivals of North-East India | 4 | exam |
 | SLE | The Beggar | 5 | exam |
 | SLE | A Great Son of India | 1 | reading |
 | SLE | Air Pollution: A Hidden Menace | 5 | exam |
 | SLE | Village Song | 5 | exam |
 | SLE | The Flower-School | 3 | exam |
 | SLE | The Village Judge | 3 | exam |
-| SLE | A Grain as Big as a Hen’s Egg | 5 | exam |
+| SLE | A Grain as Big as a Hen’s Egg | 6 | exam |
 | SLE | From the Formalin Jar | 3 | exam |
 | SLE | School’s Goodbye | 3 | exam |
-| SLE | Tense Revisited | 8 | exam |
-| SLE | Types of Sentences | 6 | exam |
-| SLE | Subject Verb Agreement | 6 | exam |
-| SLE | Essay | 1 | exam |
-| SLE | Translation and Reporting | 4 | exam |
-| SLE | Non-finite Verb Forms | 5 | exam |
-| SLE | Prepositions | 5 | exam |
-| SLE | Letters and Applications | 2 | exam |
-| SLE | Unseen Passage | 4 | exam |
-| SLE | Phrasal Verbs | 6 | exam |
-| SLE | Noun Clauses and Relative Clauses | 6 | exam |
-| SLE | Adverb Clauses | 6 | exam |
-| SLE | The Passive | 6 | exam |
+| SLE | Tense Revisited | 9 | exam |
+| SLE | Types of Sentences | 7 | exam |
+| SLE | Subject Verb Agreement | 7 | exam |
+| SLE | Essay | 2 | exam |
+| SLE | Translation and Reporting | 6 | exam |
+| SLE | Non-finite Verb Forms | 6 | exam |
+| SLE | Prepositions | 6 | exam |
+| SLE | Letters and Applications | 3 | exam |
+| SLE | Unseen Passage | 6 | exam |
+| SLE | Phrasal Verbs | 7 | exam |
+| SLE | Noun Clauses and Relative Clauses | 7 | exam |
+| SLE | Adverb Clauses | 7 | exam |
+| SLE | The Passive | 7 | exam |
 | SLE | Direct and Indirect Speech | 5 | exam |
-| MTH | ସରଳ ସହସମୀକରଣ | 7 | exam |
-| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 10 | exam |
-| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 6 | exam |
-| MTH | ସମାନ୍ତର ପ୍ରଗତି | 8 | exam |
-| MTH | ସମ୍ଭାବ୍ୟତା | 6 | exam |
-| MTH | ପରିସଂଖ୍ୟାନ | 7 | exam |
-| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 2 | exam |
-| MTH | ବୃତ୍ତ | 6 | exam |
-| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 4 | exam |
-| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 3 | exam |
-| MTH | ତ୍ରିକୋଣମିତି | 5 | exam |
-| MTH | ପରିମିତି | 8 | exam |
+| MTH | ସରଳ ସହସମୀକରଣ | 13 | exam |
+| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 18 | exam |
+| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 13 | exam |
+| MTH | ସମାନ୍ତର ପ୍ରଗତି | 13 | exam |
+| MTH | ସମ୍ଭାବ୍ୟତା | 11 | exam |
+| MTH | ପରିସଂଖ୍ୟାନ | 15 | exam |
+| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 6 | exam |
+| MTH | ବୃତ୍ତ | 12 | exam |
+| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 8 | exam |
+| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 8 | exam |
+| MTH | ତ୍ରିକୋଣମିତି | 11 | exam |
+| MTH | ପରିମିତି | 16 | exam |
 | MTH | ଅଙ୍କନ | 4 | exam |
-| GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 10 | exam |
-| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 8 | exam |
-| GSC | ଧାତୁ ଓ ଅଧାତୁ | 5 | exam |
-| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 5 | exam |
-| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 4 | exam |
-| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 6 | exam |
-| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 4 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ | 7 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 4 | exam |
-| GSC | ପୋଷଣ | 5 | exam |
-| GSC | ଶ୍ୱସନ | 4 | exam |
-| GSC | ପରିବହନ | 5 | exam |
-| GSC | ରେଚନ | 4 | exam |
-| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 4 | exam |
-| GSC | ଜନନ | 4 | exam |
-| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 5 | exam |
-| GSC | ଶକ୍ତିର ଉତ୍ସ | 3 | exam |
-| GSC | ଆମ ପରିବେଶ | 5 | exam |
-| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 4 | exam |
-| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 2 | exam |
-| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 4 | exam |
-| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 3 | exam |
-| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 3 | exam |
-| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 2 | exam |
-| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 4 | exam |
-| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 3 | exam |
-| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 2 | exam |
-| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 2 | exam |
-| SSC | ସମ୍ବଳ | 2 | exam |
-| SSC | ଜୈବ ସମ୍ବଳ | 2 | exam |
-| SSC | ଜଳ ସମ୍ବଳ | 2 | exam |
-| SSC | ଖଣିଜ ସମ୍ବଳ | 2 | exam |
-| SSC | ଶକ୍ତି ସମ୍ବଳ | 2 | exam |
-| SSC | କୃଷି | 2 | exam |
-| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 2 | exam |
-| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 2 | exam |
-| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 2 | exam |
-| SSC | ଆର୍ଥିକ ବିକାଶ | 2 | exam |
-| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 2 | exam |
-| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 2 | exam |
-| TLH | अनमोल वाणी | 4 | exam |
-| TLH | मनुष्यता | 3 | exam |
-| TLH | मधुर भाषण | 2 | exam |
-| TLH | संज्ञा, लिंग और वचन | 8 | exam |
-| TLH | कारक और परसर्ग | 6 | exam |
-| TLH | अनुवाद | 6 | exam |
-| TLH | एक तिनका | 3 | exam |
-| TLH | बोध | 3 | exam |
-| TLH | देशप्रेमी संन्यासी | 2 | exam |
-| TLH | सर्वनाम, विशेषण और अव्यय | 5 | exam |
-| TLH | अपठित अनुच्छेद | 4 | exam |
-| TLH | चाँद का झिंगोला | 2 | exam |
-| TLH | नीड़ का निर्माण फिर-फिर | 2 | exam |
-| TLH | काँटे कम-से-कम मत बोओ | 2 | exam |
-| TLH | गिल्लू | 6 | exam |
-| TLH | क्रिया, काल और क्रिया के भेद | 5 | exam |
-| TLH | विलोम और पर्यायवाची | 3 | exam |
-| TLH | जननी जन्मभूमि | 1 | exam |
-| TLH | उपसर्ग और प्रत्यय | 3 | exam |
-| TLS | सुशिष्यः उपमन्युः | 2 | exam |
-| TLS | शिशुवात्सल्यम् | 2 | exam |
-| TLS | असाध्यसाधनम् | 2 | exam |
-| TLS | सन्निमित्ते वरं त्यागः | 2 | exam |
-| TLS | बुद्धिर्यस्य बलं तस्य | 2 | exam |
-| TLS | स्त्रीप्रत्ययाः | 4 | exam |
-| TLS | अनुवादः | 7 | exam |
-| TLS | सन्धिः | 6 | exam |
-| TLS | कारकविभक्तिः | 6 | exam |
-| TLS | सिंहशृगालशिशुकथा | 3 | exam |
-| TLS | सीतायाः वनगमनम् | 2 | exam |
-| TLS | यशोदेहेन जीवति | 2 | exam |
-| TLS | हीराकुदबन्धः | 2 | exam |
-| TLS | समासः | 6 | exam |
-| TLS | युधिष्ठिरयक्षसंवादः | 2 | exam |
-| TLS | भौतिकं पर्यावरणम् | 5 | exam |
-| TLS | स्वामी विवेकानन्दः | 3 | exam |
-| TLS | परबुद्धिर्भयङ्करी | 2 | exam |
-| TLS | सर्वंसहा | 1 | exam |
-| TLS | किं फलमस्ति दानस्य? | 1 | exam |
-| TLS | अहिंसाचरणम् | 1 | exam |
-| TLS | अस्माकं राष्ट्रियः ध्वजः | 2 | exam |
-| TLS | कृदन्ताः | 6 | exam |
+| GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 16 | exam |
+| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 13 | exam |
+| GSC | ଧାତୁ ଓ ଅଧାତୁ | 11 | exam |
+| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 10 | exam |
+| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 9 | exam |
+| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 11 | exam |
+| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 9 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ | 12 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 8 | exam |
+| GSC | ପୋଷଣ | 9 | exam |
+| GSC | ଶ୍ୱସନ | 6 | exam |
+| GSC | ପରିବହନ | 10 | exam |
+| GSC | ରେଚନ | 6 | exam |
+| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 6 | exam |
+| GSC | ଜନନ | 8 | exam |
+| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 8 | exam |
+| GSC | ଶକ୍ତିର ଉତ୍ସ | 5 | exam |
+| GSC | ଆମ ପରିବେଶ | 8 | exam |
+| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 7 | exam |
+| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 3 | exam |
+| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 10 | exam |
+| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 9 | exam |
+| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 8 | exam |
+| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 6 | exam |
+| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 8 | exam |
+| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 9 | exam |
+| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 4 | exam |
+| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 5 | exam |
+| SSC | ସମ୍ବଳ | 6 | exam |
+| SSC | ଜୈବ ସମ୍ବଳ | 5 | exam |
+| SSC | ଜଳ ସମ୍ବଳ | 7 | exam |
+| SSC | ଖଣିଜ ସମ୍ବଳ | 5 | exam |
+| SSC | ଶକ୍ତି ସମ୍ବଳ | 5 | exam |
+| SSC | କୃଷି | 6 | exam |
+| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 5 | exam |
+| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 4 | exam |
+| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 6 | exam |
+| SSC | ଆର୍ଥିକ ବିକାଶ | 6 | exam |
+| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 7 | exam |
+| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 6 | exam |
+| TLH | अनमोल वाणी | 5 | exam |
+| TLH | मनुष्यता | 4 | exam |
+| TLH | मधुर भाषण | 3 | exam |
+| TLH | संज्ञा, लिंग और वचन | 10 | exam |
+| TLH | कारक और परसर्ग | 7 | exam |
+| TLH | अनुवाद | 8 | exam |
+| TLH | एक तिनका | 4 | exam |
+| TLH | बोध | 4 | exam |
+| TLH | देशप्रेमी संन्यासी | 3 | exam |
+| TLH | सर्वनाम, विशेषण और अव्यय | 7 | exam |
+| TLH | अपठित अनुच्छेद | 10 | exam |
+| TLH | चाँद का झिंगोला | 3 | exam |
+| TLH | नीड़ का निर्माण फिर-फिर | 3 | exam |
+| TLH | काँटे कम-से-कम मत बोओ | 3 | exam |
+| TLH | गिल्लू | 7 | exam |
+| TLH | क्रिया, काल और क्रिया के भेद | 7 | exam |
+| TLH | विलोम और पर्यायवाची | 5 | exam |
+| TLH | जननी जन्मभूमि | 2 | exam |
+| TLH | उपसर्ग और प्रत्यय | 5 | exam |
+| TLS | सुशिष्यः उपमन्युः | 3 | exam |
+| TLS | शिशुवात्सल्यम् | 3 | exam |
+| TLS | असाध्यसाधनम् | 3 | exam |
+| TLS | सन्निमित्ते वरं त्यागः | 3 | exam |
+| TLS | बुद्धिर्यस्य बलं तस्य | 3 | exam |
+| TLS | स्त्रीप्रत्ययाः | 6 | exam |
+| TLS | अनुवादः | 10 | exam |
+| TLS | सन्धिः | 8 | exam |
+| TLS | कारकविभक्तिः | 8 | exam |
+| TLS | सिंहशृगालशिशुकथा | 4 | exam |
+| TLS | सीतायाः वनगमनम् | 3 | exam |
+| TLS | यशोदेहेन जीवति | 3 | exam |
+| TLS | हीराकुदबन्धः | 3 | exam |
+| TLS | समासः | 8 | exam |
+| TLS | युधिष्ठिरयक्षसंवादः | 3 | exam |
+| TLS | भौतिकं पर्यावरणम् | 6 | exam |
+| TLS | स्वामी विवेकानन्दः | 4 | exam |
+| TLS | परबुद्धिर्भयङ्करी | 3 | exam |
+| TLS | सर्वंसहा | 2 | exam |
+| TLS | किं फलमस्ति दानस्य? | 2 | exam |
+| TLS | अहिंसाचरणम् | 2 | exam |
+| TLS | अस्माकं राष्ट्रियः ध्वजः | 3 | exam |
+| TLS | कृदन्ताः | 8 | exam |
 
 ## Continuation priorities
 
