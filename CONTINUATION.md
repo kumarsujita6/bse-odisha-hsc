@@ -4,14 +4,14 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 108 | 150 | 25 | 83 | 24 | 27 | 27 |
+| FLO | 150 | 150 | 41 | 109 | 34 | 27 | 27 |
 | SLE | 152 | 150 | 58 | 94 | 44 | 29 | 29 |
-| MTH | 148 | 200 | 21 | 127 | 84 | 13 | 13 |
-| GSC | 175 | 200 | 94 | 81 | 40 | 20 | 20 |
-| SSC | 127 | 200 | 69 | 58 | 32 | 20 | 20 |
+| MTH | 200 | 200 | 52 | 148 | 105 | 13 | 13 |
+| GSC | 200 | 200 | 94 | 106 | 51 | 20 | 20 |
+| SSC | 201 | 200 | 96 | 105 | 48 | 20 | 20 |
 | TLS | 101 | 100 | 28 | 73 | 2 | 23 | 23 |
 | TLH | 100 | 100 | 21 | 79 | 6 | 19 | 19 |
-| **Total** | 911 | 1100 | 316 | 595 | 232 | 151 | 151 |
+| **Total** | 1104 | 1100 | 390 | 714 | 290 | 151 | 151 |
 
 66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 306 historical locations have been indexed. 82 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
@@ -84,32 +84,32 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | Subject | Chapter or teaching unit | Current items | Board scope |
 | --- | --- | ---: | --- |
 | FLO | ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ | 7 | exam |
-| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 7 | exam |
+| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 8 | exam |
 | FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 5 | exam |
-| FLO | ଜନ୍ମଭୂମି | 3 | exam |
-| FLO | କାଠ | 4 | exam |
-| FLO | ବାକ୍ୟ ବିଚାର | 10 | exam |
-| FLO | ରଚନା | 1 | exam |
+| FLO | ଜନ୍ମଭୂମି | 4 | exam |
+| FLO | କାଠ | 5 | exam |
+| FLO | ବାକ୍ୟ ବିଚାର | 16 | exam |
+| FLO | ରଚନା | 3 | exam |
 | FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 6 | exam |
-| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 4 | exam |
-| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 3 | exam |
-| FLO | କାଳର କପୋଳ ତଳେ | 3 | exam |
-| FLO | ଫଲ୍‌ଗୁ | 3 | exam |
-| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 6 | exam |
-| FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 2 | practice |
-| FLO | ଅନୁଚ୍ଛେଦ | 2 | exam |
-| FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 2 | exam |
-| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 5 | exam |
-| FLO | ଜାଗ ବନ୍ଧନହରା | 3 | exam |
-| FLO | ସର୍ବଂସହା ମାଟି | 3 | exam |
-| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 3 | exam |
+| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 6 | exam |
+| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 4 | exam |
+| FLO | କାଳର କପୋଳ ତଳେ | 4 | exam |
+| FLO | ଫଲ୍‌ଗୁ | 5 | exam |
+| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 9 | exam |
+| FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 3 | practice |
+| FLO | ଅନୁଚ୍ଛେଦ | 4 | exam |
+| FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 4 | exam |
+| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 6 | exam |
+| FLO | ଜାଗ ବନ୍ଧନହରା | 5 | exam |
+| FLO | ସର୍ବଂସହା ମାଟି | 5 | exam |
+| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 5 | exam |
 | FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 3 | exam |
-| FLO | କୋଣାର୍କ | 3 | exam |
-| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 6 | exam |
-| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 7 | exam |
-| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 2 | exam |
-| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 3 | exam |
-| FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 2 | practice |
+| FLO | କୋଣାର୍କ | 5 | exam |
+| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 8 | exam |
+| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 10 | exam |
+| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 3 | exam |
+| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 4 | exam |
+| FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 3 | practice |
 | SLE | All Things Bright and Beautiful | 6 | exam |
 | SLE | A Letter to God | 8 | exam |
 | SLE | At the High School | 4 | exam |
@@ -139,59 +139,59 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | SLE | Adverb Clauses | 7 | exam |
 | SLE | The Passive | 7 | exam |
 | SLE | Direct and Indirect Speech | 5 | exam |
-| MTH | ସରଳ ସହସମୀକରଣ | 13 | exam |
-| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 18 | exam |
-| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 13 | exam |
-| MTH | ସମାନ୍ତର ପ୍ରଗତି | 13 | exam |
-| MTH | ସମ୍ଭାବ୍ୟତା | 11 | exam |
-| MTH | ପରିସଂଖ୍ୟାନ | 15 | exam |
-| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 6 | exam |
-| MTH | ବୃତ୍ତ | 12 | exam |
-| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 8 | exam |
-| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 8 | exam |
-| MTH | ତ୍ରିକୋଣମିତି | 11 | exam |
-| MTH | ପରିମିତି | 16 | exam |
-| MTH | ଅଙ୍କନ | 4 | exam |
-| GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 16 | exam |
-| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 13 | exam |
-| GSC | ଧାତୁ ଓ ଅଧାତୁ | 11 | exam |
-| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 10 | exam |
-| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 9 | exam |
-| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 11 | exam |
-| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 9 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ | 12 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 8 | exam |
-| GSC | ପୋଷଣ | 9 | exam |
-| GSC | ଶ୍ୱସନ | 6 | exam |
-| GSC | ପରିବହନ | 10 | exam |
-| GSC | ରେଚନ | 6 | exam |
-| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 6 | exam |
-| GSC | ଜନନ | 8 | exam |
-| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 8 | exam |
-| GSC | ଶକ୍ତିର ଉତ୍ସ | 5 | exam |
-| GSC | ଆମ ପରିବେଶ | 8 | exam |
-| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 7 | exam |
-| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 3 | exam |
-| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 10 | exam |
-| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 9 | exam |
-| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 8 | exam |
-| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 6 | exam |
-| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 8 | exam |
-| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 9 | exam |
-| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 4 | exam |
-| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 5 | exam |
-| SSC | ସମ୍ବଳ | 6 | exam |
-| SSC | ଜୈବ ସମ୍ବଳ | 5 | exam |
-| SSC | ଜଳ ସମ୍ବଳ | 7 | exam |
-| SSC | ଖଣିଜ ସମ୍ବଳ | 5 | exam |
-| SSC | ଶକ୍ତି ସମ୍ବଳ | 5 | exam |
-| SSC | କୃଷି | 6 | exam |
-| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 5 | exam |
-| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 4 | exam |
-| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 6 | exam |
-| SSC | ଆର୍ଥିକ ବିକାଶ | 6 | exam |
-| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 7 | exam |
-| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 6 | exam |
+| MTH | ସରଳ ସହସମୀକରଣ | 19 | exam |
+| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 23 | exam |
+| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 18 | exam |
+| MTH | ସମାନ୍ତର ପ୍ରଗତି | 17 | exam |
+| MTH | ସମ୍ଭାବ୍ୟତା | 15 | exam |
+| MTH | ପରିସଂଖ୍ୟାନ | 20 | exam |
+| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 7 | exam |
+| MTH | ବୃତ୍ତ | 16 | exam |
+| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 11 | exam |
+| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 11 | exam |
+| MTH | ତ୍ରିକୋଣମିତି | 15 | exam |
+| MTH | ପରିମିତି | 21 | exam |
+| MTH | ଅଙ୍କନ | 7 | exam |
+| GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 18 | exam |
+| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 14 | exam |
+| GSC | ଧାତୁ ଓ ଅଧାତୁ | 12 | exam |
+| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 12 | exam |
+| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 10 | exam |
+| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 12 | exam |
+| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 10 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ | 14 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 9 | exam |
+| GSC | ପୋଷଣ | 10 | exam |
+| GSC | ଶ୍ୱସନ | 7 | exam |
+| GSC | ପରିବହନ | 12 | exam |
+| GSC | ରେଚନ | 7 | exam |
+| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 7 | exam |
+| GSC | ଜନନ | 9 | exam |
+| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 9 | exam |
+| GSC | ଶକ୍ତିର ଉତ୍ସ | 6 | exam |
+| GSC | ଆମ ପରିବେଶ | 10 | exam |
+| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 8 | exam |
+| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 4 | exam |
+| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 17 | exam |
+| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 11 | exam |
+| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 11 | exam |
+| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 9 | exam |
+| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 10 | exam |
+| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 14 | exam |
+| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 7 | exam |
+| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 8 | exam |
+| SSC | ସମ୍ବଳ | 8 | exam |
+| SSC | ଜୈବ ସମ୍ବଳ | 8 | exam |
+| SSC | ଜଳ ସମ୍ବଳ | 12 | exam |
+| SSC | ଖଣିଜ ସମ୍ବଳ | 8 | exam |
+| SSC | ଶକ୍ତି ସମ୍ବଳ | 9 | exam |
+| SSC | କୃଷି | 10 | exam |
+| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 9 | exam |
+| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 8 | exam |
+| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 11 | exam |
+| SSC | ଆର୍ଥିକ ବିକାଶ | 10 | exam |
+| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 10 | exam |
+| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 11 | exam |
 | TLH | अनमोल वाणी | 5 | exam |
 | TLH | मनुष्यता | 4 | exam |
 | TLH | मधुर भाषण | 3 | exam |

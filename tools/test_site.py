@@ -1,15 +1,20 @@
 """Exercise the published static entry point, including a GitHub Pages subpath."""
-from functools import partial
+from functools import partial, lru_cache
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import json
 import os
 import threading
+from urllib.request import urlopen
 
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
+@lru_cache(maxsize=None)
 def data(name):
+    if os.environ.get("HSC_TEST_URL"):
+        with urlopen(os.environ["HSC_TEST_URL"].rstrip("/")+"/data/"+name+".json", timeout=30) as reply:
+            return json.load(reply)
     return json.loads((root/'data'/f'{name}.json').read_text())
 
 class Quiet(SimpleHTTPRequestHandler):
