@@ -1,21 +1,21 @@
 # Student edition coverage and continuation register
 
-The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. A chapter with a single exercise still needs substantial development. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.
+The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. Thinly covered units remain visible in the table. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 150 | 150 | 41 | 109 | 34 | 27 | 27 |
-| SLE | 152 | 150 | 58 | 94 | 44 | 29 | 29 |
-| MTH | 200 | 200 | 52 | 148 | 105 | 13 | 13 |
-| GSC | 200 | 200 | 94 | 106 | 51 | 20 | 20 |
-| SSC | 201 | 200 | 96 | 105 | 48 | 20 | 20 |
-| TLS | 101 | 100 | 28 | 73 | 2 | 23 | 23 |
-| TLH | 100 | 100 | 21 | 79 | 6 | 19 | 19 |
-| **Total** | 1104 | 1100 | 390 | 714 | 290 | 151 | 151 |
+| FLO | 159 | 150 | 50 | 109 | 58 | 27 | 27 |
+| SLE | 176 | 150 | 82 | 94 | 94 | 29 | 29 |
+| MTH | 200 | 200 | 52 | 148 | 35 | 13 | 13 |
+| GSC | 200 | 200 | 94 | 106 | 42 | 20 | 20 |
+| SSC | 201 | 200 | 96 | 105 | 41 | 20 | 20 |
+| TLS | 124 | 100 | 51 | 73 | 46 | 23 | 23 |
+| TLH | 129 | 100 | 50 | 79 | 40 | 19 | 19 |
+| **Total** | 1189 | 1100 | 475 | 714 | 356 | 151 | 151 |
 
-66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 306 historical locations have been indexed. 82 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 330 historical locations have been indexed. 106 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
-The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 43 granular topics observed in two or more years. Different sets in one year contribute once. The Repetitions view only shows groups with an authored representative. It includes the sources for every year used.
+The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 47 granular topics observed in two or more years. Different sets in one year contribute once. The Repetitions view only shows groups with an authored representative. It includes the sources for every year used.
 
 ## Remaining historical review
 
@@ -27,7 +27,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | english-sle-ar-axr-07-set-a-2026 | 8 | 4 | 2 | 1 |
 | english-sle-ar-axr-07-set-b-2026 | 7 | 4 | 2 | 1 |
 | english-sle-ar-axr-07-set-c-2026 | 8 | 5 | 5 | 1 |
-| english-sle-ar-axr-15-set-a-2025 | 6 | 26 | 2, 3, 6 | 1 |
+| english-sle-ar-axr-15-set-a-2025 | 6 | 50 | 2, 3, 4, 5, 6 | 1 |
 | english-sle-ar-axr-15-set-c-2025 | 6 | 10 | 2 | 1 |
 | english-sle-ar-axr-15-set-d-2025 | 6 | 5 | 2 | 1 |
 | general-science-gsc-part-1-ar-axr-15-set-a-2026 | 21 | 13 | 2, 3, 4, 5, 6, 7 | 1 |
@@ -77,7 +77,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | 8tlh-portal-1-2018 | 7 | 2 | 2 | 1 |
 | 8sle-portal-1-2018 | 10 | 2 | 2 | 1 |
 
-The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
+The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
 
 ## Chapter coverage
 
@@ -85,10 +85,10 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | --- | --- | ---: | --- |
 | FLO | ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ | 7 | exam |
 | FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 8 | exam |
-| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 5 | exam |
-| FLO | ଜନ୍ମଭୂମି | 4 | exam |
+| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 6 | exam |
+| FLO | ଜନ୍ମଭୂମି | 5 | exam |
 | FLO | କାଠ | 5 | exam |
-| FLO | ବାକ୍ୟ ବିଚାର | 16 | exam |
+| FLO | ବାକ୍ୟ ବିଚାର | 17 | exam |
 | FLO | ରଚନା | 3 | exam |
 | FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 6 | exam |
 | FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 6 | exam |
@@ -97,48 +97,48 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | FLO | ଫଲ୍‌ଗୁ | 5 | exam |
 | FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 9 | exam |
 | FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 3 | practice |
-| FLO | ଅନୁଚ୍ଛେଦ | 4 | exam |
+| FLO | ଅନୁଚ୍ଛେଦ | 5 | exam |
 | FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 4 | exam |
 | FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 6 | exam |
 | FLO | ଜାଗ ବନ୍ଧନହରା | 5 | exam |
 | FLO | ସର୍ବଂସହା ମାଟି | 5 | exam |
-| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 5 | exam |
+| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 6 | exam |
 | FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 3 | exam |
-| FLO | କୋଣାର୍କ | 5 | exam |
-| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 8 | exam |
-| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 10 | exam |
+| FLO | କୋଣାର୍କ | 6 | exam |
+| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 9 | exam |
+| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 11 | exam |
 | FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 3 | exam |
-| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 4 | exam |
+| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 5 | exam |
 | FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 3 | practice |
-| SLE | All Things Bright and Beautiful | 6 | exam |
-| SLE | A Letter to God | 8 | exam |
+| SLE | All Things Bright and Beautiful | 7 | exam |
+| SLE | A Letter to God | 9 | exam |
 | SLE | At the High School | 4 | exam |
-| SLE | A Tiger in the House | 5 | exam |
+| SLE | A Tiger in the House | 7 | exam |
 | SLE | The Solitary Reaper | 6 | exam |
 | SLE | Festivals of North-East India | 4 | exam |
-| SLE | The Beggar | 5 | exam |
+| SLE | The Beggar | 7 | exam |
 | SLE | A Great Son of India | 1 | reading |
 | SLE | Air Pollution: A Hidden Menace | 5 | exam |
 | SLE | Village Song | 5 | exam |
 | SLE | The Flower-School | 3 | exam |
-| SLE | The Village Judge | 3 | exam |
-| SLE | A Grain as Big as a Hen’s Egg | 6 | exam |
-| SLE | From the Formalin Jar | 3 | exam |
+| SLE | The Village Judge | 5 | exam |
+| SLE | A Grain as Big as a Hen’s Egg | 8 | exam |
+| SLE | From the Formalin Jar | 5 | exam |
 | SLE | School’s Goodbye | 3 | exam |
-| SLE | Tense Revisited | 9 | exam |
-| SLE | Types of Sentences | 7 | exam |
-| SLE | Subject Verb Agreement | 7 | exam |
+| SLE | Tense Revisited | 11 | exam |
+| SLE | Types of Sentences | 8 | exam |
+| SLE | Subject Verb Agreement | 8 | exam |
 | SLE | Essay | 2 | exam |
 | SLE | Translation and Reporting | 6 | exam |
 | SLE | Non-finite Verb Forms | 6 | exam |
-| SLE | Prepositions | 6 | exam |
+| SLE | Prepositions | 8 | exam |
 | SLE | Letters and Applications | 3 | exam |
 | SLE | Unseen Passage | 6 | exam |
-| SLE | Phrasal Verbs | 7 | exam |
-| SLE | Noun Clauses and Relative Clauses | 7 | exam |
-| SLE | Adverb Clauses | 7 | exam |
+| SLE | Phrasal Verbs | 8 | exam |
+| SLE | Noun Clauses and Relative Clauses | 10 | exam |
+| SLE | Adverb Clauses | 8 | exam |
 | SLE | The Passive | 7 | exam |
-| SLE | Direct and Indirect Speech | 5 | exam |
+| SLE | Direct and Indirect Speech | 6 | exam |
 | MTH | ସରଳ ସହସମୀକରଣ | 19 | exam |
 | MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 23 | exam |
 | MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 18 | exam |
@@ -192,53 +192,53 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | SSC | ଆର୍ଥିକ ବିକାଶ | 10 | exam |
 | SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 10 | exam |
 | SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 11 | exam |
-| TLH | अनमोल वाणी | 5 | exam |
-| TLH | मनुष्यता | 4 | exam |
-| TLH | मधुर भाषण | 3 | exam |
-| TLH | संज्ञा, लिंग और वचन | 10 | exam |
-| TLH | कारक और परसर्ग | 7 | exam |
-| TLH | अनुवाद | 8 | exam |
-| TLH | एक तिनका | 4 | exam |
-| TLH | बोध | 4 | exam |
-| TLH | देशप्रेमी संन्यासी | 3 | exam |
-| TLH | सर्वनाम, विशेषण और अव्यय | 7 | exam |
-| TLH | अपठित अनुच्छेद | 10 | exam |
-| TLH | चाँद का झिंगोला | 3 | exam |
-| TLH | नीड़ का निर्माण फिर-फिर | 3 | exam |
-| TLH | काँटे कम-से-कम मत बोओ | 3 | exam |
-| TLH | गिल्लू | 7 | exam |
-| TLH | क्रिया, काल और क्रिया के भेद | 7 | exam |
-| TLH | विलोम और पर्यायवाची | 5 | exam |
-| TLH | जननी जन्मभूमि | 2 | exam |
-| TLH | उपसर्ग और प्रत्यय | 5 | exam |
-| TLS | सुशिष्यः उपमन्युः | 3 | exam |
-| TLS | शिशुवात्सल्यम् | 3 | exam |
-| TLS | असाध्यसाधनम् | 3 | exam |
-| TLS | सन्निमित्ते वरं त्यागः | 3 | exam |
-| TLS | बुद्धिर्यस्य बलं तस्य | 3 | exam |
-| TLS | स्त्रीप्रत्ययाः | 6 | exam |
+| TLH | अनमोल वाणी | 6 | exam |
+| TLH | मनुष्यता | 5 | exam |
+| TLH | मधुर भाषण | 4 | exam |
+| TLH | संज्ञा, लिंग और वचन | 12 | exam |
+| TLH | कारक और परसर्ग | 10 | exam |
+| TLH | अनुवाद | 9 | exam |
+| TLH | एक तिनका | 5 | exam |
+| TLH | बोध | 5 | exam |
+| TLH | देशप्रेमी संन्यासी | 4 | exam |
+| TLH | सर्वनाम, विशेषण और अव्यय | 10 | exam |
+| TLH | अपठित अनुच्छेद | 11 | exam |
+| TLH | चाँद का झिंगोला | 4 | exam |
+| TLH | नीड़ का निर्माण फिर-फिर | 4 | exam |
+| TLH | काँटे कम-से-कम मत बोओ | 4 | exam |
+| TLH | गिल्लू | 8 | exam |
+| TLH | क्रिया, काल और क्रिया के भेद | 10 | exam |
+| TLH | विलोम और पर्यायवाची | 7 | exam |
+| TLH | जननी जन्मभूमि | 3 | exam |
+| TLH | उपसर्ग और प्रत्यय | 8 | exam |
+| TLS | सुशिष्यः उपमन्युः | 4 | exam |
+| TLS | शिशुवात्सल्यम् | 4 | exam |
+| TLS | असाध्यसाधनम् | 4 | exam |
+| TLS | सन्निमित्ते वरं त्यागः | 4 | exam |
+| TLS | बुद्धिर्यस्य बलं तस्य | 4 | exam |
+| TLS | स्त्रीप्रत्ययाः | 7 | exam |
 | TLS | अनुवादः | 10 | exam |
-| TLS | सन्धिः | 8 | exam |
-| TLS | कारकविभक्तिः | 8 | exam |
-| TLS | सिंहशृगालशिशुकथा | 4 | exam |
-| TLS | सीतायाः वनगमनम् | 3 | exam |
-| TLS | यशोदेहेन जीवति | 3 | exam |
-| TLS | हीराकुदबन्धः | 3 | exam |
-| TLS | समासः | 8 | exam |
-| TLS | युधिष्ठिरयक्षसंवादः | 3 | exam |
-| TLS | भौतिकं पर्यावरणम् | 6 | exam |
-| TLS | स्वामी विवेकानन्दः | 4 | exam |
-| TLS | परबुद्धिर्भयङ्करी | 3 | exam |
-| TLS | सर्वंसहा | 2 | exam |
-| TLS | किं फलमस्ति दानस्य? | 2 | exam |
-| TLS | अहिंसाचरणम् | 2 | exam |
-| TLS | अस्माकं राष्ट्रियः ध्वजः | 3 | exam |
-| TLS | कृदन्ताः | 8 | exam |
+| TLS | सन्धिः | 10 | exam |
+| TLS | कारकविभक्तिः | 9 | exam |
+| TLS | सिंहशृगालशिशुकथा | 5 | exam |
+| TLS | सीतायाः वनगमनम् | 4 | exam |
+| TLS | यशोदेहेन जीवति | 4 | exam |
+| TLS | हीराकुदबन्धः | 4 | exam |
+| TLS | समासः | 9 | exam |
+| TLS | युधिष्ठिरयक्षसंवादः | 4 | exam |
+| TLS | भौतिकं पर्यावरणम् | 7 | exam |
+| TLS | स्वामी विवेकानन्दः | 5 | exam |
+| TLS | परबुद्धिर्भयङ्करी | 4 | exam |
+| TLS | सर्वंसहा | 3 | exam |
+| TLS | किं फलमस्ति दानस्य? | 3 | exam |
+| TLS | अहिंसाचरणम् | 3 | exam |
+| TLS | अस्माकं राष्ट्रियः ध्वजः | 4 | exam |
+| TLS | कृदन्ताः | 9 | exam |
 
 ## Continuation priorities
 
 1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.
-2. Use the subject target differences and the chapter counts above to write the next questions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.
+2. All subject minimums have been reached. Use the chapter counts above to identify the next additions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.
 3. Extend the timed mock collection beyond the subjects listed in data/mock.json only when the required mark bands, section quotas and alternatives exist. Expand the seven revision sheets alongside that work.
 4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.
 

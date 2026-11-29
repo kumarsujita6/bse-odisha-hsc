@@ -518,5 +518,40 @@
     "subject": "FLO",
     "chapter": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ",
     "topic": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ"
+  },
+  "sle-aunt": {
+    "subject": "SLE",
+    "chapter": "The Village Judge",
+    "topic": "The aunt’s request for maintenance"
+  },
+  "sle-copeck": {
+    "subject": "SLE",
+    "chapter": "The Beggar",
+    "topic": "Russian currency in the story"
+  },
+  "sle-wisemen": {
+    "subject": "SLE",
+    "chapter": "A Grain as Big as a Hen’s Egg",
+    "topic": "Recognition of the grain"
+  },
+  "sle-meeting": {
+    "subject": "SLE",
+    "chapter": "The Village Judge",
+    "topic": "Time of the village meeting"
+  },
+  "sle-conditional": {
+    "subject": "SLE",
+    "chapter": "Tense Revisited",
+    "topic": "General truths and real conditions"
+  },
+  "sle-past-order": {
+    "subject": "SLE",
+    "chapter": "Tense Revisited",
+    "topic": "Order of past events"
+  },
+  "sle-relative-object": {
+    "subject": "SLE",
+    "chapter": "Noun Clauses and Relative Clauses",
+    "topic": "Object relative clauses"
   }
 }

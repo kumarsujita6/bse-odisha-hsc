@@ -23,13 +23,13 @@ Research snapshot, 29 November 2026. The register tracks all seven subjects from
 
 | Subject | Located examination years | Years with reviewed entries | Checked locations | Student questions with answers |
 |:---|:---|:---|---:|---:|
-| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 46 | 150 |
-| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 118 | 152 |
+| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 46 | 159 |
+| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 142 | 176 |
 | Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 200 |
 | General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 200 |
 | Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 201 |
-| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 101 |
-| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 100 |
+| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 124 |
+| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 129 |
 
 ## Extraction and remaining verification
 
@@ -64,7 +64,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2026 | GSC | [physical-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 12 | 2 |
 | 2026 | SSC | [social-science-ssc-part-1-ar-17-set-c-2026](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.pdf) | scan, annual | 14 | 3 |
 | 2025 | Other course | [bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025](https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.pdf) | excluded, Different language course. | 31 |  |
-| 2025 | SLE | [english-sle-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.pdf) | scan, annual | 6 | 26 |
+| 2025 | SLE | [english-sle-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.pdf) | scan, annual | 6 | 50 |
 | 2025 | SLE | [english-sle-ar-axr-15-set-c-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-c-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-c-2025.pdf) | scan, annual | 6 | 10 |
 | 2025 | SLE | [english-sle-ar-axr-15-set-d-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.pdf) | scan, annual | 6 | 5 |
 | 2025 | TLH, TLS | [hindi-sanskrit-ar-axr-10-11-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.pdf) | scan, annual | 15 | 6 |

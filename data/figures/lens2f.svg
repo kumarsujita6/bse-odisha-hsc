@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 210" role="img" aria-labelledby="t">
+<title id="t">Two rays from an object at twice the focal length of a converging lens</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#087660"/></marker></defs>
+<rect width="500" height="210" fill="#fff"/><path d="M25 101H478" stroke="#566a73"/><path d="M250 16 Q226 100 250 188 Q274 100 250 16Z" fill="#d6f0f6" stroke="#35738a" stroke-width="2"/>
+<path d="M130 101V61m-5 8 5-8 5 8 M370 101v40m-5-8 5 8 5-8" fill="none" stroke="#93410f" stroke-width="3"/>
+<g fill="none" stroke="#087660" stroke-width="2"><path d="M130 61h68" marker-end="url(#a)"/><path d="M198 61h52l66 44" marker-end="url(#a)"/><path d="M316 105l72 48"/><path d="M130 61l83 28" marker-end="url(#a)"/><path d="M213 89l93 31" marker-end="url(#a)"/><path d="M306 120l87 29"/></g>
+<path d="M130 97v8m60-8v8m60-8v8m60-8v8m60-8v8" stroke="#293e46" stroke-width="2"/>
+<g fill="#18353d" font-family="sans-serif" font-size="14"><text x="111" y="57">A</text><text x="114" y="95">B</text><text x="123" y="124">2F₁</text><text x="182" y="124">F₁</text><text x="239" y="122">O</text><text x="304" y="89">F₂</text><text x="363" y="88">2F₂</text><text x="378" y="100">B′</text><text x="354" y="160">A′</text></g></svg>

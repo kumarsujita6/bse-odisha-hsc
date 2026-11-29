@@ -162,5 +162,99 @@
         ]
       }
     ]
+  },
+  "MTH": {
+    "minutes": 165,
+    "note": "ବୋର୍ଡ ଢାଞ୍ଚାରେ ୫ଟି ବୀଜଗଣିତ ଓ ଗୋଟିଏ ଲେଖାଏଁ ଉପପାଦ୍ୟ, ଉପପାଦ୍ୟର ପ୍ରୟୋଗ, ପରିମିତି, ତ୍ରିକୋଣମିତି ଓ ଅଙ୍କନ ସ୍ଥାନ ଅଛି। ପ୍ରତି ସ୍ଥାନରେ ଦୁଇଟି ୫ ଅଙ୍କର ପ୍ରଶ୍ନରୁ ଗୋଟିଏ କରନ୍ତୁ। ୫୦ଟି MCQ ମଧ୍ୟରେ ଅଧ୍ୟାୟ ବଣ୍ଟନ ଏହି ଅଭ୍ୟାସ ପାଇଁ ବଛାଯାଇଛି।",
+    "sections": [
+      {
+        "name": "ବୀଜଗଣିତ",
+        "chapters": [
+          "linear",
+          "quad",
+          "coord",
+          "ap",
+          "prob",
+          "stats",
+          "roadmath"
+        ],
+        "mcq": 30,
+        "written": [
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "ଜ୍ୟାମିତି",
+        "chapters": [
+          "circle",
+          "tangent",
+          "similar"
+        ],
+        "mcq": 9,
+        "written": [
+          [
+            1,
+            5,
+            [
+              "mth-circle-02c30b1c9a",
+              "mth-circle-cbedb0ffd2",
+              "mth-similar-ab1ee8dd44",
+              "mth-circle-18fab8bbaa"
+            ]
+          ],
+          [
+            1,
+            5,
+            [
+              "mth-similar-58eb97329e",
+              "mth-circle-5ad54409bc",
+              "mth-tangent-831a7ceffa"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "ପରିମିତି",
+        "chapters": [
+          "measure"
+        ],
+        "mcq": 4,
+        "written": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "ତ୍ରିକୋଣମିତି",
+        "chapters": [
+          "trig"
+        ],
+        "mcq": 4,
+        "written": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "ଅଙ୍କନ",
+        "chapters": [
+          "draw"
+        ],
+        "mcq": 3,
+        "written": [
+          [
+            1,
+            5
+          ]
+        ]
+      }
+    ]
   }
 }

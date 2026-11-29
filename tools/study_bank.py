@@ -58,8 +58,8 @@ def inspect():
                 assert type(q.get('correct')) is int and 0<=q['correct']<4,msg
             else:
                 assert 'options' not in q and 'correct' not in q, msg
-            if q.get('figure'):
-                assert (DATA/'figures'/(q['figure']+'.svg')).is_file(),msg
+            for key in ('figure','answerFigure'):
+                if q.get(key):assert (DATA/'figures'/(q[key]+'.svg')).is_file(),msg
             refs = q.get('evidence',[])
             assert len(refs)==len(set(refs)),msg
             for ref in refs:
@@ -84,8 +84,15 @@ def inspect():
             assert sum(q['type']=='M' for q in pool)>=section['mcq']
             total_mcq+=section['mcq']
             written=Counter(q['marks'] for q in pool if q['type']!='M')
-            for n,m in section['written']:
-                assert written[m]>=2*n,(s,section['name'],n,m)
+            reserved=set()
+            for n,m,*restriction in section['written']:
+                eligible={q['id'] for q in pool if q['type']!='M' and q['marks']==m}
+                if restriction:
+                    allowed=set(restriction[0]); assert allowed<=eligible
+                    eligible=allowed
+                assert not reserved & eligible,(s,section['name'],'overlap')
+                reserved.update(eligible)
+                assert len(eligible)>=2*n,(s,section['name'],n,m)
                 total_written+=n*m
         assert (total_mcq,total_written)==(50,50)
     return bank,chapters,papers,history,groups,years,linked
@@ -105,7 +112,7 @@ def register():
     acquired=[p for p in papers.values() if p.get('sha256')]
     eligible=[p for p in acquired if p['status']=='scan']
     out=['# Student edition coverage and continuation register','',
-        'The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. A chapter with a single exercise still needs substantial development. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.','',
+        'The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. Thinly covered units remain visible in the table. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.','',
         '| Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |',
         '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
     for s,row in table.items():out.append('| '+' | '.join(map(str,[s,*row]))+' |')
@@ -120,7 +127,7 @@ def register():
         hs=[h for h in history.values() if h['paper']==p['id']];pp=sorted({h['page'] for h in hs})
         empty=next((i for i in range(1,p['pages']+1) if i not in pp),None)
         out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',empty or 'None']))+' |')
-    out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+    out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
         '## Chapter coverage','',
         '| Subject | Chapter or teaching unit | Current items | Board scope |','| --- | --- | ---: | --- |']
     for s,ch in chapters.items():
@@ -128,7 +135,7 @@ def register():
         for k,v in ch.items():out.append(f'| {s} | {v["name"]} | {c[k]} | {v["scope"]} |')
     out+=['','## Continuation priorities','',
         '1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.',
-        '2. Use the subject target differences and the chapter counts above to write the next questions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.',
+        '2. All subject minimums have been reached. Use the chapter counts above to identify the next additions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.',
         '3. Extend the timed mock collection beyond the subjects listed in data/mock.json only when the required mark bands, section quotas and alternatives exist. Expand the seven revision sheets alongside that work.',
         '4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.','',
         '[Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Pattern](https://bseodisha.ac.in/images12/Pattern%20of%20syllabus_2026.pdf) · [Source archive](COVERAGE.md)']

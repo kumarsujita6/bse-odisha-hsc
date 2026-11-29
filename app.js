@@ -103,13 +103,13 @@ function reason(q){
  const ys=yearsOf(refsOf(q));
  if(ys.length>1)return 'ଏହି ନିର୍ଦ୍ଦିଷ୍ଟ ଦକ୍ଷତା '+ys.length+'ଟି ବର୍ଷରେ ଯାଞ୍ଚ ହୋଇଛି। ସଦ୍ୟତମ ପ୍ରମାଣ '+ys.at(-1)+'। ପାଠ୍ୟକ୍ରମ ଓ ପ୍ରଶ୍ନ ପ୍ରକାର ସହ ମେଳ ଅଛି।';
  if(ys.length)return 'ଏକ ବର୍ଷର ସ୍କାନ୍‌ରେ ଏହି ଦକ୍ଷତାର ପ୍ରମାଣ ଅଛି ('+ys[0]+')। ଅନ୍ୟ ବର୍ଷରେ ଏହାର ପୁନରାବୃତ୍ତି ପ୍ରମାଣିତ ହୋଇନାହିଁ।';
- return 'ପାଠ୍ୟକ୍ରମ ଆଧାରିତ ଚୟନ। ଏହି '+q.marks+' ଅଙ୍କର ଅଭ୍ୟାସରେ ଯୁକ୍ତି, ପ୍ରୟୋଗ ବା ବିସ୍ତୃତ ଉତ୍ତର ଲେଖିବାକୁ ହୁଏ।';
+ return 'ପାଠ୍ୟକ୍ରମ ଆଧାରିତ ଚୟନ। '+(q.priorityReason||'ଏହି ପ୍ରଶ୍ନର ପୂର୍ବବର୍ଷ ପ୍ରମାଣ ମିଳିନାହିଁ।');
 }
-function figure(q){return q.figure?'<figure><img src="./data/figures/'+esc(q.figure)+'.svg" alt="'+esc(({field:'ତାରରେ ସ୍ରୋତ ପାଠକ ଆଡ଼କୁ ଆସୁଛି। P ତାରର ଡାହାଣ ପଟେ।',divide:'AB କୁ X ଠାରେ ବିଭକ୍ତ କରିବା ପାଇଁ ଏକ ରଶ୍ମିରେ ପାଞ୍ଚଟି ସମାନ ଭାଗ।',tangents:'OP ବ୍ୟାସ ଥିବା ବୃତ୍ତ ମୂଳ ବୃତ୍ତକୁ A ଓ B ଠାରେ ଛେଦ କରେ।',hill:'A ଠାରୁ ନିମ୍ନରେ ଥିବା ଖମ୍ବର ଶୀର୍ଷ D ଓ ପାଦ C କୁ ଦୃଷ୍ଟିରେଖା।'})[q.figure])+'"><figcaption class="sub">ସାଙ୍କେତିକ ଚିତ୍ର · ମାପ ଅନୁସାରେ ନୁହେଁ</figcaption></figure>':'';}
+function figure(q,key=q.figure){return key?'<figure><img src="./data/figures/'+esc(key)+'.svg" alt="'+esc(({lens2f:'ଉତ୍ତଳ ଲେନ୍ସରେ 2F₁ରେ ଥିବା ବସ୍ତୁ ଓ ଅପର ପଟ 2F₂ରେ ଓଲଟା ପ୍ରତିବିମ୍ବର ରଶ୍ମିଚିତ୍ର।',river:'ଉତ୍ତର ଉପରେ। ନଦୀ ଦକ୍ଷିଣକୁ ବହୁଛି। ପଶ୍ଚିମରେ A, ପୂର୍ବରେ B ଓ S। ପୋଲ A ଓ Bକୁ ଯୋଡ଼େ।',circulation:'B ରୁ RA, RV, A, LA, LV ଦେଇ ପୁଣି Bକୁ ରକ୍ତର ପ୍ରବାହ। RA ଡାହାଣ ଅଳିନ୍ଦ, RV ଡାହାଣ ନିଳୟ, LA ବାମ ଅଳିନ୍ଦ, LV ବାମ ନିଳୟ।',field:'ତାରରେ ସ୍ରୋତ ପାଠକ ଆଡ଼କୁ ଆସୁଛି। P ତାରର ଡାହାଣ ପଟେ।',divide:'AB କୁ X ଠାରେ ବିଭକ୍ତ କରିବା ପାଇଁ ଏକ ରଶ୍ମିରେ ପାଞ୍ଚଟି ସମାନ ଭାଗ।',tangents:'OP ବ୍ୟାସ ଥିବା ବୃତ୍ତ ମୂଳ ବୃତ୍ତକୁ A ଓ B ଠାରେ ଛେଦ କରେ।',hill:'A ଠାରୁ ନିମ୍ନରେ ଥିବା ଖମ୍ବର ଶୀର୍ଷ D ଓ ପାଦ C କୁ ଦୃଷ୍ଟିରେଖା।'})[key])+'"><figcaption class="sub">ସାଙ୍କେତିକ ଚିତ୍ର · ମାପ ଅନୁସାରେ ନୁହେଁ</figcaption></figure>':'';}
 const keyFor=row=>row.q.id+(row.cat?'/'+row.cat+'/'+row.key:'');
 function answer(q,choice){
  const feedback=Number.isInteger(choice)?'<b class="'+(choice===q.correct?'correct':'incorrect')+'">'+(choice===q.correct?'✓ ଠିକ୍ ଉତ୍ତର':'ଆପଣଙ୍କ ଉତ୍ତର ଭୁଲ')+'</b>\n':'';
- return '<div class="answer">'+feedback+'<b>ଆଦର୍ଶ ଉତ୍ତର</b>\n'+(q.options?esc(q.options[q.correct])+'\n':'')+esc(q.answer)+'</div>';
+ return '<div class="answer">'+feedback+'<b>ଆଦର୍ଶ ଉତ୍ତର</b>\n'+(q.options?esc(q.options[q.correct])+'\n':'')+esc(q.answer)+(q.answerFigure?figure(q,q.answerFigure):'')+'</div>';
 }
 function choices(q,key,checked,locked=false){
  return '<fieldset class="choices"'+(locked?' disabled':'')+'><legend class="sub">ଏକ ବିକଳ୍ପ ବାଛନ୍ତୁ</legend>'+q.options.map((o,i)=>'<label><input type="radio" name="'+esc(key)+'" value="'+i+'"'+(i===checked?' checked':'')+'><span>'+String.fromCharCode(65+i)+'. '+esc(o)+'</span></label>').join('')+'</fieldset>';
@@ -127,7 +127,7 @@ function card(row,quizMode=false){
  (!quizMode?'<button data-act="answer" aria-expanded="'+open+'">'+(open?'ଉତ୍ତର ଲୁଚାନ୍ତୁ':'ଉତ୍ତର ଦେଖନ୍ତୁ · Show answer')+'</button><button data-act="done" aria-pressed="'+!!progress.done[q.id]+'">'+(progress.done[q.id]?'✓ ଉତ୍ତର ଦେଇଛି':'ଉତ୍ତର ଦେଇଛି')+'</button>':'')+
  '<button data-act="book" aria-pressed="'+!!progress.book[q.id]+'">'+(progress.book[q.id]?'★ ଚିହ୍ନିତ':'☆ ଚିହ୍ନ ରଖନ୍ତୁ')+'</button></div><div class="response" aria-live="polite">'+(open?answer(q,pick):'')+'</div>'+evidence(row,printing||detailOpen.has(k))+'</article>';
 }
-function groupMethod(){return '<details class="panel noprint"><summary>ପୁନରାବୃତ୍ତି ଓ ପ୍ରାଥମିକତା କିପରି ଗଣାଯାଏ?</summary><p>Exact ରେ ମୂଳ ଶବ୍ଦ, ଦାବି, ସଂଖ୍ୟା ଓ ଚାରି ବିକଳ୍ପ ମେଳିବା ଯାଞ୍ଚ ହୋଇଛି। Similar ରେ ଏକେ ନିର୍ଦ୍ଦିଷ୍ଟ ଦକ୍ଷତାକୁ ଭିନ୍ନ ଭାବେ ପଚରାଯାଇଛି। Concept ରେ ବିସ୍ତୃତ ବିଷୟ ମିଳେ। ଏକ ପରିବାର ଏକାଧିକ ଶ୍ରେଣୀରେ ଥାଇପାରେ, ଗଣନା ଯୋଗ କରାଯାଏନାହିଁ।</p><p>ଅନ୍ତତଃ ତିନି ଭିନ୍ନ ବର୍ଷ ଓ ୨୦୨୫ ବା ପରବର୍ତ୍ତୀ ପ୍ରମାଣ ଥିଲେ ସର୍ବାଧିକ, ଦୁଇ ବର୍ଷ ଥିଲେ ଉଚ୍ଚ। ଗୋଟିଏ ବର୍ଷ ବା ଅଧିକ ସୋପାନର ପାଠ୍ୟକ୍ରମ ଆଧାରିତ ଅଭ୍ୟାସ ମଧ୍ୟମ। ଇତିହାସ ଅସମ୍ପୂର୍ଣ୍ଣ। ଅଙ୍କ ବଣ୍ଟନ ସମଗ୍ର ବିଭାଗ ପାଇଁ ପ୍ରଯୁଜ୍ୟ।</p>'+link(patternURL,'ବୋର୍ଡର ଅଙ୍କ ବଣ୍ଟନ')+'</details>';}
+function groupMethod(){return '<details class="panel noprint"><summary>ପୁନରାବୃତ୍ତି ଓ ପ୍ରାଥମିକତା କିପରି ଗଣାଯାଏ?</summary><p>Exact ରେ ମୂଳ ଶବ୍ଦ, ଦାବି, ସଂଖ୍ୟା ଓ ଚାରି ବିକଳ୍ପ ମେଳିବା ଯାଞ୍ଚ ହୋଇଛି। Similar ରେ ଏକେ ନିର୍ଦ୍ଦିଷ୍ଟ ଦକ୍ଷତାକୁ ଭିନ୍ନ ଭାବେ ପଚରାଯାଇଛି। Concept ରେ ବିସ୍ତୃତ ବିଷୟ ମିଳେ। ଏକ ପରିବାର ଏକାଧିକ ଶ୍ରେଣୀରେ ଥାଇପାରେ, ଗଣନା ଯୋଗ କରାଯାଏନାହିଁ।</p><p>ଅନ୍ତତଃ ତିନି ଭିନ୍ନ ବର୍ଷ ଓ ୨୦୨୫ ବା ପରବର୍ତ୍ତୀ ପ୍ରମାଣ ଥିଲେ ସର୍ବାଧିକ, ଦୁଇ ବର୍ଷ ଥିଲେ ଉଚ୍ଚ। ଗୋଟିଏ ପ୍ରମାଣିତ ବର୍ଷ ବା ଅଧ୍ୟାୟରୁ ବଛା ଭିନ୍ନ ଧରଣର ପାଠ୍ୟକ୍ରମ ଅଭ୍ୟାସ ମଧ୍ୟମ। ଅଙ୍କ ଓ ପ୍ରଶ୍ନ ପ୍ରକାର ବୋର୍ଡ ଢାଞ୍ଚା ସହ ମେଳାଯାଏ। ଇତିହାସ ଅସମ୍ପୂର୍ଣ୍ଣ। ଅଙ୍କ ବଣ୍ଟନ ସମଗ୍ର ବିଭାଗ ପାଇଁ ପ୍ରଯୁଜ୍ୟ।</p>'+link(patternURL,'ବୋର୍ଡର ଅଙ୍କ ବଣ୍ଟନ')+'</details>';}
 function listView(){
  const rows=filtered(),shown=printing?rows:rows.slice(0,limit);
  $('#actions').innerHTML='<div class="toolbar"><button id="all">'+(showAll?'ସବୁ ଉତ୍ତର ଲୁଚାନ୍ତୁ':'ସବୁ ଉତ୍ତର ଦେଖନ୍ତୁ')+'</button><button id="print">ପ୍ରଶ୍ନୋତ୍ତର ପ୍ରିଣ୍ଟ</button><button id="clear">ବାଛିଥିବା ଫିଲ୍ଟର ହଟାନ୍ତୁ</button></div>';
@@ -169,8 +169,8 @@ function newExam(subject){
  for(const sec of spec.sections){
   const pool=bank.filter(q=>q.s===subject&&sec.chapters.includes(q.chapter)&&chapters[subject][q.chapter].scope==='exam');
   const mcqs=shuffled(pool.filter(q=>q.type==='M')).slice(0,sec.mcq).map(q=>q.id),blocks=[];
-  for(const [count,weight] of sec.written){
-   const eligible=shuffled(pool.filter(q=>q.type!=='M'&&q.marks===weight));
+  for(const [count,weight,permitted] of sec.written){
+   const eligible=shuffled(pool.filter(q=>q.type!=='M'&&q.marks===weight&&(!permitted||permitted.includes(q.id))));
    if(eligible.length<count*2)throw Error('Insufficient written alternatives');
    for(let n=0;n<count;n++)blocks.push([eligible[2*n].id,eligible[2*n+1].id]);
   }
@@ -202,10 +202,11 @@ function mockView(){
  const intro=exam.finished?'<div class="panel"><h2>ଅଭ୍ୟାସ ପରୀକ୍ଷା ଫଳ</h2><p>MCQ '+marks.obj+' / 50 · ଲିଖିତ ସ୍ୱମୂଲ୍ୟାୟନ '+marks.graded+' / '+marks.count+' ଉତ୍ତର।</p><b id="examtotal">'+(marks.graded===marks.count?'ମୋଟ '+(marks.obj+marks.subjective)+' / 100':'ଲିଖିତ ମୂଲ୍ୟାୟନ ସରିଲେ ମୋଟ ଅଙ୍କ ଦେଖାଯିବ।')+'</b><p><button id="resetexam">ନୂଆ ପରୀକ୍ଷା ବାଛନ୍ତୁ</button></p></div>':
  '<div class="examhead row"><span>'+syllabus.subjects[exam.subject].name+' · ଅବଶିଷ୍ଟ ସମୟ</span> <strong id="clock">'+timeText(exam.deadline-Date.now())+'</strong><button id="examfinish">ଉତ୍ତର ଜମା କରନ୍ତୁ</button><span id="finishconfirm"></span></div>';
  let objective=0,written=0;
+ function numberWritten(){written++;return exam.subject==='MTH'?Math.ceil(written/2)+' ('+(written%2?'i':'ii')+')':written;}
  const objectiveHTML=exam.sections.map(sec=>'<h2>'+esc(sec.name)+' · MCQ</h2>'+sec.mcqs.map(id=>{const q=byId[id];return '<div class="exam-block" data-examq="'+id+'"><b>'+(++objective)+'. '+esc(q.prompt)+'</b>'+figure(q)+choices(q,'exam-'+id,exam.picks[id],exam.finished)+(exam.finished?answer(q,exam.picks[id]):'')+'</div>';}).join('')).join('');
  const writtenHTML=exam.sections.map((sec,s)=>'<h2>'+esc(sec.name)+' · ଲିଖିତ ଅଂଶ</h2>'+sec.blocks.map((pair,i)=>{
   const key=s+'-'+i,id=exam.selected[key]||pair[0],q=byId[id];
-  return '<div class="exam-block" data-slot="'+key+'"><b>'+(++written)+'. '+q.marks+' ଅଙ୍କ · ଦୁଇଟିରୁ ଗୋଟିଏ କରନ୍ତୁ</b>'+
+  return '<div class="exam-block" data-slot="'+key+'"><b>'+numberWritten()+'. '+q.marks+' ଅଙ୍କ · ଦୁଇଟିରୁ ଗୋଟିଏ କରନ୍ତୁ</b>'+
    (exam.finished?'':'<div class="choices">'+pair.map((x,j)=>'<label><input type="radio" data-alt="'+key+'" name="alt-'+key+'" value="'+x+'" '+(x===id?'checked':'')+'><span>'+(j?'ବିକଳ୍ପ B':'ବିକଳ୍ପ A')+' · '+esc(byId[x].prompt)+'</span></label>').join('')+'</div>')+
    '<div class="written"><p>'+esc(q.prompt)+'</p>'+figure(q)+(exam.finished?'<div><b>ଆପଣଙ୍କ ଉତ୍ତର</b><p>'+esc(exam.texts[id]||'ଉତ୍ତର ଦିଆଯାଇନାହିଁ।')+'</p></div>'+answer(q)+'<label>ନିଜ ଅଙ୍କ (0 ରୁ '+q.marks+')<select data-self="'+key+'" class="short">'+options([['','ବାଛନ୍ତୁ'],...Array.from({length:q.marks+1},(_,v)=>[String(v),v])],String(exam.self[key]??''))+'</select></label>':
     '<label>ନିଜ ଉତ୍ତର ଲେଖନ୍ତୁ<textarea rows="3" data-written="'+id+'">'+esc(exam.texts[id]||'')+'</textarea></label>')+'</div></div>';
