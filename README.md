@@ -51,9 +51,10 @@ for lang in ori eng hin san; do
 done
 python3 tools/extract.py private/pdfs private/drafts --tessdata private/tessdata
 python3 tools/review.py private/drafts private/review.csv
+python3 tools/candidates.py private/drafts private/candidates
 ```
 
-The [OCR environment](data/ocr.json) records model hashes and software versions. The extractor prefers plausible embedded text and OCRs the remaining pages using the subject's scripts. A normalized page-text hash for each file can be compared against the manifest. The private review CSV links every qualifying page and its OCR to the scan, including pages with no indexed questions. Text from columns, diagrams, Devanagari, Odia conjuncts, equations and answer choices always needs a visual check.
+The [OCR environment](data/ocr.json) records model hashes and software versions. The extractor prefers plausible embedded text and OCRs the remaining pages using the subject's scripts. A normalized page-text hash for each file can be compared against the manifest. The private review CSV links every qualifying page and its OCR to the scan, including pages with no indexed questions. The candidate splitter saves unverified question blocks and a shortlist of cross-year matching OCR strings with four ordered option markers. Neither file contributes to public frequencies. Page drafts retain text that could not be segmented. Text from columns, diagrams, Devanagari, Odia conjuncts, equations and answer choices always needs a visual check.
 
 When adding a historical entry, verify the source and question number on the original scan, read the marks and options, map it to the current syllabus, then write a brief independent description. Record the actual PDF page. Use an exact group only after comparing wording, values and ordered choices on both scans. Set a similar group for a shared specific question and a topic for broader concept frequency. Update the source's reviewed count and run the validator.
 

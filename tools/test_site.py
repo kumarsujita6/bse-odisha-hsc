@@ -22,7 +22,9 @@ with sync_playwright() as p:
  sel=lambda field,value:page.locator('#'+field).select_option(value)
  status=lambda:page.locator('#status').inner_text()
  assert status()==f"15 of {len(data('practice'))} practice questions"
- page.click('#more');assert page.locator('.card').count()==len(data('practice'))
+ while page.locator('#more').is_visible():
+  page.click('#more')
+ assert page.locator('.card').count()==len(data('practice'))
  tab('history');sel('subject','MTH');sel('year','2026');sel('marks','5')
  assert page.locator('.card').count()>0
  page.locator('#results .card a').first.wait_for()

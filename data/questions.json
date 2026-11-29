@@ -1456,7 +1456,8 @@
     "number": "1",
     "topic": "gillu",
     "marks": 1,
-    "summary": "गिल्लू के पसंदीदा भोजन की पहचान।"
+    "summary": "गिल्लू के पसंदीदा भोजन की पहचान।",
+    "similar": "gillu-food"
   },
   {
     "id": "8tlh-portal-1-2018:TLH:2",
@@ -1657,7 +1658,8 @@
     "number": "5",
     "topic": "env",
     "marks": 1,
-    "summary": "पर्यावरणस्य भेदानां संख्या।"
+    "summary": "पर्यावरणस्य भेदानां संख्या।",
+    "similar": "environment-types"
   },
   {
     "id": "hindi-sanskrit-ar-axr-10-11-set-b-2026:TLS:8",
@@ -1920,5 +1922,732 @@
     "topic": "trends",
     "marks": 1,
     "summary": "ଚିତ୍ରରେ ବର୍ଗ ୧୬ ଓ ୧୭ରେ A, B ଓ C ର ଅବସ୍ଥାନରୁ ସଠିକ୍ ଧର୍ମ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-b-2026:SLE:1",
+    "paper": "english-sle-ar-axr-07-set-b-2026",
+    "page": 2,
+    "number": "1",
+    "topic": "prep",
+    "marks": 1,
+    "summary": "Choose the preposition following means in a statement about desert transport."
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-b-2026:SLE:4",
+    "paper": "english-sle-ar-axr-07-set-b-2026",
+    "page": 2,
+    "number": "4",
+    "topic": "agree",
+    "marks": 1,
+    "summary": "Select the past verb for a sentence whose subject is a group of smugglers."
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-b-2026:SLE:5",
+    "paper": "english-sle-ar-axr-07-set-b-2026",
+    "page": 2,
+    "number": "5",
+    "topic": "verbs",
+    "marks": 1,
+    "summary": "Select a non-finite complement for hate in the example about lying."
+  },
+  {
+    "id": "english-sle-ar-axr-07-set-b-2026:SLE:6",
+    "paper": "english-sle-ar-axr-07-set-b-2026",
+    "page": 2,
+    "number": "6",
+    "topic": "prep",
+    "marks": 1,
+    "summary": "Choose the preposition after agree when its object is a proposal."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:9",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "9",
+    "topic": "school",
+    "marks": 1,
+    "summary": "Recall the month of the storm in the poem."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:10",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "10",
+    "topic": "prep",
+    "marks": 1,
+    "summary": "Complete the warning about swimming in the sea."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:11",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "11",
+    "topic": "jar",
+    "marks": 1,
+    "summary": "Identify the safety precaution Vicky neglected."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:12",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "12",
+    "topic": "school",
+    "marks": 1,
+    "summary": "Recall when the flower children have holidays."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:13",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "13",
+    "topic": "agree",
+    "marks": 1,
+    "summary": "Choose the verb for bread and butter treated as one food."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:14",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "14",
+    "topic": "vehicle",
+    "marks": 1,
+    "summary": "Identify the percentage attributed to automobile exhaust in the lesson.",
+    "similar": "automobile-share"
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:16",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "16",
+    "topic": "prep",
+    "marks": 1,
+    "summary": "Complete the expression describing payment in cash."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:17",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "17",
+    "topic": "nature",
+    "marks": 1,
+    "summary": "Interpret the colour in the description of the mountain tops."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:18",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "18",
+    "topic": "fest",
+    "marks": 1,
+    "summary": "Identify the duration of Kharchi Puja in Tripura."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-c-2025:SLE:20",
+    "paper": "english-sle-ar-axr-15-set-c-2025",
+    "page": 2,
+    "number": "20",
+    "topic": "verbs",
+    "marks": 1,
+    "summary": "Choose the participle for an action observed on the way home."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025:SLE:1",
+    "paper": "english-sle-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "1",
+    "topic": "judge",
+    "marks": 1,
+    "summary": "Recall the aunt’s request to Jumman."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025:SLE:2",
+    "paper": "english-sle-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "2",
+    "topic": "speech",
+    "marks": 1,
+    "summary": "Report a statement of universal truth about sunrise."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025:SLE:3",
+    "paper": "english-sle-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "3",
+    "topic": "industry",
+    "marks": 1,
+    "summary": "Recall the date of the Bhopal industrial accident as discussed in the lesson."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025:SLE:5",
+    "paper": "english-sle-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "5",
+    "topic": "letter",
+    "marks": 1,
+    "summary": "Recognise the description of the postman in Lencho’s story."
+  },
+  {
+    "id": "english-sle-ar-axr-15-set-d-2025:SLE:6",
+    "paper": "english-sle-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "6",
+    "topic": "converter",
+    "marks": 1,
+    "summary": "Complete the description of the substances treated in vehicle exhaust.",
+    "similar": "converter-gap",
+    "exact": "converter-options"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-c-2026:GSC:2",
+    "paper": "general-science-gsc-part-1-ar-axr-15-set-c-2026",
+    "page": 3,
+    "number": "2",
+    "topic": "lens",
+    "marks": 1,
+    "summary": "ଅଭିଧାନର ଛୋଟ ଅକ୍ଷର ପଢ଼ିବା ପାଇଁ ଲେନ୍ସର ପ୍ରକାର ଓ ଫୋକସ୍ ଦୂରତା ବାଛିବା।",
+    "similar": "dictionary-lens",
+    "exact": "dictionary-options"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-c-2026:GSC:3",
+    "paper": "general-science-gsc-part-1-ar-axr-15-set-c-2026",
+    "page": 3,
+    "number": "3",
+    "topic": "mirror",
+    "marks": 1,
+    "summary": "୨୪ ସେମି ବକ୍ରତା ବ୍ୟାସାର୍ଦ୍ଧର ଉତ୍ତଳ ଦର୍ପଣର ଫୋକସ୍ ଦୂରତା ନିର୍ଣ୍ଣୟ।",
+    "similar": "convex24",
+    "exact": "convex24-options"
+  },
+  {
+    "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:2",
+    "paper": "physical-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "page": 3,
+    "number": "2",
+    "topic": "lens",
+    "marks": 1,
+    "summary": "ଅଭିଧାନର ଛୋଟ ଅକ୍ଷର ପଢ଼ିବା ପାଇଁ ଲେନ୍ସର ପ୍ରକାର ଓ ଫୋକସ୍ ଦୂରତା ବାଛିବା।",
+    "similar": "dictionary-lens",
+    "exact": "dictionary-options"
+  },
+  {
+    "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:3",
+    "paper": "physical-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "page": 3,
+    "number": "3",
+    "topic": "mirror",
+    "marks": 1,
+    "summary": "୨୪ ସେମି ବକ୍ରତା ବ୍ୟାସାର୍ଦ୍ଧର ଉତ୍ତଳ ଦର୍ପଣର ଫୋକସ୍ ଦୂରତା ନିର୍ଣ୍ଣୟ।",
+    "similar": "convex24",
+    "exact": "convex24-options"
+  },
+  {
+    "id": "general-science-gsc-part-1-ar-axr-15-set-d-2026:GSC:1",
+    "paper": "general-science-gsc-part-1-ar-axr-15-set-d-2026",
+    "page": 2,
+    "number": "1",
+    "topic": "reactivity",
+    "marks": 1,
+    "summary": "ଖାଦ୍ୟ ସଂରକ୍ଷଣ ଡବାରେ ଦସ୍ତା ବଦଳରେ ଟିଣ ବ୍ୟବହାରର କାରଣ।"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:27",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "page": 2,
+    "number": "27",
+    "topic": "hazard",
+    "marks": 1,
+    "summary": "ବିଦ୍ୟୁତ୍ ଓ ଘଡ଼ଘଡ଼ି ସହ ଜଡ଼ିତ ମେଘର ପ୍ରକାର।"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:28",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "page": 2,
+    "number": "28",
+    "topic": "hazard",
+    "marks": 1,
+    "summary": "୨୦୧୯ର ଫନି ବାତ୍ୟାରେ ବିଶେଷ ପ୍ରଭାବିତ ଓଡ଼ିଶା ଜିଲ୍ଲା ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:1",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "page": 2,
+    "number": "1",
+    "topic": "democracy",
+    "marks": 1,
+    "summary": "ଭାରତର ସାର୍ବଭୌମ କ୍ଷମତା କାହାଠାରେ ନ୍ୟସ୍ତ ତାହା ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:2",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "page": 2,
+    "number": "2",
+    "topic": "democracy",
+    "marks": 1,
+    "summary": "ନିର୍ବାଚନର ମୁଖ୍ୟ ପ୍ରକାର ସଂଖ୍ୟା।"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:3",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "page": 2,
+    "number": "3",
+    "topic": "road",
+    "marks": 1,
+    "summary": "ଗାଡ଼ି ଚଳାଇବା ବେଳେ ମୋବାଇଲ୍ ଫୋନ୍ ବ୍ୟବହାରର ବିପଦ ବୁଝିବା।"
+  },
+  {
+    "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:28",
+    "paper": "life-science-gsc-part-1-ar-axr-15-set-a-2026",
+    "page": 2,
+    "number": "28",
+    "topic": "mendel",
+    "marks": 1,
+    "summary": "ଦ୍ୱିସଂକର ପରୀକ୍ଷଣ ଫଳରୁ ମେଣ୍ଡେଲ୍ ନିର୍ଣ୍ଣୟ କରିଥିବା ନିୟମ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-a-2025:MTH:15",
+    "paper": "mathematics-mth-ar-axr-15-set-a-2025",
+    "page": 6,
+    "number": "15",
+    "topic": "stats",
+    "marks": 1,
+    "summary": "୧୨ର ଧନାତ୍ମକ ଗୁଣନୀୟକଗୁଡ଼ିକର ମାଧ୍ୟ ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-a-2025:MTH:16",
+    "paper": "mathematics-mth-ar-axr-15-set-a-2025",
+    "page": 6,
+    "number": "16",
+    "topic": "stats",
+    "marks": 1,
+    "summary": "ପ୍ରଦତ୍ତ ଚାରି ପରିମାପ ମଧ୍ୟରୁ କେନ୍ଦ୍ରୀୟ ପ୍ରବଣତାର ପରିମାପ ନୁହେଁଥିବାଟି ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-a-2025:MTH:17",
+    "paper": "mathematics-mth-ar-axr-15-set-a-2025",
+    "page": 6,
+    "number": "17",
+    "topic": "stats",
+    "marks": 1,
+    "summary": "ମାଧ୍ୟ, ମଧ୍ୟମା ଓ ଗରିଷ୍ଠକ ମଧ୍ୟରେ ଆନୁଭବିକ ସମ୍ପର୍କ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-a-2025:MTH:18",
+    "paper": "mathematics-mth-ar-axr-15-set-a-2025",
+    "page": 6,
+    "number": "18",
+    "topic": "stats",
+    "marks": 1,
+    "summary": "କ୍ରମଯୋଜିତ ବାରମ୍ବାରତା ସାରଣୀରୁ ୨୦ ରୁ ୩୦ ଶ୍ରେଣୀର ବାରମ୍ବାରତା ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:1",
+    "paper": "mathematics-mth-ar-axr-15-set-b-2025",
+    "page": 2,
+    "number": "1",
+    "topic": "tangent",
+    "marks": 1,
+    "summary": "ଚିତ୍ରରେ ସ୍ପର୍ଶକ ଖଣ୍ଡ ୯ ସେମି ହେଲେ ତ୍ରିଭୁଜର ପରିସୀମା ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:2",
+    "paper": "mathematics-mth-ar-axr-15-set-b-2025",
+    "page": 2,
+    "number": "2",
+    "topic": "trig",
+    "marks": 1,
+    "summary": "cos 60° ସହିତ ସମାନ ନଥିବା ରାଶି ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-c-2024:MTH:1",
+    "paper": "mathematics-mth-ar-axr-15-set-c-2024",
+    "page": 2,
+    "number": "1",
+    "topic": "quad",
+    "marks": 1,
+    "summary": "୩ର ଦୁଇ କ୍ରମିକ ଗୁଣିତକର ଗୁଣଫଳ ୨୭୦ ହେଲେ ସାନ ଗୁଣିତକ ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-c-2024:MTH:2",
+    "paper": "mathematics-mth-ar-axr-15-set-c-2024",
+    "page": 2,
+    "number": "2",
+    "topic": "ap",
+    "marks": 1,
+    "summary": "ପ୍ରଦତ୍ତ ଅନୁକ୍ରମଗୁଡ଼ିକ ସମ୍ପର୍କରେ ଭୁଲ୍ ଉକ୍ତି ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2023:MTH:1",
+    "paper": "mathematics-mth-ar-axr-15-set-d-2023",
+    "page": 2,
+    "number": "1",
+    "topic": "quad",
+    "marks": 1,
+    "summary": "2x² − 6x + 3 = 0 ର ମୂଳଦ୍ୱୟର ବ୍ୟସ୍ତ ସଂଖ୍ୟାର ଯୋଗଫଳ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2023:MTH:2",
+    "paper": "mathematics-mth-ar-axr-15-set-d-2023",
+    "page": 2,
+    "number": "2",
+    "topic": "ap",
+    "marks": 1,
+    "summary": "୩, ୮, ୧୩, ୧୮ ଆଦି ପ୍ରଗତିରେ ୭୮ର ପଦକ୍ରମ ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:1",
+    "paper": "mathematics-mth-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "1",
+    "topic": "trig",
+    "marks": 1,
+    "summary": "C ଠାରେ ସମକୋଣ ଥିବା ତ୍ରିଭୁଜରେ cos(A + B) ର ମୂଲ୍ୟ।"
+  },
+  {
+    "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:2",
+    "paper": "mathematics-mth-ar-axr-15-set-d-2025",
+    "page": 2,
+    "number": "2",
+    "topic": "axes",
+    "marks": 1,
+    "summary": "(0, −4) ବିନ୍ଦୁର ଅବସ୍ଥାନ ଅକ୍ଷ ଓ ପାଦ ସାପେକ୍ଷରେ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "mathematics-mth-part-1-ar-15-set-a-2026:MTH:1",
+    "paper": "mathematics-mth-part-1-ar-15-set-a-2026",
+    "page": 2,
+    "number": "1",
+    "topic": "linear",
+    "marks": 1,
+    "summary": "9x + y + 12 = 0 ଓ 18x + ky + 24 = 0 ନିର୍ଭରଶୀଳ ହେବା ପାଇଁ k ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2024:FLO:1",
+    "paper": "odia-flo-ar-01-set-a-2024",
+    "page": 2,
+    "number": "1",
+    "topic": "utkalPoem",
+    "marks": 1,
+    "summary": "କବିତାରେ ଉତ୍କଳ ଜନନୀଙ୍କ ଶରୀରକୁ ଧୋଉଥିବା ଜଳର ପରିଚୟ।"
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2024:FLO:2",
+    "paper": "odia-flo-ar-01-set-a-2024",
+    "page": 2,
+    "number": "2",
+    "topic": "utkalPoem",
+    "marks": 1,
+    "summary": "ଉତ୍କଳ କାହାର ବାସଭୂମି ବୋଲି କବି କହିଛନ୍ତି।"
+  },
+  {
+    "id": "odia-flo-ar-01-set-a-2024:FLO:3",
+    "paper": "odia-flo-ar-01-set-a-2024",
+    "page": 2,
+    "number": "3",
+    "topic": "bhima",
+    "marks": 1,
+    "summary": "ଶତ୍ରୁ ପ୍ରବେଶ କଲେ ଧ୍ୱଂସ ହେବାର ବର୍ଣ୍ଣନା ସହ ସମ୍ପୃକ୍ତ ସ୍ଥାନ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "odia-flo-ar-01-set-b-2025:FLO:2",
+    "paper": "odia-flo-ar-01-set-b-2025",
+    "page": 2,
+    "number": "2",
+    "topic": "retro",
+    "marks": 1,
+    "summary": "ଶବ୍ଦ ରୂପରେ ଣତ୍ୱ ବିଧିର ବ୍ୟତିକ୍ରମ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "odia-flo-ar-01-set-b-2025:FLO:3",
+    "paper": "odia-flo-ar-01-set-b-2025",
+    "page": 2,
+    "number": "3",
+    "topic": "odiaLit",
+    "marks": 1,
+    "summary": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ପ୍ରବନ୍ଧର ନାମ ଚିହ୍ନଟ।",
+    "similar": "first-essay",
+    "exact": "first-essay-options"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2025:FLO:1",
+    "paper": "odia-flo-ar-01-set-d-2025",
+    "page": 2,
+    "number": "1",
+    "topic": "odiaLit",
+    "marks": 1,
+    "summary": "ଓଡ଼ିଆର ପ୍ରଥମ ପ୍ରବନ୍ଧକୁ ପ୍ରଦତ୍ତ ନାମଗୁଡ଼ିକ ମଧ୍ୟରୁ ଚିହ୍ନଟ।",
+    "similar": "first-essay",
+    "exact": "first-essay-options"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2026:FLO:1",
+    "paper": "odia-flo-ar-01-set-d-2026",
+    "page": 2,
+    "number": "1",
+    "topic": "trees",
+    "marks": 1,
+    "summary": "ଗଳ୍ପର ଆରମ୍ଭରେ କେଉଁ ଗ୍ରନ୍ଥର ଉଦ୍ଧୃତି ଅଛି ତାହା ଚିହ୍ନଟ।",
+    "similar": "opening-book",
+    "exact": "opening-book-options"
+  },
+  {
+    "id": "odia-flo-ar-01-set-d-2026:FLO:2",
+    "paper": "odia-flo-ar-01-set-d-2026",
+    "page": 2,
+    "number": "2",
+    "topic": "trees",
+    "marks": 1,
+    "summary": "ବୃହତ୍ ଓ ମହତ୍ ଜୀବନର ପ୍ରତୀକ ଭାବେ ବର୍ଣ୍ଣିତ ବୃକ୍ଷ ଚିହ୍ନଟ।",
+    "similar": "life-tree",
+    "exact": "life-tree-options"
+  },
+  {
+    "id": "odia-part-1-ar-01-flo-set-b-2026:FLO:36",
+    "paper": "odia-part-1-ar-01-flo-set-b-2026",
+    "page": 8,
+    "number": "36",
+    "topic": "trees",
+    "marks": 1,
+    "summary": "ଗଳ୍ପର ଆରମ୍ଭରେ କେଉଁ ଗ୍ରନ୍ଥର ଉଦ୍ଧୃତି ଅଛି ତାହା ଚିହ୍ନଟ।",
+    "similar": "opening-book",
+    "exact": "opening-book-options"
+  },
+  {
+    "id": "odia-part-1-ar-01-flo-set-b-2026:FLO:37",
+    "paper": "odia-part-1-ar-01-flo-set-b-2026",
+    "page": 8,
+    "number": "37",
+    "topic": "trees",
+    "marks": 1,
+    "summary": "ବୃହତ୍ ଓ ମହତ୍ ଜୀବନର ପ୍ରତୀକ ଭାବେ ବର୍ଣ୍ଣିତ ବୃକ୍ଷ ଚିହ୍ନଟ।",
+    "similar": "life-tree",
+    "exact": "life-tree-options"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:1",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "1",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "लेखिका को चौंकाने के लिए गिल्लू क्या करता था?"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:2",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "2",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "पितृपक्ष में पुरखों से किस पक्षी का संबंध बताया गया है?"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:3",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "3",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "कौए की आवाज़ का वर्णित सांस्कृतिक अर्थ पहचानना।"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:4",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "4",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "गिलहरी के बच्चे की आँखों की उपमा पहचानना।"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:5",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "5",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "भूख लगने पर गिल्लू की प्रतिक्रिया पहचानना।"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:6",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "6",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "अस्वस्थ लेखिका के बाल सहलाने वाले की पहचान।"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:7",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "7",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "लेखिका ने गिल्लू को गरमी देने के लिए किस साधन का प्रयोग किया?"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLH:8",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 2,
+    "number": "8",
+    "topic": "gillu",
+    "marks": 1,
+    "summary": "गिल्लू के मनपसंद खाने की पहचान।",
+    "similar": "gillu-food"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLS:11",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 9,
+    "number": "11",
+    "topic": "env",
+    "marks": 1,
+    "summary": "सृष्टौ परस्परं सम्बद्धानां पञ्चतत्त्वानां नामनिर्देशः।"
+  },
+  {
+    "id": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023:TLS:12",
+    "paper": "sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023",
+    "page": 9,
+    "number": "12",
+    "topic": "env",
+    "marks": 1,
+    "summary": "पर्यावरणस्य प्रकाराणां संख्या।",
+    "similar": "environment-types"
+  },
+  {
+    "id": "sa2-odia-ar-01-flo-set-c-2023:FLO:1",
+    "paper": "sa2-odia-ar-01-flo-set-c-2023",
+    "page": 2,
+    "number": "1",
+    "topic": "konark",
+    "marks": 1,
+    "summary": "ସୂର୍ଯ୍ୟଙ୍କୁ ପୂଜା କରି ଶାମ୍ବ କେଉଁ ରୋଗରୁ ମୁକ୍ତ ହେଲେ।"
+  },
+  {
+    "id": "sa2-odia-ar-01-flo-set-c-2023:FLO:2",
+    "paper": "sa2-odia-ar-01-flo-set-c-2023",
+    "page": 2,
+    "number": "2",
+    "topic": "konark",
+    "marks": 1,
+    "summary": "ନରସିଂହ ଦେବ ମନ୍ଦିର ନିର୍ମାଣର ଦାୟିତ୍ୱ କାହାକୁ ଦେଇଥିଲେ।"
+  },
+  {
+    "id": "sa2-odia-ar-01-flo-set-c-2023:FLO:3",
+    "paper": "sa2-odia-ar-01-flo-set-c-2023",
+    "page": 2,
+    "number": "3",
+    "topic": "konark",
+    "marks": 1,
+    "summary": "ଧର୍ମପଦଙ୍କ ମାଆ କାହାକୁ ସ୍ମରଣ କରି କାର୍ଯ୍ୟ ଆରମ୍ଭ କରିବାକୁ କହିଥିଲେ।"
+  },
+  {
+    "id": "sa2-odia-ar-01-flo-set-c-2023:FLO:4",
+    "paper": "sa2-odia-ar-01-flo-set-c-2023",
+    "page": 2,
+    "number": "4",
+    "topic": "konark",
+    "marks": 1,
+    "summary": "ଧର୍ମପଦଙ୍କ ଝାସ ଦେବା ସ୍ଥାନ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "science-general-gsc-ar-axr-15-set-b-2025:GSC:1",
+    "paper": "science-general-gsc-ar-axr-15-set-b-2025",
+    "page": 2,
+    "number": "1",
+    "topic": "bond",
+    "marks": 1,
+    "summary": "ଆଲକାଇନ୍ ଶ୍ରେଣୀର ତୃତୀୟ ଯୌଗିକରେ କାର୍ବନ ପରମାଣୁମାନଙ୍କ ମଧ୍ୟରେ ଥିବା ସହସଂଯୋଗ୍ୟ ବନ୍ଧ ଗଣନା।"
+  },
+  {
+    "id": "science-general-gsc-ar-axr-15-set-b-2025:GSC:2",
+    "paper": "science-general-gsc-ar-axr-15-set-b-2025",
+    "page": 2,
+    "number": "2",
+    "topic": "carboxyl",
+    "marks": 1,
+    "summary": "ଏକ କାର୍ବନ ସହ ହାଇଡ୍ରକ୍ସିଲ୍ ଗୋଷ୍ଠୀ ଓ ଦ୍ୱିବନ୍ଧିତ ଅମ୍ଳଜାନ ଥିଲେ କ୍ରିୟାଶୀଳ ଗୋଷ୍ଠୀ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "8ssc-portal-1-2018:SSC:28",
+    "paper": "8ssc-portal-1-2018",
+    "page": 9,
+    "number": "28",
+    "topic": "territories",
+    "marks": 1,
+    "summary": "ପୁଡୁଚେରୀର ଶାସନ ଭାରତ ସରକାରଙ୍କ ଅଧୀନକୁ ଆସିବାର ତାରିଖ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:35",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "35",
+    "topic": "idiom",
+    "marks": 1,
+    "summary": "ଇଚ୍ଛା ଅନୁଯାୟୀ ସୁବିଧା ମିଳିବା ଅର୍ଥବୋଧକ ରୂଢ଼ି ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:36",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "36",
+    "topic": "idiom",
+    "marks": 1,
+    "summary": "ଅଷ୍ଟି ଛୁରୀ ତଣ୍ଟି କାଟେ ଲୋକବାଣୀର ଅର୍ଥ ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:37",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "37",
+    "topic": "idiom",
+    "marks": 1,
+    "summary": "ସାଧନା ହିଁ ସିଦ୍ଧିର ଜନକ ଅର୍ଥର ଲୋକବାଣୀ ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:38",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "38",
+    "topic": "figure",
+    "marks": 1,
+    "summary": "ରାମକେରୀ ଛନ୍ଦର ଗୋଟିଏ ପାଦର ଅକ୍ଷର ସଂଖ୍ୟା।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:39",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "39",
+    "topic": "figure",
+    "marks": 1,
+    "summary": "ଶଙ୍କରାଭରଣ ଛନ୍ଦର ପାଦ ସଂଖ୍ୟା।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:40",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "40",
+    "topic": "figure",
+    "marks": 1,
+    "summary": "ଭିନ୍ନ ଅର୍ଥରେ ଏକ ପ୍ରକାର ଶବ୍ଦର ଆବୃତ୍ତିରୁ ଅଳଙ୍କାର ଚିହ୍ନଟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:41",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "41",
+    "topic": "figure",
+    "marks": 1,
+    "summary": "ପ୍ରଦତ୍ତ କାବ୍ୟ ଉଦାହରଣରୁ ଅଳଙ୍କାର ନିର୍ଣ୍ଣୟ।"
+  },
+  {
+    "id": "8flo-portal-1-2018:FLO:42",
+    "paper": "8flo-portal-1-2018",
+    "page": 6,
+    "number": "42",
+    "topic": "figure",
+    "marks": 1,
+    "summary": "ମେଘ ଓ ବୋଇତର ତୁଳନାରେ ଉପମାବାଚକ ଶବ୍ଦ ଚିହ୍ନଟ।"
   }
 ]

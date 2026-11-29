@@ -20,7 +20,7 @@ const optionList = (id, values, label) => {
   if ([...node.options].some(o => o.value === old)) node.value = old;
 };
 const views = {
-  practice:['୨୦୨୭ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ','Original practice with model answers. Each item links to past questions on its topic. Marks here are suggested practice marks.'],
+  practice:['୨୦୨୭ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ','Original 2027 practice with model answers, ordered by the number of distinct reviewed years for the topic. Each item cites the evidence. Practice marks are suggested.'],
   history:['ପୂର୍ବବର୍ଷ ପ୍ରଶ୍ନ ବ୍ୟାଙ୍କ','Scan-checked question descriptions. Open the PDF at the cited page to see the exact wording, diagrams and options.'],
   priorities:['ପୁନରାବୃତ୍ତିର ଅଗ୍ରାଧିକାର','Topics are ranked by distinct years found in the reviewed selection. Coverage varies across subjects. These are observed minimums, not exam probabilities.'],
   quiz:['ବହୁବିକଳ୍ପୀ ପରୀକ୍ଷା','Answer the original practice MCQs, then submit to see your score, explanations and sources.'],
@@ -66,12 +66,13 @@ function entry(item, historical) {
   const choices = item.options ? '<ol type="A" class="bank-options">'+item.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>' : '';
   return '<article class="card" lang="'+subjects[t.subject].lang+'">'+meta(item)+'<h3>'+esc(historical?item.summary:item.prompt)+'</h3>'+choices
     +(item.answer?detail('ଆଦର୍ଶ ଉତ୍ତର / Model answer','<p>'+esc(item.answer)+'</p>'):'')
-    +(historical?citations(refs):detail('ପ୍ରମାଣ / Evidence · '+yearsOf(refs).join(', '),citations(refs)))
+    +(historical?citations(refs):detail('ପ୍ରମାଣ / Evidence · '+yearsOf(refs).length+' distinct exam year'+(yearsOf(refs).length===1?'':'s')+' · '+yearsOf(refs).join(', '),citations(refs)))
     +'<div class="sources">'+syllabusLink(t.subject)+'</div></article>';
 }
 function renderBank(historical) {
   const list = (historical?questions:practice).filter(i=>match(i,historical?[i]:evidence(i)));
   if(historical) list.sort((a,b)=>yearOf(b)-yearOf(a));
+  else list.sort((a,b)=>yearsOf(evidence(b)).length-yearsOf(evidence(a)).length);
   const shown = printing?list:list.slice(0,limit);
   byId('status').textContent = shown.length+' of '+list.length+(historical?' historical entries':' practice questions');
   byId('more').hidden = shown.length===list.length;

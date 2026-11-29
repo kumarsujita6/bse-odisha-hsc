@@ -69,7 +69,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 4,
     "extraction": {
       "OCR": 7
     },
@@ -129,7 +129,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 0,
+    "reviewedItems": 10,
     "extraction": {
       "OCR": 6
     },
@@ -149,7 +149,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 5,
     "extraction": {
       "OCR": 6
     },
@@ -189,7 +189,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 21
     },
@@ -209,7 +209,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 1,
     "extraction": {
       "OCR": 21
     },
@@ -229,7 +229,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 7
     },
@@ -368,7 +368,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 3,
     "extraction": {
       "OCR": 8
     },
@@ -405,8 +405,9 @@
     "exam": "annual",
     "status": "scan",
     "part": "I",
-    "set": "A",
-    "reviewedItems": 0,
+    "set": "C",
+    "reviewedItems": 1,
+    "note": "Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions.",
     "extraction": {
       "OCR": 10
     },
@@ -464,7 +465,7 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 0,
+    "reviewedItems": 4,
     "extraction": {
       "OCR": 15
     },
@@ -484,7 +485,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 15
     },
@@ -504,7 +505,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 15
     },
@@ -524,7 +525,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 13
     },
@@ -544,7 +545,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 15
     },
@@ -564,7 +565,7 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 0,
+    "reviewedItems": 1,
     "extraction": {
       "OCR": 15
     },
@@ -642,7 +643,7 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 0,
+    "reviewedItems": 3,
     "extraction": {
       "OCR": 7
     },
@@ -682,7 +683,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 11
     },
@@ -722,7 +723,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 1,
     "extraction": {
       "OCR": 11
     },
@@ -742,7 +743,7 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 9
     },
@@ -782,7 +783,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 9
     },
@@ -833,8 +834,9 @@
     "exam": "annual",
     "status": "scan",
     "part": "I",
-    "set": "A",
-    "reviewedItems": 0,
+    "set": "C",
+    "reviewedItems": 2,
+    "note": "Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions.",
     "extraction": {
       "OCR": 12
     },
@@ -911,7 +913,7 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 0,
+    "reviewedItems": 10,
     "extraction": {
       "OCR": 15
     },
@@ -931,7 +933,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 0,
+    "reviewedItems": 4,
     "extraction": {
       "OCR": 8
     },
@@ -1031,7 +1033,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 2,
     "extraction": {
       "OCR": 14
     },
@@ -1111,7 +1113,7 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 0,
+    "reviewedItems": 1,
     "extraction": {
       "OCR": 3,
       "embedded text": 12
@@ -1174,7 +1176,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 0,
+    "reviewedItems": 8,
     "extraction": {
       "OCR": 7
     },
