@@ -1603,5 +1603,235 @@
     "subject": "TLS",
     "chapter": "कृदन्ताः",
     "topic": "Infinitive of sah"
+  },
+  "flo-seven-seas": {
+    "subject": "FLO",
+    "chapter": "ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି",
+    "topic": "Names in the poem's traditional list of seas"
+  },
+  "flo-ravana-mood": {
+    "subject": "FLO",
+    "chapter": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ",
+    "topic": "The change in Ravana's mood"
+  },
+  "flo-beyond-senses": {
+    "subject": "FLO",
+    "chapter": "ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ",
+    "topic": "Adjective meaning beyond sense perception"
+  },
+  "flo-quiet-shore": {
+    "subject": "FLO",
+    "chapter": "ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ",
+    "topic": "What is absent from the quiet shore"
+  },
+  "flo-dawn-bard": {
+    "subject": "FLO",
+    "chapter": "ମଙ୍ଗଳେ ଅଇଲା ଉଷା",
+    "topic": "Bird cast as the chief bard at dawn"
+  },
+  "flo-tamasa-epithet": {
+    "subject": "FLO",
+    "chapter": "ମଙ୍ଗଳେ ଅଇଲା ଉଷା",
+    "topic": "Distinguishing the river's epithets from a description of Sita"
+  },
+  "flo-pain-subsides": {
+    "subject": "FLO",
+    "chapter": "ଜାଗ ବନ୍ଧନହରା",
+    "topic": "Meaning of the optative shamu"
+  },
+  "flo-head-humiliation": {
+    "subject": "FLO",
+    "chapter": "ଜାଗ ବନ୍ଧନହରା",
+    "topic": "Body image associated with accumulated humiliation"
+  },
+  "flo-awaken-consciousness": {
+    "subject": "FLO",
+    "chapter": "ସର୍ବଂସହା ମାଟି",
+    "topic": "Awakening the consciousness evoked by the poem"
+  },
+  "flo-earth-forgiveness": {
+    "subject": "FLO",
+    "chapter": "ସର୍ବଂସହା ମାଟି",
+    "topic": "Reason the earth forgives the speaker"
+  },
+  "flo-children-reader": {
+    "subject": "FLO",
+    "chapter": "କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର",
+    "topic": "Kantakabi's book for adolescent learners"
+  },
+  "flo-kanta-vaishnava": {
+    "subject": "FLO",
+    "chapter": "କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର",
+    "topic": "The religious tradition named in Kantakabi's biography"
+  },
+  "flo-land-river": {
+    "subject": "FLO",
+    "chapter": "ଜନ୍ମଭୂମି",
+    "topic": "The landscape surrounding the author's birthplace"
+  },
+  "flo-autumn-grain": {
+    "subject": "FLO",
+    "chapter": "ଜନ୍ମଭୂମି",
+    "topic": "Season of the golden rice crop in the essay"
+  },
+  "flo-householder-ideal": {
+    "subject": "FLO",
+    "chapter": "ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ",
+    "topic": "Ideal of detachment in the essay"
+  },
+  "flo-science-objection": {
+    "subject": "FLO",
+    "chapter": "ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ",
+    "topic": "Identifying a reported objection to science"
+  },
+  "flo-hebrew": {
+    "subject": "FLO",
+    "chapter": "ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା",
+    "topic": "Language promoted in the author's Israel example"
+  },
+  "flo-annada-language": {
+    "subject": "FLO",
+    "chapter": "ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା",
+    "topic": "Reason Annada Shankar Ray adopted Bengali for writing"
+  },
+  "flo-naren-samadhi": {
+    "subject": "FLO",
+    "chapter": "ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ",
+    "topic": "Naren's model for prolonged samadhi"
+  },
+  "flo-shraddhananda": {
+    "subject": "FLO",
+    "chapter": "ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ",
+    "topic": "Shraddhananda's recollection during the Sanskrit debate"
+  },
+  "flo-darbar": {
+    "subject": "FLO",
+    "chapter": "ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା",
+    "topic": "Literary genre of Radhanath's Darbar"
+  },
+  "flo-madhu-faith": {
+    "subject": "FLO",
+    "chapter": "ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା",
+    "topic": "The religious movement Madhusudan Rao embraced"
+  },
+  "flo-wood-splinters": {
+    "subject": "FLO",
+    "chapter": "କାଠ",
+    "topic": "The danger cited when asking the woodcutter to clear the yard"
+  },
+  "flo-wood-motive": {
+    "subject": "FLO",
+    "chapter": "କାଠ",
+    "topic": "What the narrator fears the woodcutter will recognise"
+  },
+  "flo-kalinga-strategy": {
+    "subject": "FLO",
+    "chapter": "କାଳର କପୋଳ ତଳେ",
+    "topic": "Rajeshwari's assessment of the duration of the conflict"
+  },
+  "flo-kalinga-intrigue": {
+    "subject": "FLO",
+    "chapter": "କାଳର କପୋଳ ତଳେ",
+    "topic": "Political intrigue in the closing literary metaphor"
+  },
+  "flo-forward-nature": {
+    "subject": "FLO",
+    "chapter": "ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ",
+    "topic": "Looking ahead as a law of nature in the story"
+  },
+  "flo-hot-pan": {
+    "subject": "FLO",
+    "chapter": "ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ",
+    "topic": "Metaphor of the heated iron pan"
+  },
+  "flo-flute-window": {
+    "subject": "FLO",
+    "chapter": "ଫଲ୍‌ଗୁ",
+    "topic": "Subrata's first response to closing the window"
+  },
+  "flo-drive-duration": {
+    "subject": "FLO",
+    "chapter": "ଫଲ୍‌ଗୁ",
+    "topic": "Driving time mentioned in the play"
+  },
+  "flo-shibei-praise": {
+    "subject": "FLO",
+    "chapter": "କୋଣାର୍କ",
+    "topic": "Speaker who calls Narasimha Deva magnanimous"
+  },
+  "flo-incomplete-clause": {
+    "subject": "FLO",
+    "chapter": "ବାକ୍ୟ ବିଚାର",
+    "topic": "A clause with a verb and subject but incomplete sense"
+  },
+  "flo-recipient-order": {
+    "subject": "FLO",
+    "chapter": "ବାକ୍ୟ ବିଚାର",
+    "topic": "Position of a recipient in relation to the object"
+  },
+  "flo-stress-order": {
+    "subject": "FLO",
+    "chapter": "ବାକ୍ୟ ବିଚାର",
+    "topic": "Final word position used for emphasis"
+  },
+  "flo-emotional-punctuation": {
+    "subject": "FLO",
+    "chapter": "ବାକ୍ୟ ବିଚାର",
+    "topic": "Punctuation for a surprised utterance"
+  },
+  "flo-retroflex-domain": {
+    "subject": "FLO",
+    "chapter": "‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି",
+    "topic": "Domain of the retroflexion rule"
+  },
+  "flo-loanword-s": {
+    "subject": "FLO",
+    "chapter": "‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି",
+    "topic": "The exception for a loanword in the retroflex s rule"
+  },
+  "flo-number-agreement": {
+    "subject": "FLO",
+    "chapter": "‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି",
+    "topic": "Number error after the distributive every"
+  },
+  "flo-orthography": {
+    "subject": "FLO",
+    "chapter": "‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି",
+    "topic": "Selecting the standard spelling from four typographic alternatives"
+  },
+  "flo-shankara-metre": {
+    "subject": "FLO",
+    "chapter": "ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+    "topic": "Four-line metre with a shorter third line"
+  },
+  "flo-alliteration": {
+    "subject": "FLO",
+    "chapter": "ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+    "topic": "Repetition of consonant sounds in a line"
+  },
+  "flo-polysemous-poetry": {
+    "subject": "FLO",
+    "chapter": "ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+    "topic": "Term for a word carrying more than one sense"
+  },
+  "flo-indulgence": {
+    "subject": "FLO",
+    "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+    "topic": "Choosing an idiom for indulging children"
+  },
+  "flo-ignore-idiom": {
+    "subject": "FLO",
+    "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+    "topic": "Idiom meaning to ignore someone"
+  },
+  "flo-poet-proverb": {
+    "subject": "FLO",
+    "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+    "topic": "Proverb for a firm or authoritative utterance"
+  },
+  "flo-arrogance-proverb": {
+    "subject": "FLO",
+    "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
+    "topic": "Proverb for conceit after gaining high office"
   }
 }

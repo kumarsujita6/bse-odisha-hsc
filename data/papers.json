@@ -706,11 +706,18 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 4,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 7
     },
-    "pageTextDigest": "9f49f8d86dfaffffb116a51f6e9da620bc7557ed28fb83388da73d06a8c7d6b0"
+    "pageTextDigest": "9f49f8d86dfaffffb116a51f6e9da620bc7557ed28fb83388da73d06a8c7d6b0",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "odia-flo-ar-01-set-a-2025",

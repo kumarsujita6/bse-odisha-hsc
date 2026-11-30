@@ -4,20 +4,20 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 172 | 150 | 50 | 122 | 57 | 27 | 27 |
+| FLO | 217 | 150 | 95 | 122 | 99 | 27 | 27 |
 | SLE | 191 | 150 | 82 | 109 | 87 | 29 | 29 |
 | MTH | 231 | 200 | 88 | 143 | 68 | 13 | 13 |
 | GSC | 241 | 200 | 135 | 106 | 70 | 20 | 20 |
 | SSC | 242 | 200 | 138 | 104 | 79 | 20 | 20 |
 | TLS | 190 | 100 | 99 | 91 | 87 | 23 | 23 |
 | TLH | 181 | 100 | 93 | 88 | 78 | 19 | 19 |
-| **Total** | 1448 | 1100 | 685 | 763 | 526 | 151 | 151 |
+| **Total** | 1493 | 1100 | 730 | 763 | 568 | 151 | 151 |
 
-68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 648 historical locations have been indexed. 456 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 694 historical locations have been indexed. 502 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
 The underlying register contains 1 cross-year exact group, 15 specific similar families (including overlap with the exact group), and 50 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
 
-358 original MCQs record an independently checked choice with no qualification. 31 carry a qualified choice and an explanation, and 17 have no single defensible choice as printed. 3 source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 526 selected exercises, 286 draw on specific eligible historical evidence and 240 are curriculum selections.
+402 original MCQs record an independently checked choice with no qualification. 33 carry a qualified choice and an explanation, and 17 have no single defensible choice as printed. 3 source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 568 selected exercises, 330 draw on specific eligible historical evidence and 238 are curriculum selections.
 
 ## Remaining historical review
 
@@ -51,7 +51,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | mathematics-mth-part-1-ar-15-set-a-2026 | 15 | 1 | 2 | Review p. 3, then recheck partial pages |
 | mathematics-mth-part-1-ar-axr-16-set-b-2026 | 22 | 2 | 2 | Review p. 3, then recheck partial pages |
 | mathematics-mth-part-2-ar-15-set-a-2026 | 12 | 22 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | Recheck numbered items and page 1 |
-| odia-flo-ar-01-set-a-2024 | 7 | 4 | 2 | Review p. 3, then recheck partial pages |
+| odia-flo-ar-01-set-a-2024 | 7 | 50 | 2, 3, 4, 5, 6, 7 | All printed items 1 to 50 indexed |
 | odia-flo-ar-01-set-a-2025 | 11 | 3 | 2, 3 | Review p. 4, then recheck partial pages |
 | odia-flo-ar-01-set-b-2025 | 11 | 2 | 2 | Review p. 3, then recheck partial pages |
 | odia-flo-ar-01-set-d-2022 | 10 | 9 | 9, 10 | Review p. 2, then recheck partial pages |
@@ -87,36 +87,38 @@ All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked.
 
 The 2024 Sanskrit Set A objective booklet has 50 checked numbered locations. The literature answers cite specific pages of the prescribed Sanskrit reader. The 2024 and 2025 questions about the basis of life both test air (different option positions). The printed expansion of the hunger compound at 2024 question 36 has no fully correct choice. Questions 33 and 35 offer overlapping case descriptions.
 
+The 2024 First Language Odia Set A objective booklet has a complete 50-location index. Its literature and grammar answers were checked with the prescribed books, including a scan of the revised reader for lessons absent from the older government PDF. The text of the bridge-building poem confirms option C (ଫି ଫି) in question 5; the handwritten tick and the earlier practice answer were incorrect. Source pages accompany the independently worded exercises. Questions 39 and 47 are qualified because voice and context affect their interpretation.
+
 ## Chapter coverage
 
 | Subject | Chapter or teaching unit | Current items | Board scope |
 | --- | --- | ---: | --- |
 | FLO | ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ | 7 | exam |
-| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 8 | exam |
-| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 6 | exam |
-| FLO | ଜନ୍ମଭୂମି | 5 | exam |
-| FLO | କାଠ | 5 | exam |
-| FLO | ବାକ୍ୟ ବିଚାର | 17 | exam |
+| FLO | ଭୀମଙ୍କ ସିଂହନାଦ ରଡ଼ି | 9 | exam |
+| FLO | କାନ୍ତକବି ଲକ୍ଷ୍ମୀକାନ୍ତ ମହାପାତ୍ର | 8 | exam |
+| FLO | ଜନ୍ମଭୂମି | 7 | exam |
+| FLO | କାଠ | 7 | exam |
+| FLO | ବାକ୍ୟ ବିଚାର | 21 | exam |
 | FLO | ରଚନା | 5 | exam |
-| FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 6 | exam |
-| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 7 | exam |
-| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 5 | exam |
-| FLO | କାଳର କପୋଳ ତଳେ | 4 | exam |
-| FLO | ଫଲ୍‌ଗୁ | 5 | exam |
-| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 9 | exam |
+| FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 7 | exam |
+| FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 9 | exam |
+| FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 7 | exam |
+| FLO | କାଳର କପୋଳ ତଳେ | 6 | exam |
+| FLO | ଫଲ୍‌ଗୁ | 7 | exam |
+| FLO | ‘ଣ’ତ୍ୱ ବିଧି, ‘ଷ’ତ୍ୱ ବିଧି ଓ ସାଧାରଣ ଅଶୁଦ୍ଧି | 13 | exam |
 | FLO | ତଥ୍ୟ ଭିତ୍ତିକ ବିବରଣୀ | 3 | practice |
 | FLO | ଅନୁଚ୍ଛେଦ | 10 | exam |
 | FLO | ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ | 5 | exam |
-| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 7 | exam |
-| FLO | ଜାଗ ବନ୍ଧନହରା | 6 | exam |
-| FLO | ସର୍ବଂସହା ମାଟି | 5 | exam |
-| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 7 | exam |
-| FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 3 | exam |
-| FLO | କୋଣାର୍କ | 6 | exam |
-| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 9 | exam |
-| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 11 | exam |
-| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 3 | exam |
-| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 5 | exam |
+| FLO | ମଙ୍ଗଳେ ଅଇଲା ଉଷା | 9 | exam |
+| FLO | ଜାଗ ବନ୍ଧନହରା | 8 | exam |
+| FLO | ସର୍ବଂସହା ମାଟି | 7 | exam |
+| FLO | ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା | 9 | exam |
+| FLO | ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ | 5 | exam |
+| FLO | କୋଣାର୍କ | 7 | exam |
+| FLO | ଛନ୍ଦ ଓ ଅଳଙ୍କାର | 11 | exam |
+| FLO | ରୂଢ଼ି ଓ ଲୋକବାଣୀ | 15 | exam |
+| FLO | ଓଡ଼ିଆ ସାହିତ୍ୟ କଥା | 5 | exam |
+| FLO | ବେଲ, ଅଶ୍ୱତ୍ଥ ଓ ବଟବୃକ୍ଷ | 7 | exam |
 | FLO | ଟିପ୍ପଣୀ ଓ ଚିଠା ପ୍ରସ୍ତୁତି | 3 | practice |
 | SLE | All Things Bright and Beautiful | 7 | exam |
 | SLE | A Letter to God | 10 | exam |
@@ -247,7 +249,7 @@ The 2024 Sanskrit Set A objective booklet has 50 checked numbered locations. The
 
 1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.
 2. All subject minimums have been reached. Use the chapter counts above to identify the next additions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.
-3. Timed papers are published for all seven subjects. Develop further independent written forms, more language objective items for rotation, and additional diagram and map practice. Expand the seven revision sheets alongside that work.
+3. Timed papers are published for all seven subjects. Develop further independent written forms, more language objective items for rotation, and additional diagram and map practice. The seven revision sheets include worked examples and comparisons. Add further chapter-specific revision notes.
 4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.
 
 [Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Pattern](https://bseodisha.ac.in/images12/Pattern%20of%20syllabus_2026.pdf) · [Source archive](COVERAGE.md)

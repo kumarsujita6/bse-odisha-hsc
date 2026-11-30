@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Tangents from P touch at U and V. The line AB touches at W.</title>
+  <rect width="320" height="200" fill="white"/>
+  <g stroke="#185155" stroke-width="2.5" fill="none">
+    <circle cx="225" cy="100" r="60"/>
+    <path d="M254 28 L25 100 L254 172 M165 34 V166"/>
+  </g>
+  <g fill="#185155">
+    <circle cx="25" cy="100" r="3"/><circle cx="165" cy="55.97" r="3"/>
+    <circle cx="165" cy="144.03" r="3"/><circle cx="165" cy="100" r="3"/>
+    <circle cx="207" cy="42.76" r="3"/><circle cx="207" cy="157.24" r="3"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#102b32">
+    <text x="8" y="106">P</text><text x="147" y="52">A</text><text x="148" y="157">B</text>
+    <text x="144" y="106">W</text><text x="201" y="32">U</text><text x="202" y="178">V</text>
+  </g>
+</svg>

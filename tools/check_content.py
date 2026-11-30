@@ -43,6 +43,11 @@ def check(bank):
             equations.add(match[0].strip())
     assert len(equations) >= 6, "Expected the published reaction examples to be checked"
     qmap = {q["id"]: q["answer"] for group in bank.values() for q in group}
+    reviewed_answers = {"flo-raghab-439c70d10b": "ଫି ଫି", "tls-env-2f94316d8b": "वायुः"}
+    questions = {q["id"]: q for group in bank.values() for q in group}
+    for qid, expected in reviewed_answers.items():
+        q = questions[qid]
+        assert q["options"][q["correct"]] == expected and expected in q["answer"], qid
     all_tosses = list(itertools.product("HT", repeat=2))
     probability = Fraction(sum("H" in pair for pair in all_tosses), len(all_tosses))
     series_sum = sum(15 + 5*n for n in range(12))
