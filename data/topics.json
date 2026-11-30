@@ -718,5 +718,410 @@
     "subject": "GSC",
     "chapter": "ଜନନ",
     "topic": "Ovulation in a typical human cycle"
+  },
+  "ssc-indian-press": {
+    "subject": "SSC",
+    "chapter": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ",
+    "topic": "Early print communication in India"
+  },
+  "ssc-wto": {
+    "subject": "SSC",
+    "chapter": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ",
+    "topic": "India’s WTO membership"
+  },
+  "ssc-demand-pull": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Demand-pull inflation"
+  },
+  "ssc-commercial-farm": {
+    "subject": "SSC",
+    "chapter": "କୃଷି",
+    "topic": "Market-oriented farming"
+  },
+  "ssc-cluster": {
+    "subject": "SSC",
+    "chapter": "ଉଦ୍ୟୋଗ ବିକାଶ",
+    "topic": "Clusters for small producers"
+  },
+  "ssc-agro-industry": {
+    "subject": "SSC",
+    "chapter": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+    "topic": "Raw materials for agro-based industry"
+  },
+  "ssc-ore-yield": {
+    "subject": "SSC",
+    "chapter": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+    "topic": "Bauxite input and metal yield"
+  },
+  "ssc-ns-corridor": {
+    "subject": "SSC",
+    "chapter": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ",
+    "topic": "North-South highway corridor"
+  },
+  "ssc-consumer-info": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Consumer exploitation and market information"
+  },
+  "ssc-poverty-assets": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Assets and poverty"
+  },
+  "ssc-capital-jobs": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Unemployment associated with capital scarcity"
+  },
+  "ssc-production-factors": {
+    "subject": "SSC",
+    "chapter": "ଉଦ୍ୟୋଗ ବିକାଶ",
+    "topic": "Factors of production"
+  },
+  "ssc-startup-deduction": {
+    "subject": "SSC",
+    "chapter": "ଉଦ୍ୟୋଗ ବିକାଶ",
+    "topic": "Startup profit deduction period"
+  },
+  "ssc-indira-canal": {
+    "subject": "SSC",
+    "chapter": "ଜଳ ସମ୍ବଳ",
+    "topic": "Canal irrigation in Rajasthan"
+  },
+  "ssc-bamboo-drip": {
+    "subject": "SSC",
+    "chapter": "ଜଳ ସମ୍ବଳ",
+    "topic": "Bamboo drip irrigation"
+  },
+  "ssc-magnetite": {
+    "subject": "SSC",
+    "chapter": "ଖଣିଜ ସମ୍ବଳ",
+    "topic": "Magnetic properties of iron ore"
+  },
+  "ssc-coalfields": {
+    "subject": "SSC",
+    "chapter": "ଶକ୍ତି ସମ୍ବଳ",
+    "topic": "Location of Singrauli"
+  },
+  "ssc-turbine-speed": {
+    "subject": "SSC",
+    "chapter": "ଶକ୍ତି ସମ୍ବଳ",
+    "topic": "Wind turbine cut-in speed"
+  },
+  "ssc-sustainable": {
+    "subject": "SSC",
+    "chapter": "ସମ୍ବଳ",
+    "topic": "Sustainable development"
+  },
+  "ssc-forest-goal": {
+    "subject": "SSC",
+    "chapter": "ଜୈବ ସମ୍ବଳ",
+    "topic": "National forest or tree cover goal"
+  },
+  "ssc-arid-soil": {
+    "subject": "SSC",
+    "chapter": "ସମ୍ବଳ",
+    "topic": "Arid soils"
+  },
+  "ssc-evergreen": {
+    "subject": "SSC",
+    "chapter": "ଜୈବ ସମ୍ବଳ",
+    "topic": "Rainfall and evergreen forests"
+  },
+  "ssc-extinction": {
+    "subject": "SSC",
+    "chapter": "ଜୈବ ସମ୍ବଳ",
+    "topic": "Criteria for extinction"
+  },
+  "ssc-election-mode": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ଗଣତନ୍ତ୍ର",
+    "topic": "Direct and indirect voting"
+  },
+  "ssc-coldwar": {
+    "subject": "SSC",
+    "chapter": "ଭାରତର ବୈଦେଶିକ ନୀତି",
+    "topic": "Post-war blocs"
+  },
+  "ssc-seato": {
+    "subject": "SSC",
+    "chapter": "ଭାରତର ବୈଦେଶିକ ନୀତି",
+    "topic": "Pakistan and SEATO"
+  },
+  "ssc-reactors": {
+    "subject": "SSC",
+    "chapter": "୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ",
+    "topic": "Indian research reactors"
+  },
+  "ssc-ashram": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Access to school education in Odisha"
+  },
+  "ssc-teacher-training": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Teacher education in Cuttack"
+  },
+  "ssc-orchards": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Horticultural centres in Odisha"
+  },
+  "ssc-od-bauxite": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Aluminium projects and bauxite"
+  },
+  "ssc-rural-power": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Rural electrification in Odisha"
+  },
+  "ssc-src-year": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "States Reorganisation Commission and Act"
+  },
+  "ssc-gandhi-law": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Gandhi’s legal education"
+  },
+  "ssc-khilafat": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Khilafat and non-cooperation"
+  },
+  "ssc-individual-satyagraha": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Individual satyagraha"
+  },
+  "ssc-1789": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Chronology in the Quit India comparison"
+  },
+  "ssc-ina-first": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "First Indian National Army"
+  },
+  "ssc-ina-trials": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Public response to INA trials"
+  },
+  "ssc-charity-school": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+    "topic": "Early education in Cuttack"
+  },
+  "ssc-risley": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+    "topic": "The Home Secretary and the Risley Circular"
+  },
+  "ssc-curzon-petition": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+    "topic": "Madhusudan Das’s representation at Simla"
+  },
+  "tlh-kadambari": {
+    "subject": "TLH",
+    "chapter": "मधुर भाषण",
+    "topic": "Banabhatta’s unfinished work"
+  },
+  "tlh-courtesy": {
+    "subject": "TLH",
+    "chapter": "मधुर भाषण",
+    "topic": "Courteous conversation"
+  },
+  "tlh-milch-cow": {
+    "subject": "TLH",
+    "chapter": "मधुर भाषण",
+    "topic": "The milch cow analogy"
+  },
+  "tlh-teacher-pay": {
+    "subject": "TLH",
+    "chapter": "बोध",
+    "topic": "Chandradhar’s salary"
+  },
+  "tlh-train-accusation": {
+    "subject": "TLH",
+    "chapter": "बोध",
+    "topic": "The first railway passenger in Bodh"
+  },
+  "tlh-barren-promotion": {
+    "subject": "TLH",
+    "chapter": "बोध",
+    "topic": "The barren-field comparison"
+  },
+  "tlh-ramakrishna": {
+    "subject": "TLH",
+    "chapter": "देशप्रेमी संन्यासी",
+    "topic": "Vivekananda’s teacher"
+  },
+  "tlh-freedom": {
+    "subject": "TLH",
+    "chapter": "देशप्रेमी संन्यासी",
+    "topic": "Freedom in Vivekananda’s address"
+  },
+  "tlh-england": {
+    "subject": "TLH",
+    "chapter": "देशप्रेमी संन्यासी",
+    "topic": "Vivekananda’s English audience"
+  },
+  "tlh-gillu-bed": {
+    "subject": "TLH",
+    "chapter": "गिल्लू",
+    "topic": "Gillu at the writer’s bedside"
+  },
+  "tlh-gillu-years": {
+    "subject": "TLH",
+    "chapter": "गिल्लू",
+    "topic": "Lifespan as described in the memoir"
+  },
+  "tlh-kharavela": {
+    "subject": "TLH",
+    "chapter": "जननी जन्मभूमि",
+    "topic": "Kharavela in the Odisha lesson"
+  },
+  "tlh-odisha-date": {
+    "subject": "TLH",
+    "chapter": "जननी जन्मभूमि",
+    "topic": "Formation of Odisha province"
+  },
+  "tlh-utkala": {
+    "subject": "TLH",
+    "chapter": "जननी जन्मभूमि",
+    "topic": "Meaning of Utkal in the prescribed lesson"
+  },
+  "tlh-proper-noun": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Proper names of rivers"
+  },
+  "tlh-abstract-aging": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "An abstract noun denoting old age"
+  },
+  "tlh-poet-feminine": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Feminine noun for a poet"
+  },
+  "tlh-gender-agreement": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Gender agreement in a full sentence"
+  },
+  "tlh-plural-usage": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Conventional plural usage"
+  },
+  "tlh-plural-pairs": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Direct plural of rupaya"
+  },
+  "karak": {
+    "subject": "TLH",
+    "chapter": "कारक और परसर्ग",
+    "topic": "Instrument marked by se"
+  },
+  "tlh-genitive": {
+    "subject": "TLH",
+    "chapter": "कारक और परसर्ग",
+    "topic": "The possessive relationship"
+  },
+  "tlh-beneficiary": {
+    "subject": "TLH",
+    "chapter": "कारक और परसर्ग",
+    "topic": "Beneficiary marked by ke liye"
+  },
+  "tlh-first-person": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "First-person pronoun inflection"
+  },
+  "tlh-pronoun-standard": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "Standard object pronoun"
+  },
+  "tlh-adjective": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "Identifying an adjective in context"
+  },
+  "tlh-numeral-adj": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "Numeral adjective"
+  },
+  "tlh-time-adverb": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "Temporal adverbs"
+  },
+  "tlh-conjunction": {
+    "subject": "TLH",
+    "chapter": "सर्वनाम, विशेषण और अव्यय",
+    "topic": "Coordinating conjunction"
+  },
+  "tlh-future": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Simple future and time reference"
+  },
+  "tlh-transitive": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Transitive verb"
+  },
+  "tlh-two-objects": {
+    "subject": "TLH",
+    "chapter": "कारक और परसर्ग",
+    "topic": "Recipient and thing taught or told"
+  },
+  "tlh-compound-verb": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Compound verb"
+  },
+  "tlh-causative": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Second causative of ug"
+  },
+  "tlh-crowd-agreement": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Agreement with the collective noun for a crowd"
+  },
+  "tlh-mother-syn": {
+    "subject": "TLH",
+    "chapter": "विलोम और पर्यायवाची",
+    "topic": "Mother and father vocabulary"
+  },
+  "tlh-quality-antonym": {
+    "subject": "TLH",
+    "chapter": "विलोम और पर्यायवाची",
+    "topic": "Antonym for a virtue"
+  },
+  "tlh-prefix-sandhi": {
+    "subject": "TLH",
+    "chapter": "उपसर्ग और प्रत्यय",
+    "topic": "A compound distinguished from prefixation"
+  },
+  "tlh-anuja": {
+    "subject": "TLH",
+    "chapter": "उपसर्ग और प्रत्यय",
+    "topic": "Feminine suffix in anuja"
   }
 }

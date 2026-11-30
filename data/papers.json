@@ -33,7 +33,14 @@
     "extraction": {
       "OCR": 7
     },
-    "pageTextDigest": "716c554bc6fe723c0fa0563328416646f22b08e67f04eff621e0253f5b1fb989"
+    "pageTextDigest": "716c554bc6fe723c0fa0563328416646f22b08e67f04eff621e0253f5b1fb989",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "english-sle-ar-axr-07-set-a-2026",
@@ -113,7 +120,14 @@
     "extraction": {
       "OCR": 6
     },
-    "pageTextDigest": "a5d1da7528a0ed3b363d5d7c6042389b455a74a50c8ec0950609d54159b2a4dc"
+    "pageTextDigest": "a5d1da7528a0ed3b363d5d7c6042389b455a74a50c8ec0950609d54159b2a4dc",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "english-sle-ar-axr-15-set-c-2025",
@@ -229,11 +243,18 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 2,
+    "reviewedItems": 25,
     "extraction": {
       "OCR": 7
     },
-    "pageTextDigest": "359740b5ab1cbb16398910ac971ecb37693c71c5849e3a085a709d4d21fe027a"
+    "pageTextDigest": "359740b5ab1cbb16398910ac971ecb37693c71c5849e3a085a709d4d21fe027a",
+    "reviewRange": [
+      26,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "half-yearly-mathematics-set-1-141125-2026",
@@ -285,11 +306,18 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 9,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 5
     },
-    "pageTextDigest": "5d8422bebd191b8191aab0f65899137cc9dbc0af76da7ff0c3604733ee7ce63a"
+    "pageTextDigest": "5d8422bebd191b8191aab0f65899137cc9dbc0af76da7ff0c3604733ee7ce63a",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "hindi-sanskrit-ar-axr-10-11-set-a-2025",
@@ -368,11 +396,18 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 3,
+    "reviewedItems": 25,
     "extraction": {
       "OCR": 8
     },
-    "pageTextDigest": "0d86d18b17bb9435b93b9263a7ab3e3f821ce68d504d0dacdb0a2ba701f78e58"
+    "pageTextDigest": "0d86d18b17bb9435b93b9263a7ab3e3f821ce68d504d0dacdb0a2ba701f78e58",
+    "reviewRange": [
+      1,
+      25
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "hy-social-science-004-set-a-140424-2023",
@@ -411,7 +446,14 @@
     "extraction": {
       "OCR": 10
     },
-    "pageTextDigest": "a89c9c8a4f8e8157e57e9ead560ab2c58df6b73561ddf526e36be772c7e10cc1"
+    "pageTextDigest": "a89c9c8a4f8e8157e57e9ead560ab2c58df6b73561ddf526e36be772c7e10cc1",
+    "reviewRange": [
+      26,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "mathematics-ar-axr-15-mth-set-d-2024",
@@ -840,7 +882,14 @@
     "extraction": {
       "OCR": 12
     },
-    "pageTextDigest": "43e1e01305fc5fd3e123f6b550b9e16d0ec96b999fd19f8b9cb8439da4de9a29"
+    "pageTextDigest": "43e1e01305fc5fd3e123f6b550b9e16d0ec96b999fd19f8b9cb8439da4de9a29",
+    "reviewRange": [
+      1,
+      25
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "sa1-mathematics-ar-15-mth-set-c-2022",

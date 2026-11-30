@@ -70,7 +70,7 @@ def inspect():
                 assert s in p['subjects'] and topics[h['topic']]['subject']==s,msg
                 assert 1<=h['page']<=p['pages'] and valid_web(p['fileUrl']),msg
                 linked.add(ref)
-            ys=years([history[r] for r in refs])
+            ys=years([history[r] for r in refs if counts_for_priority(history[r])])
             if q['priority'] in {'high','very'}:
                 assert len(ys)>=2 and chapters[s][q['chapter']]['scope']=='exam',msg
             if q['priority']=='very': assert len(ys)>=3 and max(ys)>=2025,msg
@@ -113,9 +113,28 @@ def inspect():
         if len(years(rows))>=2:
             assert any(q.get('topic')==topic for q in representatives), ('Missing concept example',topic)
     for item in history.values():
-        if item.get('answerSource'):assert valid_web(item['answerSource'])
+        for field in ('answerSource','additionalAnswerSource'):
+            if item.get(field):assert valid_web(item[field]),item['id']
+        state=item.get('reviewStatus')
+        if state:
+            assert state in {'checked','qualified','ungradeable'} and item.get('optionReview'),item['id']
+            assert bool(item.get('keyNote')) == (state!='checked'),item['id']
+            assert (item.get('answerKey') in set('ABCD')) == (state!='ungradeable'),item['id']
     check_worked_answers(bank)
     return bank,chapters,papers,history,groups,years,linked
+
+def counts_for_priority(item):
+    return item.get('reviewStatus') not in {'qualified', 'ungradeable'}
+
+def numbered(hs, p):
+    if not p.get('reviewRange'):
+        return None
+    start, end = p['reviewRange']
+    expected = set(range(start, end+1))
+    numbers = [int(h['number']) for h in hs]
+    assert len(numbers) == len(expected) and set(numbers) == expected, p['id']
+    assert all(h['page'] not in p.get('coverPages',[]) for h in hs), p['id']
+    return f'All printed items {start} to {end} indexed'
 
 def register():
     bank,chapters,papers,history,groups,years,linked=inspect()
@@ -131,6 +150,9 @@ def register():
     concepts=sum(len(years(r))>=2 for r in groups['topic'].values())
     acquired=[p for p in papers.values() if p.get('sha256')]
     eligible=[p for p in acquired if p['status']=='scan']
+    reviews=Counter(r.get('reviewStatus') for r in history.values())
+    forecast=[q for s,qs in bank.items() for q in qs if q['priority']!='extra' and chapters[s][q['chapter']]['scope']=='exam']
+    supported=sum(any(counts_for_priority(history[r]) for r in q.get('evidence',[])) for q in forecast)
     out=['# Student edition coverage and continuation register','',
         'The chapter inventory follows the board’s seven subject pages. Counts measure published questions with model answers. Thinly covered units remain visible in the table. Suggested practice marks are editorial. The marks printed in historical citations belong to the original item.','',
         '| Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |',
@@ -139,15 +161,19 @@ def register():
     out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
         f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
         f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.','',
+        f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
         '## Remaining historical review','',
-        'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table below gives the next page with no indexed item and the number of indexed locations per file. Pages with indexed locations can still contain additional questions.','',
-        '| File | Pages | Indexed locations | Pages with an indexed location | First page with no indexed item |',
-        '| --- | ---: | ---: | --- | ---: |']
+        'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table distinguishes checked number ranges from partially indexed files. For a partial file, the suggested page is the first interior PDF page without a location. Recheck previously indexed pages and the cover or first page for additional items before calling any booklet complete.','',
+        '| File | Pages | Indexed locations | Pages with an indexed location | Verified range or next step |',
+        '| --- | ---: | ---: | --- | --- |']
     for p in eligible:
         hs=[h for h in history.values() if h['paper']==p['id']];pp=sorted({h['page'] for h in hs})
-        empty=next((i for i in range(1,p['pages']+1) if i not in pp),None)
-        out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',empty or 'None']))+' |')
+        coverage=numbered(hs,p)
+        empty=next((i for i in range(2,p['pages']+1) if i not in pp),None)
+        task=coverage or (f'Review p. {empty}, then recheck partial pages' if empty else 'Recheck numbered items and page 1')
+        out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',task]))+' |')
     out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+        'Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.','',
         '## Chapter coverage','',
         '| Subject | Chapter or teaching unit | Current items | Board scope |','| --- | --- | ---: | --- |']
     for s,ch in chapters.items():

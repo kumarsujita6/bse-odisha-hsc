@@ -1269,7 +1269,8 @@
     "marks": 1,
     "summary": "ବାକ୍ୟାଂଶର ଲକ୍ଷଣ ଚିହ୍ନଟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:43",
@@ -1280,7 +1281,8 @@
     "marks": 1,
     "summary": "ପ୍ରଦତ୍ତ ବାକ୍ୟରୁ କର୍ମ ଚିହ୍ନଟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:44",
@@ -1298,7 +1300,8 @@
       "ଜଟିଳ",
       "ଯୌଗିକ",
       "ସରଳ"
-    ]
+    ],
+    "reviewStatus": "qualified"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:45",
@@ -1318,7 +1321,8 @@
     "marks": 1,
     "summary": "ନଟବାଣୀ ଛନ୍ଦର ପ୍ରତି ପାଦରେ ଅକ୍ଷର ସଂଖ୍ୟା।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-d-2022:FLO:48",
@@ -1356,7 +1360,8 @@
     "marks": 1,
     "summary": "କଥକର ଭାବରୁ ଆଶ୍ଚର୍ଯ୍ୟ ପ୍ରକାଶ କରୁଥିବା ବାକ୍ୟ ଚିହ୍ନଟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:40",
@@ -1367,7 +1372,8 @@
     "marks": 1,
     "summary": "ଣତ୍ୱ ବିଧିର ଅର୍ଥ ଚିହ୍ନଟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:41",
@@ -1432,7 +1438,8 @@
     "marks": 1,
     "summary": "ଓଟ ଓ ଜିରା ସମ୍ବନ୍ଧୀୟ ଉକ୍ତିର ଲାକ୍ଷଣିକ ଅର୍ଥ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:50",
@@ -1496,7 +1503,11 @@
     "number": "1",
     "topic": "doha",
     "marks": 1,
-    "summary": "कबीर ने सत्य की तुलना किससे की है?"
+    "summary": "Truth and austerity in Kabir.",
+    "originalFinding": "A equates truth with tapas or spiritual discipline.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:3",
@@ -1505,8 +1516,12 @@
     "number": "3",
     "topic": "doha",
     "marks": 1,
-    "summary": "तुलसीदास के अनुसार सबसे मूल्यवान धन की पहचान।",
-    "similar": "contentment"
+    "summary": "Contentment in Tulsidas.",
+    "similar": "contentment",
+    "originalFinding": "D identifies contentment as the wealth that makes material riches seem insignificant.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:4",
@@ -1515,7 +1530,11 @@
     "number": "4",
     "topic": "doha",
     "marks": 1,
-    "summary": "रहीम के वृक्ष और सरोवर वाले उदाहरण का साझा गुण।"
+    "summary": "Benefiting others in Rahim.",
+    "originalFinding": "B identifies service to others as the shared quality.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:5",
@@ -1524,7 +1543,11 @@
     "number": "5",
     "topic": "man",
     "marks": 1,
-    "summary": "कवि के अनुसार भाग्यहीनता से जुड़ा स्वभाव।"
+    "summary": "Impatience in Manushyata.",
+    "originalFinding": "A identifies the person who loses patience.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:6",
@@ -1533,7 +1556,11 @@
     "number": "6",
     "topic": "straw",
     "marks": 1,
-    "summary": "कविता के रचयिता की पहचान।"
+    "summary": "Authorship of Ek Tinka.",
+    "originalFinding": "C is Ayodhya Singh Upadhyay Hariaudh.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:7",
@@ -1542,7 +1569,11 @@
     "number": "7",
     "topic": "moon",
     "marks": 1,
-    "summary": "चाँद के झिंगोला माँगने का कारण।"
+    "summary": "The moon’s request for warm clothing.",
+    "originalFinding": "D identifies the cold as the reason.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:8",
@@ -1551,7 +1582,11 @@
     "number": "8",
     "topic": "nest",
     "marks": 1,
-    "summary": "आँधी की रात का भाव पहचानना।"
+    "summary": "The storm scene in Bachchan’s poem.",
+    "originalFinding": "A describes the fearful character of the stormy night.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:9",
@@ -1560,7 +1595,11 @@
     "number": "9",
     "topic": "nest",
     "marks": 1,
-    "summary": "प्रलय की निस्तब्धता में उभरते गीत का भाव।"
+    "summary": "Creation after destruction.",
+    "originalFinding": "C is creation, the subject of the new song.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-ar-axr-10-set-a-2024:TLH:10",
@@ -1569,7 +1608,11 @@
     "number": "10",
     "topic": "thorn",
     "marks": 1,
-    "summary": "कविता में कमज़ोर बताए गए पक्ष की पहचान।"
+    "summary": "Vulnerability of the human mind.",
+    "originalFinding": "B is the mind.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-sanskrit-ar-axr-10-11-set-a-2025:TLH:1",
@@ -2152,7 +2195,8 @@
     "exact": "dictionary-options",
     "originalFinding": "A convex lens with a short focal length, 5 cm in the printed choices, gives the greater angular magnification.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:3",
@@ -2166,7 +2210,8 @@
     "exact": "convex24-options",
     "originalFinding": "The printed radius is 24 cm. The focal length has magnitude 12 cm.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "general-science-gsc-part-1-ar-axr-15-set-d-2026:GSC:1",
@@ -2184,7 +2229,11 @@
     "number": "27",
     "topic": "hazard",
     "marks": 1,
-    "summary": "ବିଦ୍ୟୁତ୍ ଓ ଘଡ଼ଘଡ଼ି ସହ ଜଡ଼ିତ ମେଘର ପ୍ରକାର।"
+    "summary": "Thunderstorm clouds.",
+    "originalFinding": "Cumulonimbus is the thunderstorm cloud.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:28",
@@ -2193,7 +2242,11 @@
     "number": "28",
     "topic": "hazard",
     "marks": 1,
-    "summary": "୨୦୧୯ର ଫନି ବାତ୍ୟାରେ ବିଶେଷ ପ୍ରଭାବିତ ଓଡ଼ିଶା ଜିଲ୍ଲା ଚିହ୍ନଟ।"
+    "summary": "Cyclone Fani in Odisha.",
+    "originalFinding": "Puri was the landfall area and the listed severely affected district.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:1",
@@ -2202,16 +2255,25 @@
     "number": "1",
     "topic": "democracy",
     "marks": 1,
-    "summary": "ଭାରତର ସାର୍ବଭୌମ କ୍ଷମତା କାହାଠାରେ ନ୍ୟସ୍ତ ତାହା ଚିହ୍ନଟ।"
+    "summary": "Popular sovereignty under the Indian Constitution.",
+    "originalFinding": "The people are the source of sovereign authority.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:2",
     "paper": "history-social-science-part-1-ar-17-set-d-2026",
     "page": 2,
     "number": "2",
-    "topic": "democracy",
+    "topic": "ssc-election-mode",
     "marks": 1,
-    "summary": "ନିର୍ବାଚନର ମୁଖ୍ୟ ପ୍ରକାର ସଂଖ୍ୟା।"
+    "summary": "Direct and indirect voting.",
+    "originalFinding": "The two modes are direct and indirect.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "keyNote": "The printed item does not name the basis for classifying elections. The practice gives the basis.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:3",
@@ -2220,7 +2282,11 @@
     "number": "3",
     "topic": "road",
     "marks": 1,
-    "summary": "ଗାଡ଼ି ଚଳାଇବା ବେଳେ ମୋବାଇଲ୍ ଫୋନ୍ ବ୍ୟବହାରର ବିପଦ ବୁଝିବା।"
+    "summary": "Attention and road safety.",
+    "originalFinding": "C identifies distraction. The English continuation is on the following PDF page.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:28",
@@ -2232,7 +2298,8 @@
     "summary": "Independent assortment in a dihybrid cross.",
     "originalFinding": "The dihybrid result illustrates independent assortment of the studied characteristics.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-a-2025:MTH:15",
@@ -2360,7 +2427,8 @@
     "marks": 1,
     "summary": "କବିତାରେ ଉତ୍କଳ ଜନନୀଙ୍କ ଶରୀରକୁ ଧୋଉଥିବା ଜଳର ପରିଚୟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-a-2024:FLO:2",
@@ -2371,7 +2439,8 @@
     "marks": 1,
     "summary": "ଉତ୍କଳ କାହାର ବାସଭୂମି ବୋଲି କବି କହିଛନ୍ତି।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-a-2024:FLO:3",
@@ -2382,7 +2451,8 @@
     "marks": 1,
     "summary": "ଶତ୍ରୁ ପ୍ରବେଶ କଲେ ଧ୍ୱଂସ ହେବାର ବର୍ଣ୍ଣନା ସହ ସମ୍ପୃକ୍ତ ସ୍ଥାନ ଚିହ୍ନଟ।",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-flo-ar-01-set-b-2025:FLO:2",
@@ -2695,7 +2765,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 9. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:10",
@@ -2706,7 +2777,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 10. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:11",
@@ -2717,7 +2789,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 11. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:12",
@@ -2728,7 +2801,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 12. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:13",
@@ -2739,7 +2813,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 13. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:14",
@@ -2750,7 +2825,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 14. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:15",
@@ -2761,7 +2837,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 15. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:16",
@@ -2772,7 +2849,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 16. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:17",
@@ -2783,7 +2861,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 17. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:18",
@@ -2794,7 +2873,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 18. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:19",
@@ -2805,7 +2885,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 19. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:20",
@@ -2816,7 +2897,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 20. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:21",
@@ -2827,7 +2909,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 21. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:22",
@@ -2838,7 +2921,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 22. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:23",
@@ -2849,7 +2933,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 23. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:24",
@@ -2860,7 +2945,8 @@
     "marks": 1,
     "summary": "Reviewed printed item 24. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:37",
@@ -2872,7 +2958,8 @@
     "summary": "Reviewed printed item 37. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
     "answerKey": "A",
-    "keyNote": "Time context is under-specified on the printed paper. Letter is the conventional reading, alternatives are possible. Practice supplies explicit context."
+    "keyNote": "Time context is under-specified on the printed paper. Letter is the conventional reading, alternatives are possible. Practice supplies explicit context.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-ar-axr-07-sle-set-c-2024:SLE:38",
@@ -2884,7 +2971,8 @@
     "summary": "Reviewed printed item 38. Student edition supplies an independently worded equivalent.",
     "optionReview": "All four printed choices read against the scan.",
     "answerKey": "B",
-    "keyNote": "Time context is under-specified on the printed paper. Letter is the conventional reading, alternatives are possible. Practice supplies explicit context."
+    "keyNote": "Time context is under-specified on the printed paper. Letter is the conventional reading, alternatives are possible. Practice supplies explicit context.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "odia-flo-ar-01-set-a-2024:FLO:5",
@@ -2895,7 +2983,8 @@
     "marks": 1,
     "summary": "Sound associated with the falling mountain pieces.",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "odia-part-1-ar-01-flo-set-a-2026:FLO:42",
@@ -2906,7 +2995,8 @@
     "marks": 1,
     "summary": "Spelling of Draupadi’s patronymic.",
     "optionReview": "All four original options read on the source page.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:1",
@@ -2918,7 +3008,8 @@
     "summary": "Checked printed item 1. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
     "answerKey": "C",
-    "keyNote": "The printed stem says postman. Option C matches the textbook description of the postmaster. The practice question corrects the role."
+    "keyNote": "The printed stem says postman. Option C matches the textbook description of the postmaster. The practice question corrects the role.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:20",
@@ -2929,7 +3020,8 @@
     "marks": 1,
     "summary": "Checked printed item 20. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:21",
@@ -2940,7 +3032,8 @@
     "marks": 1,
     "summary": "Checked printed item 21. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:22",
@@ -2951,7 +3044,8 @@
     "marks": 1,
     "summary": "Checked printed item 22. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:23",
@@ -2962,7 +3056,8 @@
     "marks": 1,
     "summary": "Checked printed item 23. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:24",
@@ -2973,7 +3068,8 @@
     "marks": 1,
     "summary": "Checked printed item 24. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:25",
@@ -2984,7 +3080,8 @@
     "marks": 1,
     "summary": "Checked printed item 25. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:26",
@@ -2995,7 +3092,8 @@
     "marks": 1,
     "summary": "Checked printed item 26. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:27",
@@ -3006,7 +3104,8 @@
     "marks": 1,
     "summary": "Checked printed item 27. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:28",
@@ -3017,7 +3116,8 @@
     "marks": 1,
     "summary": "Checked printed item 28. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:29",
@@ -3028,7 +3128,8 @@
     "marks": 1,
     "summary": "Checked printed item 29. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:30",
@@ -3039,7 +3140,8 @@
     "marks": 1,
     "summary": "Checked printed item 30. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:31",
@@ -3051,7 +3153,8 @@
     "summary": "Checked printed item 31. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
     "answerKey": "C",
-    "keyNote": "The original permits both a general truth and an ordinary future prediction. C expresses the usual general-truth reading."
+    "keyNote": "The original permits both a general truth and an ordinary future prediction. C expresses the usual general-truth reading.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:32",
@@ -3063,7 +3166,8 @@
     "summary": "Checked printed item 32. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
     "answerKey": "B",
-    "keyNote": "In the original after already establishes the order, so the simple past is also possible. B is the past-perfect reading."
+    "keyNote": "In the original after already establishes the order, so the simple past is also possible. B is the past-perfect reading.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:33",
@@ -3074,7 +3178,8 @@
     "marks": 1,
     "summary": "Checked printed item 33. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:34",
@@ -3086,7 +3191,8 @@
     "summary": "Checked printed item 34. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
     "answerKey": "A",
-    "keyNote": "The printed sentence gives no time anchor. A is conventional for a current preference, while was is possible for a past preference."
+    "keyNote": "The printed sentence gives no time anchor. A is conventional for a current preference, while was is possible for a past preference.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:35",
@@ -3097,7 +3203,8 @@
     "marks": 1,
     "summary": "Checked printed item 35. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:36",
@@ -3108,7 +3215,8 @@
     "marks": 1,
     "summary": "Checked printed item 36. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:37",
@@ -3119,7 +3227,8 @@
     "marks": 1,
     "summary": "Checked printed item 37. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:38",
@@ -3130,7 +3239,8 @@
     "marks": 1,
     "summary": "Checked printed item 38. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:39",
@@ -3142,7 +3252,8 @@
     "summary": "Checked printed item 39. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
     "answerKey": "A",
-    "keyNote": "The original can take against for advice not to swim, or about for a warning concerning swimming. The practice specifies the intended meaning."
+    "keyNote": "The original can take against for advice not to swim, or about for a warning concerning swimming. The practice specifies the intended meaning.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:40",
@@ -3153,7 +3264,8 @@
     "marks": 1,
     "summary": "Checked printed item 40. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:43",
@@ -3164,7 +3276,8 @@
     "marks": 1,
     "summary": "Checked printed item 43. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "keyNote": "The printed stem already includes get after the gap. Inserting any offered option duplicates get or produces an ungrammatical sequence. No unique valid original answer."
+    "keyNote": "The printed stem already includes get after the gap. Inserting any offered option duplicates get or produces an ungrammatical sequence. No unique valid original answer.",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "english-sle-ar-axr-15-set-a-2025:SLE:44",
@@ -3175,7 +3288,8 @@
     "marks": 1,
     "summary": "Checked printed item 44. Independently worded practice is linked.",
     "optionReview": "The four printed choices and stem were checked on the scan.",
-    "keyNote": "The printed direction requests passive voice, but option B reports advice in indirect speech. None of the four options supplies the requested passive transformation."
+    "keyNote": "The printed direction requests passive voice, but option B reports advice in indirect speech. None of the four options supplies the requested passive transformation.",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:1",
@@ -3187,7 +3301,8 @@
     "summary": "Convex mirror and image size.",
     "originalFinding": "For a real object in front of a convex mirror the image is diminished.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "keyNote": "Both language columns put the observer between a convex mirror’s focus and pole, behind its reflecting surface. That placement is physically inconsistent. Choice C describes a real object in front of the mirror. The equivalent corrects the placement."
+    "keyNote": "Both language columns put the observer between a convex mirror’s focus and pole, behind its reflecting surface. That placement is physically inconsistent. Choice C describes a real object in front of the mirror. The equivalent corrects the placement.",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:4",
@@ -3199,7 +3314,8 @@
     "summary": "Image formation in the eye.",
     "originalFinding": "The retinal surface receives the image.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:5",
@@ -3212,7 +3328,8 @@
     "originalFinding": "D is the school-text interpretation for long-wavelength visible light.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "D",
-    "keyNote": "The Rayleigh argument is reliable for particles much smaller than the wavelength. Real fog droplets can be larger and scatter visible colours more similarly. The equivalent states its particle-size assumption."
+    "keyNote": "The Rayleigh argument is reliable for particles much smaller than the wavelength. Real fog droplets can be larger and scatter visible colours more similarly. The equivalent states its particle-size assumption.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:6",
@@ -3224,7 +3341,8 @@
     "summary": "Unit of potential difference.",
     "originalFinding": "1 volt equals 1 joule per coulomb.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:7",
@@ -3236,7 +3354,8 @@
     "summary": "Current from heater voltage and resistance.",
     "originalFinding": "220 V divided by 110 Ω gives 2 A.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:8",
@@ -3248,7 +3367,8 @@
     "summary": "A parallel pair followed by a series resistor.",
     "originalFinding": "2 Ω in parallel with 2 Ω gives 1 Ω. Adding 2 Ω gives 3 Ω.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:9",
@@ -3261,7 +3381,8 @@
     "originalFinding": "The field is approximately uniform in the interior away from the ends.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "D",
-    "keyNote": "The printed options mix the ideal interior with physical end effects. D is the ideal long-solenoid answer. A real finite solenoid’s field weakens near its ends."
+    "keyNote": "The printed options mix the ideal interior with physical end effects. D is the ideal long-solenoid answer. A real finite solenoid’s field weakens near its ends.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:10",
@@ -3273,7 +3394,8 @@
     "summary": "Alternating generator reversal interval.",
     "originalFinding": "A half-turn reverses the direction of the induced current.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:11",
@@ -3285,7 +3407,8 @@
     "summary": "Magnetic deflection of a proton.",
     "originalFinding": "A transverse field changes the directions of velocity and momentum, while the mass and speed stay constant.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:12",
@@ -3297,7 +3420,8 @@
     "summary": "Effect of an electrical short circuit.",
     "originalFinding": "The low resistance can produce a large current.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:13",
@@ -3309,7 +3433,8 @@
     "summary": "Conservation of atoms when balancing an equation.",
     "originalFinding": "In the printed iron–steam equation the coefficients are 3 and 4 for iron and hydrogen respectively.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:14",
@@ -3322,7 +3447,8 @@
     "originalFinding": "Limestone and lead nitrate undergo the stated textbook decomposition on heating.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "C",
-    "keyNote": "The natural-gas example refers to ordinary fuel use. Strong heating without oxygen can cause pyrolysis under other conditions."
+    "keyNote": "The natural-gas example refers to ordinary fuel use. Strong heating without oxygen can cause pyrolysis under other conditions.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:15",
@@ -3335,7 +3461,8 @@
     "originalFinding": "An acid and a base react.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "D",
-    "keyNote": "The English stem calls them elements. The Odia practice identifies the reactants as substances."
+    "keyNote": "The English stem calls them elements. The Odia practice identifies the reactants as substances.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:16",
@@ -3347,7 +3474,8 @@
     "summary": "Inferring acidity from litmus and pH.",
     "originalFinding": "Among 10, 8, 7 and 5, only pH 5 corresponds to blue litmus turning red.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:17",
@@ -3359,7 +3487,8 @@
     "summary": "Neutralisation by basic substances.",
     "originalFinding": "In the printed school-chemistry choices, baking soda and an antacid are basic substances. The practice uses a chemical reaction.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:18",
@@ -3371,7 +3500,8 @@
     "summary": "Exceptions to the physical properties of metals and nonmetals.",
     "originalFinding": "Mercury is a counterexample to the claim that all metals are solid at room temperature.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:19",
@@ -3383,7 +3513,8 @@
     "summary": "Oxidation of cinnabar on heating in air.",
     "originalFinding": "Mercury(II) oxide is the intermediate product before further heating.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:20",
@@ -3395,7 +3526,8 @@
     "summary": "Tin and zinc as food-can coatings.",
     "originalFinding": "Zinc is more reactive than tin.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:21",
@@ -3407,7 +3539,8 @@
     "summary": "Recognising an aldehyde functional group.",
     "originalFinding": "The terminal group of acetaldehyde is –CHO.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:22",
@@ -3420,7 +3553,8 @@
     "originalFinding": "Of ethane, ethene and ethyne, ethane is the saturated choice and is least prone to a sooty flame.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "A",
-    "keyNote": "Soot also depends on oxygen supply. The practice states the combustion conditions."
+    "keyNote": "Soot also depends on oxygen supply. The practice states the combustion conditions.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:23",
@@ -3433,7 +3567,8 @@
     "originalFinding": "Brine and vinegar are the two intended choices for this school item.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "D",
-    "keyNote": "A percentage on this MCQ is insufficient to establish a safe preservation process. The practice asks about the chemical identity of vinegar."
+    "keyNote": "A percentage on this MCQ is insufficient to establish a safe preservation process. The practice asks about the chemical identity of vinegar.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:24",
@@ -3445,7 +3580,8 @@
     "summary": "Limit of Newlands’ law of octaves.",
     "originalFinding": "The school-text limit is calcium, symbol Ca.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "physical-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:25",
@@ -3457,7 +3593,8 @@
     "summary": "Halogen reactivity down a group.",
     "originalFinding": "The diagram places C below A in group 17. C is less reactive than A.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:26",
@@ -3470,7 +3607,8 @@
     "originalFinding": "Western blot was historically used for supplemental HIV testing.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "keyNote": "The printed question conflates identifying HIV infection with diagnosing the AIDS stage and asks for an unqualified most reliable method. No current diagnostic answer is assigned to it.",
-    "answerSource": "https://stacks.cdc.gov/view/cdc/23447"
+    "answerSource": "https://stacks.cdc.gov/view/cdc/23447",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:27",
@@ -3483,7 +3621,8 @@
     "originalFinding": "Seed shape, plant height, flower colour and seed colour are all among the seven.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "keyNote": "All four printed choices belong to Mendel’s list, so the request for the exception has no correct choice.",
-    "answerSource": "https://openstax.org/books/concepts-biology/pages/8-1-mendels-experiments"
+    "answerSource": "https://openstax.org/books/concepts-biology/pages/8-1-mendels-experiments",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:29",
@@ -3495,7 +3634,8 @@
     "summary": "Analogous structures in evolution.",
     "originalFinding": "Bird and insect wings perform the same function but evolved as wings independently.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:30",
@@ -3508,7 +3648,8 @@
     "originalFinding": "Africa is the supported place of origin.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "keyNote": "The printed stem pairs modern Homo sapiens with 500,000 years ago. Current fossil evidence places early Homo sapiens in Africa around 300,000 years ago. No option fixes the date.",
-    "answerSource": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+    "answerSource": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:31",
@@ -3520,7 +3661,8 @@
     "summary": "Carbon content of coal ranks.",
     "originalFinding": "Anthracite has the highest fixed-carbon proportion among the listed ranks.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:32",
@@ -3533,7 +3675,8 @@
     "originalFinding": "Decomposer is the intended role of bacteria breaking down dead material.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "B",
-    "keyNote": "The question generalises about bacteria. Photosynthetic and other bacteria can play other roles. The student version specifies the organism’s activity. Text on this faint scan was cross-checked with combined Set C, PDF page 15."
+    "keyNote": "The question generalises about bacteria. Photosynthetic and other bacteria can play other roles. The student version specifies the organism’s activity. Text on this faint scan was cross-checked with combined Set C, PDF page 15.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:33",
@@ -3546,7 +3689,8 @@
     "originalFinding": "With producers at 1,000 calories, herbivores receive 100, primary carnivores 10 and secondary carnivores 1 under the ten-percent approximation.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "C",
-    "keyNote": "Carnivores level 2 is read as the second carnivore level. The practice names the consumer levels explicitly."
+    "keyNote": "Carnivores level 2 is read as the second carnivore level. The practice names the consumer levels explicitly.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:34",
@@ -3558,7 +3702,8 @@
     "summary": "Renewable resources.",
     "originalFinding": "Both water and a sustainably managed wildlife population can be renewable.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "keyNote": "The alternatives include both water and wild animals. Restricting the alternatives in the practice makes its answer unique."
+    "keyNote": "The alternatives include both water and wild animals. Restricting the alternatives in the practice makes its answer unique.",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:35",
@@ -3571,7 +3716,8 @@
     "originalFinding": "The sanctuary is associated with elephant conservation.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "C",
-    "answerSource": "https://odishatourism.gov.in/en/places/chandaka-wildlife-sanctuary"
+    "answerSource": "https://odishatourism.gov.in/en/places/chandaka-wildlife-sanctuary",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:36",
@@ -3583,7 +3729,8 @@
     "summary": "Taxonomic rank of coronaviruses.",
     "originalFinding": "Nidovirales is the order. Coronaviridae is a family.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:37",
@@ -3596,7 +3743,8 @@
     "originalFinding": "WHO characterised COVID-19 as a pandemic on 11 March 2020.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "C",
-    "answerSource": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+    "answerSource": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:38",
@@ -3608,7 +3756,8 @@
     "summary": "Exocrine and endocrine functions of the pancreas.",
     "originalFinding": "The pancreas makes digestive enzymes and releases hormones such as insulin into the blood.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:39",
@@ -3621,7 +3770,8 @@
     "originalFinding": "G3P forms in the reduction stage and contributes to subsequent sugar synthesis.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "keyNote": "None of the listed stages directly produces free glucose. The practice asks about the actual three-carbon product.",
-    "answerSource": "https://openstax.org/books/biology-ap-courses/pages/8-3-using-light-to-make-organic-molecules"
+    "answerSource": "https://openstax.org/books/biology-ap-courses/pages/8-3-using-light-to-make-organic-molecules",
+    "reviewStatus": "ungradeable"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:40",
@@ -3633,7 +3783,8 @@
     "summary": "Respiration and lactate formation in muscle.",
     "originalFinding": "Lactate is the product called lactic acid in this school item.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:41",
@@ -3645,7 +3796,8 @@
     "summary": "Airway sequence.",
     "originalFinding": "D places pharynx before trachea and bronchi. The larynx, omitted in the original sequence, is included in the practice.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "D"
+    "answerKey": "D",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:42",
@@ -3657,7 +3809,8 @@
     "summary": "Water adhering to xylem walls.",
     "originalFinding": "Adhesion describes attraction between water and the vessel wall.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "B"
+    "answerKey": "B",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:43",
@@ -3669,7 +3822,8 @@
     "summary": "Direction of flow through the right heart.",
     "originalFinding": "Deoxygenated blood passes from the right atrium into the right ventricle.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:44",
@@ -3682,7 +3836,8 @@
     "originalFinding": "Glucose is ordinarily almost completely reabsorbed under normal conditions.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "B",
-    "keyNote": "Urine glucose can have more than one explanation. The practice asks about normal kidney function."
+    "keyNote": "Urine glucose can have more than one explanation. The practice asks about normal kidney function.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:45",
@@ -3695,7 +3850,8 @@
     "originalFinding": "Urea is the principal nitrogenous waste in humans, unlike the other three familiar plant products.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "D",
-    "keyNote": "Plants can also produce and metabolise urea. D is the school-level contrast, not an assertion that urea is absent from plants."
+    "keyNote": "Plants can also produce and metabolise urea. D is the school-level contrast, not an assertion that urea is absent from plants.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:46",
@@ -3707,7 +3863,8 @@
     "summary": "Plant hormones and cell division.",
     "originalFinding": "Cytokinins promote cell division.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "A"
+    "answerKey": "A",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:47",
@@ -3720,7 +3877,8 @@
     "originalFinding": "The adrenal gland is not the central biological clock. Pineal melatonin participates in circadian signalling.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "B",
-    "keyNote": "The growth-hormone option refers to deficiency in childhood. The practice asks about a correctly matched gland and secretion."
+    "keyNote": "The growth-hormone option refers to deficiency in childhood. The practice asks about a correctly matched gland and secretion.",
+    "reviewStatus": "qualified"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:48",
@@ -3732,7 +3890,8 @@
     "summary": "Sister chromatids separating in mitosis.",
     "originalFinding": "Daughter chromosomes move toward opposite poles in anaphase.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:49",
@@ -3744,7 +3903,8 @@
     "summary": "Ploidy of typical flowering-plant endosperm.",
     "originalFinding": "Fusion of the male gamete and two polar nuclei gives 3n.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
-    "answerKey": "C"
+    "answerKey": "C",
+    "reviewStatus": "checked"
   },
   {
     "id": "life-science-gsc-part-1-ar-axr-15-set-a-2026:GSC:50",
@@ -3757,6 +3917,1145 @@
     "originalFinding": "Usually one secondary oocyte is released in an ovulatory cycle.",
     "optionReview": "All four printed options and the stem were read against the source scan.",
     "answerKey": "A",
-    "keyNote": "The printed wording says every month. Ovulation and the number released can vary."
+    "keyNote": "The printed wording says every month. Ovulation and the number released can vary.",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:26",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "26",
+    "marks": 1,
+    "page": 2,
+    "topic": "ssc-indian-press",
+    "summary": "Early print communication in India.",
+    "originalFinding": "The first printed newspaper in India was Hicky’s Bengal Gazette in 1780.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "None of the four choices names it. Mumbai Samachar began later. The corrected exercise supplies a valid choice.",
+    "answerSource": "https://www.presidentofindia.gov.in/sites/default/files/sp161115.pdf",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:29",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "29",
+    "marks": 1,
+    "page": 2,
+    "topic": "ssc-wto",
+    "summary": "India’s WTO membership.",
+    "originalFinding": "India has been a WTO member since 1 January 1995.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://www.wto.org/English/thewto_e/countries_e/india_e.htm",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:30",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "30",
+    "marks": 1,
+    "page": 2,
+    "topic": "ssc-demand-pull",
+    "summary": "Demand-pull inflation.",
+    "originalFinding": "D describes aggregate demand rising beyond available aggregate supply.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:31",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "31",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-commercial-farm",
+    "summary": "Market-oriented farming.",
+    "originalFinding": "The stated income and market objective points to commercial farming.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:32",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "32",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-cluster",
+    "summary": "Clusters for small producers.",
+    "originalFinding": "D is the cottage-industry option in the textbook context. Clusters also exist in other industries.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:33",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "33",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-agro-industry",
+    "summary": "Raw materials for agro-based industry.",
+    "originalFinding": "Agricultural produce supplies the raw material.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:34",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "34",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-ore-yield",
+    "summary": "Bauxite input and metal yield.",
+    "originalFinding": "An industry reference gives approximately 4 to 6 tonnes of bauxite for one tonne of aluminium, depending on quality.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The printed minimum is unqualified. No universal figure is assigned. The practice states the plant ratio as data.",
+    "answerSource": "https://aluminium.org.au/wp-content/uploads/2024/10/250630-Factsheet-2-Bauxite.pdf",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:35",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "35",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-ns-corridor",
+    "summary": "North-South highway corridor.",
+    "originalFinding": "A links Srinagar and Kanyakumari.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:36",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "36",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-consumer-info",
+    "summary": "Consumer exploitation and market information.",
+    "originalFinding": "More supply is the exception. Limited information and competition can put consumers at a disadvantage.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:37",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "37",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-poverty-assets",
+    "summary": "Assets and poverty.",
+    "originalFinding": "Equal distribution of productive assets is the exception among the proposed poverty causes.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:38",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "38",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-capital-jobs",
+    "summary": "Unemployment associated with capital scarcity.",
+    "originalFinding": "B is the category used by the Odisha school text for this situation.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:39",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "39",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-production-factors",
+    "summary": "Factors of production.",
+    "originalFinding": "Willpower, C, is not a separate conventional factor of production.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:40",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "40",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-startup-deduction",
+    "summary": "Startup profit deduction period.",
+    "originalFinding": "C gives three consecutive eligible years within the first ten.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "keyNote": "The benefit is conditional. It is not an automatic exemption for every startup in its first three years.",
+    "answerSource": "https://www.startupindia.gov.in/content/sih/en/form80iac.html",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:41",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "41",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-indira-canal",
+    "summary": "Canal irrigation in Rajasthan.",
+    "originalFinding": "C identifies Rajasthan.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:42",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "42",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-bamboo-drip",
+    "summary": "Bamboo drip irrigation.",
+    "originalFinding": "A is Meghalaya.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:43",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "43",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-magnetite",
+    "summary": "Magnetic properties of iron ore.",
+    "originalFinding": "B is magnetite, the strongly magnetic ore named in the textbook.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:44",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "44",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-coalfields",
+    "summary": "Location of Singrauli.",
+    "originalFinding": "B is Madhya Pradesh. The wider coalfield also extends into Uttar Pradesh.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:45",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "45",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-turbine-speed",
+    "summary": "Wind turbine cut-in speed.",
+    "originalFinding": "There is no single physical minimum for every turbine design.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The printed options offer fixed speeds without a turbine specification. The practice specifies the machine.",
+    "answerSource": "https://www.energy.gov/nepa/articles/ea-2016-final-environmental-assessment",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:46",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "46",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-sustainable",
+    "summary": "Sustainable development.",
+    "originalFinding": "A balances present needs and future access.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:47",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "47",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-forest-goal",
+    "summary": "National forest or tree cover goal.",
+    "originalFinding": "C approximates one third of the national land area.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "keyNote": "The Odia wording names the National Forest Policy. The English translation says Act. The percentage is a policy goal.",
+    "answerSource": "https://nhai.gov.in/nhai/sites/default/files/2019-03/National_Forest_Policy_1988.pdf",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:48",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "48",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-arid-soil",
+    "summary": "Arid soils.",
+    "originalFinding": "B is desert soil in the context of the alternatives.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:49",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "49",
+    "marks": 1,
+    "page": 7,
+    "topic": "ssc-evergreen",
+    "summary": "Rainfall and evergreen forests.",
+    "originalFinding": "D is evergreen forest in the humid tropical setting.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "geography-social-science-part-1-ar-17-set-d-2026:SSC:50",
+    "paper": "geography-social-science-part-1-ar-17-set-d-2026",
+    "number": "50",
+    "marks": 1,
+    "page": 7,
+    "topic": "ssc-extinction",
+    "summary": "Criteria for extinction.",
+    "originalFinding": "D is the intended older school term, extinct. Modern IUCN assessment requires much stronger evidence.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "A fixed 50 years without sightings does not establish extinction. No unconditional letter is assigned.",
+    "answerSource": "https://nc.iucnredlist.org/redlist/content/attachment_files/RedListGuidelines.pdf",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:4",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "4",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-coldwar",
+    "summary": "Post-war blocs.",
+    "originalFinding": "The post-war rivalry is called the Cold War.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:5",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "5",
+    "marks": 1,
+    "page": 3,
+    "topic": "ssc-seato",
+    "summary": "Pakistan and SEATO.",
+    "originalFinding": "B describes Pakistan seeking external support vis-à-vis India.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:6",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "6",
+    "marks": 1,
+    "page": 3,
+    "topic": "states",
+    "summary": "Execution and acceptance of accession.",
+    "originalFinding": "C pairs the princely ruler and the Indian government. The ruler executed the instrument and the Governor-General accepted it.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:7",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "7",
+    "marks": 1,
+    "page": 4,
+    "topic": "territories",
+    "summary": "French settlements in India.",
+    "originalFinding": "D identifies joining India. The 1954 transfer of administration and the 1962 legal transfer are distinguished in practice.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:8",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "8",
+    "marks": 1,
+    "page": 4,
+    "topic": "plan",
+    "summary": "Second Five-Year Plan.",
+    "originalFinding": "Heavy industry was a principal emphasis of the Second Plan.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:9",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "9",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-reactors",
+    "summary": "Indian research reactors.",
+    "originalFinding": "Akash is the exception among Dhruva, Akash, Apsara and Kamini.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:10",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "10",
+    "marks": 1,
+    "page": 4,
+    "topic": "ssc-ashram",
+    "summary": "Access to school education in Odisha.",
+    "originalFinding": "D includes both Scheduled Castes and Scheduled Tribes.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:11",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "11",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-teacher-training",
+    "summary": "Teacher education in Cuttack.",
+    "originalFinding": "A identifies the Radhanath Institute of Advanced Studies in Education.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:12",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "12",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-orchards",
+    "summary": "Horticultural centres in Odisha.",
+    "originalFinding": "Angul is among the centres explicitly named in the prescribed history text, PDF page 126.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://sme.odisha.gov.in/sites/default/files/2020-03/history%20class-x-2012%20(final).pdf#page=126",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:13",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "13",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-od-bauxite",
+    "summary": "Aluminium projects and bauxite.",
+    "originalFinding": "Bauxite discoveries supported aluminium production in Odisha.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:14",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "14",
+    "marks": 1,
+    "page": 5,
+    "topic": "ssc-rural-power",
+    "summary": "Rural electrification in Odisha.",
+    "originalFinding": "C is the textbook’s 2006 Odisha implementation date (history PDF p.142). The national scheme began in April 2005.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "keyNote": "The printed question omits the geographic qualifier. The national launch date is absent from the options.",
+    "answerSource": "https://sme.odisha.gov.in/sites/default/files/2020-03/history%20class-x-2012%20(final).pdf#page=142",
+    "additionalAnswerSource": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=14217",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:15",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "15",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-src-year",
+    "summary": "States Reorganisation Commission and Act.",
+    "originalFinding": "The Commission was constituted in December 1953.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The printed years are 1947, 1950, 1956 and 1957. None is the correct year of formation.",
+    "answerSource": "https://www.mha.gov.in/sites/default/files/State%20Reorganisation%20Commisison%20Report%20of%201955_270614.pdf",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:16",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "16",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-gandhi-law",
+    "summary": "Gandhi’s legal education.",
+    "originalFinding": "B is 1891, confirmed in the Odia text beneath the watermark and on p.1 of the history textbook.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "answerSource": "https://sme.odisha.gov.in/sites/default/files/2020-03/history%20class-x-2012%20(final).pdf#page=1",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:17",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "17",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-khilafat",
+    "summary": "Khilafat and non-cooperation.",
+    "originalFinding": "C combines communal unity and a stronger national movement.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:18",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "18",
+    "marks": 1,
+    "page": 6,
+    "topic": "ssc-individual-satyagraha",
+    "summary": "Individual satyagraha.",
+    "originalFinding": "Among the listed choices, A identifies the risk of violence in a mass movement.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:19",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "19",
+    "marks": 1,
+    "page": 7,
+    "topic": "ssc-1789",
+    "summary": "Chronology in the Quit India comparison.",
+    "originalFinding": "D is 1789. The history textbook compares the mass struggle with 1789 and 1917 on PDF p.29.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://sme.odisha.gov.in/sites/default/files/2020-03/history%20class-x-2012%20(final).pdf#page=29",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:20",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "20",
+    "marks": 1,
+    "page": 7,
+    "topic": "ssc-ina-first",
+    "summary": "First Indian National Army.",
+    "originalFinding": "Mohan Singh led the first INA before Subhas Chandra Bose.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:21",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "21",
+    "marks": 1,
+    "page": 7,
+    "topic": "ssc-ina-trials",
+    "summary": "Public response to INA trials.",
+    "originalFinding": "The widespread protests made enforcing the sentences politically difficult.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:22",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "22",
+    "marks": 1,
+    "page": 8,
+    "topic": "ssc-charity-school",
+    "summary": "Early education in Cuttack.",
+    "originalFinding": "The English charity school opened in 1823.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://magazines.odisha.gov.in/orissareview/2017/Sep-Oct/engpdf/78-79.pdf",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:23",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "23",
+    "marks": 1,
+    "page": 8,
+    "topic": "ssc-risley",
+    "summary": "The Home Secretary and the Risley Circular.",
+    "originalFinding": "Herbert Hope Risley was the official in question.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The printed option B gives Henry Risley. The first name is incorrect, so no fully correct option is assigned.",
+    "answerSource": "https://search.fibis.org/bin/aps_detail.php?id=1048637",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:24",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "24",
+    "marks": 1,
+    "page": 8,
+    "topic": "ssc-curzon-petition",
+    "summary": "Madhusudan Das’s representation at Simla.",
+    "originalFinding": "A points to the problems of Odia-speaking people.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "history-social-science-part-1-ar-17-set-d-2026:SSC:25",
+    "paper": "history-social-science-part-1-ar-17-set-d-2026",
+    "number": "25",
+    "marks": 1,
+    "page": 8,
+    "topic": "utkal",
+    "summary": "Madhusudan Das and the separate province movement.",
+    "originalFinding": "D is Madhusudan Das. The practice treats his role in organising the movement.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:2",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "2",
+    "marks": 1,
+    "page": 2,
+    "topic": "doha",
+    "summary": "Krishna’s complaint in Surdas’s verse.",
+    "originalFinding": "C is Yashoda.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:11",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "11",
+    "marks": 1,
+    "page": 2,
+    "topic": "tlh-kadambari",
+    "summary": "Banabhatta’s unfinished work.",
+    "originalFinding": "A is Kadambari.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:12",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "12",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-courtesy",
+    "summary": "Courteous conversation.",
+    "originalFinding": "D names civility in conversation.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:13",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "13",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-milch-cow",
+    "summary": "The milch cow analogy.",
+    "originalFinding": "B names the milk-giving cow.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:14",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "14",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-teacher-pay",
+    "summary": "Chandradhar’s salary.",
+    "originalFinding": "A is fifteen rupees in the story.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:15",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "15",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-train-accusation",
+    "summary": "The first railway passenger in Bodh.",
+    "originalFinding": "D is the allegation of khufiya faroshi, or clandestine selling.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:16",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "16",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-barren-promotion",
+    "summary": "The barren-field comparison.",
+    "originalFinding": "C refers specifically to salary increments in the education department.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:17",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "17",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-ramakrishna",
+    "summary": "Vivekananda’s teacher.",
+    "originalFinding": "A is Ramakrishna Paramahamsa.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:18",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "18",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-freedom",
+    "summary": "Freedom in Vivekananda’s address.",
+    "originalFinding": "B is freedom.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:19",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "19",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-england",
+    "summary": "Vivekananda’s English audience.",
+    "originalFinding": "D is his learning and scholarship, as distinct from the Chicago address.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:20",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "20",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-gillu-bed",
+    "summary": "Gillu at the writer’s bedside.",
+    "originalFinding": "B places him at her pillow.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:21",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "21",
+    "marks": 1,
+    "page": 3,
+    "topic": "gillu",
+    "summary": "Gillu and the flowering vine.",
+    "originalFinding": "D names the sonjuhi vine under which he was buried.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:22",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "22",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-gillu-years",
+    "summary": "Lifespan as described in the memoir.",
+    "originalFinding": "A gives two years in this literary text.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "keyNote": "The practice limits the claim to the memoir, since squirrel lifespan varies.",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:23",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "23",
+    "marks": 1,
+    "page": 3,
+    "topic": "tlh-kharavela",
+    "summary": "Kharavela in the Odisha lesson.",
+    "originalFinding": "B identifies Kharavela.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:24",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "24",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-odisha-date",
+    "summary": "Formation of Odisha province.",
+    "originalFinding": "C is 1 April 1936.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:25",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "25",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-utkala",
+    "summary": "Meaning of Utkal in the prescribed lesson.",
+    "originalFinding": "D is excellent art in the lesson’s explanation.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:26",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "26",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-proper-noun",
+    "summary": "Proper names of rivers.",
+    "originalFinding": "A classifies the particular river name as a proper noun.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:27",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "27",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-abstract-aging",
+    "summary": "An abstract noun denoting old age.",
+    "originalFinding": "C gives budhapa.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:28",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "28",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-poet-feminine",
+    "summary": "Feminine noun for a poet.",
+    "originalFinding": "B has the standard spelling कवयित्री.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:29",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "29",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-gender-agreement",
+    "summary": "Gender agreement in a full sentence.",
+    "originalFinding": "C correctly agrees with the feminine noun कमी.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:30",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "30",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-plural-usage",
+    "summary": "Conventional plural usage.",
+    "originalFinding": "B is प्राण in the school classification. The student version supplies a sentence to disambiguate number.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:31",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "31",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-plural-pairs",
+    "summary": "Direct plural of rupaya.",
+    "originalFinding": "All four printed pairs are acceptable singular and plural forms, including रुपया / रुपए.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "No unique mismatch exists. The practice instead contrasts the direct and oblique plurals in sentences.",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:32",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "32",
+    "marks": 1,
+    "page": 4,
+    "topic": "karak",
+    "summary": "Instrument marked by se.",
+    "originalFinding": "C is the instrumental role of the knife.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:33",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "33",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-genitive",
+    "summary": "The possessive relationship.",
+    "originalFinding": "D contains the possessive relation between Gopal and the cow.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:34",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "34",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-beneficiary",
+    "summary": "Beneficiary marked by ke liye.",
+    "originalFinding": "A is sampradan.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:35",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "35",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-first-person",
+    "summary": "First-person pronoun inflection.",
+    "originalFinding": "A is first person.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:36",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "36",
+    "marks": 1,
+    "page": 4,
+    "topic": "tlh-pronoun-standard",
+    "summary": "Standard object pronoun.",
+    "originalFinding": "C uses colloquial तेरे को where the exercise expects तुझे or तुम्हें.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:37",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "37",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-adjective",
+    "summary": "Identifying an adjective in context.",
+    "originalFinding": "C, कड़ा, qualifies शासन.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:38",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "38",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-numeral-adj",
+    "summary": "Numeral adjective.",
+    "originalFinding": "B is the numerical adjective in the expression for five rupees.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:39",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "39",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-time-adverb",
+    "summary": "Temporal adverbs.",
+    "originalFinding": "Both B (सुबह से) and D (कल) contain a time adverbial.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The printed instruction asks for one sentence. Both meet it.",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:40",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "40",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-conjunction",
+    "summary": "Coordinating conjunction.",
+    "originalFinding": "D, और, joins words or clauses.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:41",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "41",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-future",
+    "summary": "Simple future and time reference.",
+    "originalFinding": "D unambiguously gives the simple future with करूँगा.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "keyNote": "A, पढ़ रहे होंगे, can express conjecture about the present or the future progressive depending on context.",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:42",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "42",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-transitive",
+    "summary": "Transitive verb.",
+    "originalFinding": "C is पढ़ना in its ordinary transitive use.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:43",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "43",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-two-objects",
+    "summary": "Recipient and thing taught or told.",
+    "originalFinding": "C identifies the learners and the subject taught as the two objects.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:44",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "44",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-compound-verb",
+    "summary": "Compound verb.",
+    "originalFinding": "D is संयुक्त क्रिया.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:45",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "45",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-causative",
+    "summary": "Second causative of ug.",
+    "originalFinding": "D is उगवाना.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:46",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "46",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-crowd-agreement",
+    "summary": "Agreement with the collective noun for a crowd.",
+    "originalFinding": "C, लगी, agrees with भीड़.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:47",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "47",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-mother-syn",
+    "summary": "Mother and father vocabulary.",
+    "originalFinding": "C is जनक, father.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:48",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "48",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-quality-antonym",
+    "summary": "Antonym for a virtue.",
+    "originalFinding": "C is अवगुण.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:49",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "49",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-prefix-sandhi",
+    "summary": "A compound distinguished from prefixation.",
+    "originalFinding": "C, सुरेश, is formed by सुर + ईश.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hindi-ar-axr-10-set-a-2024:TLH:50",
+    "paper": "hindi-ar-axr-10-set-a-2024",
+    "number": "50",
+    "marks": 1,
+    "page": 5,
+    "topic": "tlh-anuja",
+    "summary": "Feminine suffix in anuja.",
+    "originalFinding": "B gives आ.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
   }
 ]

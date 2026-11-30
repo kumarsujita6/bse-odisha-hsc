@@ -4,80 +4,84 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 172 | 150 | 50 | 122 | 58 | 27 | 27 |
-| SLE | 191 | 150 | 82 | 109 | 94 | 29 | 29 |
+| FLO | 172 | 150 | 50 | 122 | 57 | 27 | 27 |
+| SLE | 191 | 150 | 82 | 109 | 87 | 29 | 29 |
 | MTH | 200 | 200 | 52 | 148 | 35 | 13 | 13 |
-| GSC | 241 | 200 | 135 | 106 | 88 | 20 | 20 |
-| SSC | 201 | 200 | 96 | 105 | 41 | 20 | 20 |
+| GSC | 241 | 200 | 135 | 106 | 70 | 20 | 20 |
+| SSC | 242 | 200 | 138 | 104 | 79 | 20 | 20 |
 | TLS | 142 | 100 | 51 | 91 | 47 | 23 | 23 |
-| TLH | 139 | 100 | 50 | 89 | 40 | 19 | 19 |
-| **Total** | 1286 | 1100 | 516 | 770 | 403 | 151 | 151 |
+| TLH | 181 | 100 | 93 | 88 | 78 | 19 | 19 |
+| **Total** | 1369 | 1100 | 601 | 768 | 453 | 151 | 151 |
 
-68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 377 historical locations have been indexed. 154 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 463 historical locations have been indexed. 253 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
-The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 47 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
+The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 48 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
+
+162 original MCQs record an independently checked choice with no qualification. 26 carry a qualified choice and an explanation, and 16 have no single defensible choice as printed. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified or ungradeable source items supply context only. Of the 453 selected exercises, 195 draw on specific eligible historical evidence and 258 are curriculum selections.
 
 ## Remaining historical review
 
-The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table below gives the next page with no indexed item and the number of indexed locations per file. Pages with indexed locations can still contain additional questions.
+The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table distinguishes checked number ranges from partially indexed files. For a partial file, the suggested page is the first interior PDF page without a location. Recheck previously indexed pages and the cover or first page for additional items before calling any booklet complete.
 
-| File | Pages | Indexed locations | Pages with an indexed location | First page with no indexed item |
-| --- | ---: | ---: | --- | ---: |
-| english-ar-axr-07-sle-set-c-2024 | 7 | 50 | 2, 3, 4, 5, 6, 7 | 1 |
-| english-sle-ar-axr-07-set-a-2026 | 8 | 4 | 2 | 1 |
-| english-sle-ar-axr-07-set-b-2026 | 7 | 4 | 2 | 1 |
-| english-sle-ar-axr-07-set-c-2026 | 8 | 5 | 5 | 1 |
-| english-sle-ar-axr-15-set-a-2025 | 6 | 50 | 2, 3, 4, 5, 6 | 1 |
-| english-sle-ar-axr-15-set-c-2025 | 6 | 10 | 2 | 1 |
-| english-sle-ar-axr-15-set-d-2025 | 6 | 5 | 2 | 1 |
-| general-science-gsc-part-1-ar-axr-15-set-a-2026 | 21 | 13 | 2, 3, 4, 5, 6, 7 | 1 |
-| general-science-gsc-part-1-ar-axr-15-set-c-2026 | 21 | 2 | 3 | 1 |
-| general-science-gsc-part-1-ar-axr-15-set-d-2026 | 21 | 1 | 2 | 1 |
-| geography-social-science-part-1-ar-17-set-d-2026 | 7 | 2 | 2 | 1 |
-| hindi-ar-axr-10-set-a-2024 | 5 | 9 | 2 | 1 |
-| hindi-sanskrit-ar-axr-10-11-set-a-2025 | 15 | 6 | 2, 9 | 1 |
-| hindi-sanskrit-ar-axr-10-11-set-b-2026 | 15 | 10 | 2, 8, 9, 10 | 1 |
-| hindi-sanskrit-tl-ar-10-and-11-set-b-2025 | 19 | 3 | 3 | 1 |
-| history-social-science-part-1-ar-17-set-d-2026 | 8 | 3 | 2 | 1 |
-| life-science-gsc-part-1-ar-axr-15-set-a-2026 | 10 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10 | 1 |
-| mathematics-ar-axr-15-mth-set-d-2024 | 15 | 3 | 3 | 1 |
-| mathematics-mth-ar-axr-15-set-a-2025 | 15 | 4 | 6 | 1 |
-| mathematics-mth-ar-axr-15-set-b-2025 | 15 | 2 | 2 | 1 |
-| mathematics-mth-ar-axr-15-set-c-2024 | 15 | 2 | 2 | 1 |
-| mathematics-mth-ar-axr-15-set-d-2023 | 13 | 2 | 2 | 1 |
-| mathematics-mth-ar-axr-15-set-d-2025 | 15 | 2 | 2 | 1 |
-| mathematics-mth-part-1-ar-15-set-a-2026 | 15 | 1 | 2 | 1 |
-| mathematics-mth-part-1-ar-axr-16-set-b-2026 | 22 | 2 | 2 | 1 |
-| mathematics-mth-part-2-ar-15-set-a-2026 | 12 | 22 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1 |
-| odia-flo-ar-01-set-a-2024 | 7 | 4 | 2 | 1 |
-| odia-flo-ar-01-set-a-2025 | 11 | 3 | 2, 3 | 1 |
-| odia-flo-ar-01-set-b-2025 | 11 | 2 | 2 | 1 |
-| odia-flo-ar-01-set-d-2022 | 10 | 9 | 9, 10 | 1 |
-| odia-flo-ar-01-set-d-2025 | 11 | 1 | 2 | 1 |
-| odia-flo-ar-01-set-d-2026 | 9 | 2 | 2 | 1 |
-| odia-part-1-ar-01-flo-set-a-2026 | 9 | 11 | 8, 9 | 1 |
-| odia-part-1-ar-01-flo-set-b-2026 | 9 | 2 | 8 | 1 |
-| physical-science-gsc-part-1-ar-axr-15-set-a-2026 | 12 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1 |
-| sa2-english-ar-axr-07-sle-set-d-2023 | 7 | 12 | 6, 7 | 1 |
-| sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023 | 15 | 10 | 2, 9 | 1 |
-| sa2-odia-ar-01-flo-set-c-2023 | 8 | 4 | 2 | 1 |
-| sa2-social-science-ar-17-ssc-set-c-2023 | 15 | 1 | 2 | 1 |
-| sanskrit-tlh-tls-11-set-a-2024 | 10 | 7 | 2, 3 | 1 |
-| science-general-ar-16-gsc-set-b-2024 | 14 | 6 | 2, 3 | 1 |
-| science-general-gsc-ar-axr-15-set-a-2025 | 14 | 2 | 2 | 1 |
-| science-general-gsc-ar-axr-15-set-b-2025 | 14 | 2 | 2 | 1 |
-| social-science-ar-17-ssc-set-c-2024 | 14 | 4 | 2, 3 | 1 |
-| social-science-ssc-ar-17-set-c-2025 | 14 | 4 | 2, 3 | 1 |
-| social-science-ssc-part-1-ar-17-set-c-2026 | 14 | 3 | 2, 3 | 1 |
-| 8ssc-portal-1-2018 | 15 | 1 | 9 | 1 |
-| 8gsc-portal-1-2018 | 15 | 2 | 2 | 1 |
-| 8mth-portal-1-2018 | 16 | 3 | 2 | 1 |
-| 8flo-portal-1-2018 | 7 | 8 | 6 | 1 |
-| 8tls-portal-1-2018 | 9 | 3 | 2 | 1 |
-| 8tlh-portal-1-2018 | 7 | 2 | 2 | 1 |
-| 8sle-portal-1-2018 | 10 | 2 | 2 | 1 |
+| File | Pages | Indexed locations | Pages with an indexed location | Verified range or next step |
+| --- | ---: | ---: | --- | --- |
+| english-ar-axr-07-sle-set-c-2024 | 7 | 50 | 2, 3, 4, 5, 6, 7 | All printed items 1 to 50 indexed |
+| english-sle-ar-axr-07-set-a-2026 | 8 | 4 | 2 | Review p. 3, then recheck partial pages |
+| english-sle-ar-axr-07-set-b-2026 | 7 | 4 | 2 | Review p. 3, then recheck partial pages |
+| english-sle-ar-axr-07-set-c-2026 | 8 | 5 | 5 | Review p. 2, then recheck partial pages |
+| english-sle-ar-axr-15-set-a-2025 | 6 | 50 | 2, 3, 4, 5, 6 | All printed items 1 to 50 indexed |
+| english-sle-ar-axr-15-set-c-2025 | 6 | 10 | 2 | Review p. 3, then recheck partial pages |
+| english-sle-ar-axr-15-set-d-2025 | 6 | 5 | 2 | Review p. 3, then recheck partial pages |
+| general-science-gsc-part-1-ar-axr-15-set-a-2026 | 21 | 13 | 2, 3, 4, 5, 6, 7 | Review p. 8, then recheck partial pages |
+| general-science-gsc-part-1-ar-axr-15-set-c-2026 | 21 | 2 | 3 | Review p. 2, then recheck partial pages |
+| general-science-gsc-part-1-ar-axr-15-set-d-2026 | 21 | 1 | 2 | Review p. 3, then recheck partial pages |
+| geography-social-science-part-1-ar-17-set-d-2026 | 7 | 25 | 2, 3, 4, 5, 6, 7 | All printed items 26 to 50 indexed |
+| hindi-ar-axr-10-set-a-2024 | 5 | 50 | 2, 3, 4, 5 | All printed items 1 to 50 indexed |
+| hindi-sanskrit-ar-axr-10-11-set-a-2025 | 15 | 6 | 2, 9 | Review p. 3, then recheck partial pages |
+| hindi-sanskrit-ar-axr-10-11-set-b-2026 | 15 | 10 | 2, 8, 9, 10 | Review p. 3, then recheck partial pages |
+| hindi-sanskrit-tl-ar-10-and-11-set-b-2025 | 19 | 3 | 3 | Review p. 2, then recheck partial pages |
+| history-social-science-part-1-ar-17-set-d-2026 | 8 | 25 | 2, 3, 4, 5, 6, 7, 8 | All printed items 1 to 25 indexed |
+| life-science-gsc-part-1-ar-axr-15-set-a-2026 | 10 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10 | All printed items 26 to 50 indexed |
+| mathematics-ar-axr-15-mth-set-d-2024 | 15 | 3 | 3 | Review p. 2, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-a-2025 | 15 | 4 | 6 | Review p. 2, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-b-2025 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-c-2024 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-d-2023 | 13 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-d-2025 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-part-1-ar-15-set-a-2026 | 15 | 1 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-part-1-ar-axr-16-set-b-2026 | 22 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-part-2-ar-15-set-a-2026 | 12 | 22 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | Recheck numbered items and page 1 |
+| odia-flo-ar-01-set-a-2024 | 7 | 4 | 2 | Review p. 3, then recheck partial pages |
+| odia-flo-ar-01-set-a-2025 | 11 | 3 | 2, 3 | Review p. 4, then recheck partial pages |
+| odia-flo-ar-01-set-b-2025 | 11 | 2 | 2 | Review p. 3, then recheck partial pages |
+| odia-flo-ar-01-set-d-2022 | 10 | 9 | 9, 10 | Review p. 2, then recheck partial pages |
+| odia-flo-ar-01-set-d-2025 | 11 | 1 | 2 | Review p. 3, then recheck partial pages |
+| odia-flo-ar-01-set-d-2026 | 9 | 2 | 2 | Review p. 3, then recheck partial pages |
+| odia-part-1-ar-01-flo-set-a-2026 | 9 | 11 | 8, 9 | Review p. 2, then recheck partial pages |
+| odia-part-1-ar-01-flo-set-b-2026 | 9 | 2 | 8 | Review p. 2, then recheck partial pages |
+| physical-science-gsc-part-1-ar-axr-15-set-a-2026 | 12 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | All printed items 1 to 25 indexed |
+| sa2-english-ar-axr-07-sle-set-d-2023 | 7 | 12 | 6, 7 | Review p. 2, then recheck partial pages |
+| sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023 | 15 | 10 | 2, 9 | Review p. 3, then recheck partial pages |
+| sa2-odia-ar-01-flo-set-c-2023 | 8 | 4 | 2 | Review p. 3, then recheck partial pages |
+| sa2-social-science-ar-17-ssc-set-c-2023 | 15 | 1 | 2 | Review p. 3, then recheck partial pages |
+| sanskrit-tlh-tls-11-set-a-2024 | 10 | 7 | 2, 3 | Review p. 4, then recheck partial pages |
+| science-general-ar-16-gsc-set-b-2024 | 14 | 6 | 2, 3 | Review p. 4, then recheck partial pages |
+| science-general-gsc-ar-axr-15-set-a-2025 | 14 | 2 | 2 | Review p. 3, then recheck partial pages |
+| science-general-gsc-ar-axr-15-set-b-2025 | 14 | 2 | 2 | Review p. 3, then recheck partial pages |
+| social-science-ar-17-ssc-set-c-2024 | 14 | 4 | 2, 3 | Review p. 4, then recheck partial pages |
+| social-science-ssc-ar-17-set-c-2025 | 14 | 4 | 2, 3 | Review p. 4, then recheck partial pages |
+| social-science-ssc-part-1-ar-17-set-c-2026 | 14 | 3 | 2, 3 | Review p. 4, then recheck partial pages |
+| 8ssc-portal-1-2018 | 15 | 1 | 9 | Review p. 2, then recheck partial pages |
+| 8gsc-portal-1-2018 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| 8mth-portal-1-2018 | 16 | 3 | 2 | Review p. 3, then recheck partial pages |
+| 8flo-portal-1-2018 | 7 | 8 | 6 | Review p. 2, then recheck partial pages |
+| 8tls-portal-1-2018 | 9 | 3 | 2 | Review p. 3, then recheck partial pages |
+| 8tlh-portal-1-2018 | 7 | 2 | 2 | Review p. 3, then recheck partial pages |
+| 8sle-portal-1-2018 | 10 | 2 | 2 | Review p. 3, then recheck partial pages |
 
 The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
+
+Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.
 
 ## Chapter coverage
 
@@ -172,45 +176,45 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | GSC | ଆମ ପରିବେଶ | 11 | exam |
 | GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 10 | exam |
 | GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 6 | exam |
-| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 17 | exam |
-| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 11 | exam |
+| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 23 | exam |
+| SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 13 | exam |
 | SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 11 | exam |
-| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 9 | exam |
-| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 10 | exam |
-| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 14 | exam |
-| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 7 | exam |
-| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 8 | exam |
-| SSC | ସମ୍ବଳ | 8 | exam |
-| SSC | ଜୈବ ସମ୍ବଳ | 8 | exam |
-| SSC | ଜଳ ସମ୍ବଳ | 12 | exam |
-| SSC | ଖଣିଜ ସମ୍ବଳ | 8 | exam |
-| SSC | ଶକ୍ତି ସମ୍ବଳ | 9 | exam |
-| SSC | କୃଷି | 10 | exam |
-| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 9 | exam |
-| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 8 | exam |
-| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 11 | exam |
+| SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 14 | exam |
+| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 11 | exam |
+| SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 15 | exam |
+| SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 8 | exam |
+| SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 9 | exam |
+| SSC | ସମ୍ବଳ | 10 | exam |
+| SSC | ଜୈବ ସମ୍ବଳ | 11 | exam |
+| SSC | ଜଳ ସମ୍ବଳ | 14 | exam |
+| SSC | ଖଣିଜ ସମ୍ବଳ | 9 | exam |
+| SSC | ଶକ୍ତି ସମ୍ବଳ | 11 | exam |
+| SSC | କୃଷି | 11 | exam |
+| SSC | ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ | 10 | exam |
+| SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 10 | exam |
+| SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 14 | exam |
 | SSC | ଆର୍ଥିକ ବିକାଶ | 10 | exam |
-| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 10 | exam |
-| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 11 | exam |
-| TLH | अनमोल वाणी | 6 | exam |
-| TLH | मनुष्यता | 5 | exam |
-| TLH | मधुर भाषण | 5 | exam |
-| TLH | संज्ञा, लिंग और वचन | 12 | exam |
-| TLH | कारक और परसर्ग | 10 | exam |
+| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 14 | exam |
+| SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 14 | exam |
+| TLH | अनमोल वाणी | 9 | exam |
+| TLH | मनुष्यता | 6 | exam |
+| TLH | मधुर भाषण | 8 | exam |
+| TLH | संज्ञा, लिंग और वचन | 17 | exam |
+| TLH | कारक और परसर्ग | 12 | exam |
 | TLH | अनुवाद | 10 | exam |
 | TLH | एक तिनका | 5 | exam |
-| TLH | बोध | 5 | exam |
-| TLH | देशप्रेमी संन्यासी | 5 | exam |
-| TLH | सर्वनाम, विशेषण और अव्यय | 10 | exam |
+| TLH | बोध | 7 | exam |
+| TLH | देशप्रेमी संन्यासी | 8 | exam |
+| TLH | सर्वनाम, विशेषण और अव्यय | 16 | exam |
 | TLH | अपठित अनुच्छेद | 16 | exam |
 | TLH | चाँद का झिंगोला | 5 | exam |
-| TLH | नीड़ का निर्माण फिर-फिर | 5 | exam |
-| TLH | काँटे कम-से-कम मत बोओ | 4 | exam |
-| TLH | गिल्लू | 8 | exam |
-| TLH | क्रिया, काल और क्रिया के भेद | 10 | exam |
-| TLH | विलोम और पर्यायवाची | 7 | exam |
-| TLH | जननी जन्मभूमि | 3 | exam |
-| TLH | उपसर्ग और प्रत्यय | 8 | exam |
+| TLH | नीड़ का निर्माण फिर-फिर | 7 | exam |
+| TLH | काँटे कम-से-कम मत बोओ | 5 | exam |
+| TLH | गिल्लू | 10 | exam |
+| TLH | क्रिया, काल और क्रिया के भेद | 15 | exam |
+| TLH | विलोम और पर्यायवाची | 9 | exam |
+| TLH | जननी जन्मभूमि | 6 | exam |
+| TLH | उपसर्ग और प्रत्यय | 10 | exam |
 | TLS | सुशिष्यः उपमन्युः | 5 | exam |
 | TLS | शिशुवात्सल्यम् | 4 | exam |
 | TLS | असाध्यसाधनम् | 4 | exam |
