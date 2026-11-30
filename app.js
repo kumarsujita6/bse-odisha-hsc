@@ -28,6 +28,7 @@ const link=(url,title)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener no
 const data=async n=>{const r=await fetch('./data/'+n+'.json');if(!r.ok)throw Error(n+' '+r.status);return r.json();};
 let syllabus,chapters,papers,hist,topics,coverage,revision,bank,byId,stats,aliases,blueprints;
 let view='home',groupRows=[],showAll=false,limit=15,openSet=new Set(),detailOpen=new Set(),printing=false,quiz=null;
+const practiceBySource=new Map();
 const groupMaps={exact:{},similar:{},concept:{}};
 const filters=()=>Object.fromEntries(new FormData($('#filters')));
 const yearsOf=refs=>unique(refs.map(h=>papers[h.paper].year)).sort((a,b)=>a-b);
@@ -39,9 +40,15 @@ function getRows(){
  return bank.filter(q=>view==='history'?q.evidence?.length:view==='probable'?q.priority!=='extra'&&chapters[q.s][q.chapter].scope==='exam':true).map(q=>({q,refs:refsOf(q)}));
 }
 function searchText(q){return [q.prompt,q.answer,...(q.options||[]),chapters[q.s][q.chapter].name,syllabus.subjects[q.s].english,syllabus.subjects[q.s].name,q.s,q.chapter,aliases[q.s]?.[q.chapter],topics[q.topic]?.topic].filter(Boolean).join(' ').normalize('NFC').toLocaleLowerCase();}
+function matchesSearch(q,query){
+ const words=(query||'').normalize('NFC').toLocaleLowerCase().trim();
+ if(!words)return true;
+ if(Object.hasOwn(byId,words))return q.id===words;
+ return words.split(/\s+/).every(w=>q.search.includes(w));
+}
 function match(row,f){
  const q=row.q,ys=yearsOf(row.refs);
- return (!f.subject||q.s===f.subject)&&(!f.chapter||subref(q.s,q.chapter)===f.chapter)&&(!f.marks||q.marks===+f.marks)&&(!f.type||q.type===f.type)&&(!f.priority||q.priority===f.priority)&&(!f.year||ys.includes(+f.year))&&(!f.freq||ys.length>=+f.freq)&&(!f.category||row.cat===f.category)&&(!f.state||(f.state==='book'?progress.book[q.id]:f.state==='done'?progress.done[q.id]:!progress.done[q.id]))&&(!f.search||f.search.normalize('NFC').toLocaleLowerCase().trim().split(/\s+/).every(t=>q.search.includes(t)));
+ return (!f.subject||q.s===f.subject)&&(!f.chapter||subref(q.s,q.chapter)===f.chapter)&&(!f.marks||q.marks===+f.marks)&&(!f.type||q.type===f.type)&&(!f.priority||q.priority===f.priority)&&(!f.year||ys.includes(+f.year))&&(!f.freq||ys.length>=+f.freq)&&(!f.category||row.cat===f.category)&&(!f.state||(f.state==='book'?progress.book[q.id]:f.state==='done'?progress.done[q.id]:!progress.done[q.id]))&&matchesSearch(q,f.search);
 }
 const rank={very:0,high:1,moderate:2,extra:3};
 function filtered(){const f=filters(),rows=getRows().filter(row=>match(row,f));if(view==='probable')rows.sort((a,b)=>rank[a.q.priority]-rank[b.q.priority]||yearsOf(b.refs).length-yearsOf(a.refs).length||Number(!!b.refs.length)-Number(!!a.refs.length));return rows;}
@@ -135,10 +142,32 @@ function listView(){
  $('#results').innerHTML=(['repeats','probable'].includes(view)?groupMethod():'')+(shown.map(r=>card(r)).join('')||'<p class="panel">ଏହି ଚୟନରେ ପ୍ରଶ୍ନ ମିଳିଲା ନାହିଁ। ଅନ୍ୟ ଅଧ୍ୟାୟ ବା ଫିଲ୍ଟର ବାଛନ୍ତୁ।</p>');
  $('#end').innerHTML=shown.length<rows.length?'<button id="more">ଆଉ ପ୍ରଶ୍ନ ଦେଖନ୍ତୁ</button>':'';
 }
+function writtenPaperIndex(p,s){
+ if(!p.writtenBlueprint)return '';
+ const blocks=p.writtenBlueprint.map(block=>{
+  const items=block.numbers.map(n=>{
+   const h=hist[p.id+':'+s+':'+n];
+   if(!h)return '';
+   const lead='<b>'+esc(n)+'</b> · ';
+   if(h.archiveExercise){
+    const a=h.archiveExercise,mark=!!progress.book[h.id];
+    return '<li><article class="historical-exercise"><p class="sub">'+lead+esc(a.chapter)+' · '+esc(types[a.type])+' · '+a.marks+' ଅଙ୍କ · '+p.year+' · '+esc(syllabus.subjects[s].name)+'</p><p class="hint">ପୁରୁଣା ପାଠ୍ୟକ୍ରମର ସ୍ୱରଚିତ ଅଭ୍ୟାସ · ୨୦୨୭ ଚୟନରୁ ପୃଥକ</p><h4 lang="'+esc(a.lang)+'">'+esc(a.prompt)+'</h4><details><summary>ଉତ୍ତର ଦେଖନ୍ତୁ · Show answer</summary><p class="answer" lang="'+esc(a.lang)+'">'+esc(a.answer)+'</p></details><button type="button" data-archive-book="'+esc(h.id)+'" aria-pressed="'+mark+'">'+(mark?'★ ବୁକ୍‌ମାର୍କ ହଟାନ୍ତୁ':'☆ ବୁକ୍‌ମାର୍କ')+'</button><p class="sub">'+qsource(p,h)+(h.answerSource?' · '+link(h.answerSource,'ଉତ୍ତରର ଆଧାର'):'')+'</p></article></li>';
+   }
+   const q=practiceBySource.get(h.id);
+   if(!q)return '<li>'+lead+qsource(p,h)+'</li>';
+   const args=new URLSearchParams({subject:s,year:String(p.year),search:q.id});
+   return '<li>'+lead+'<a data-source-exercise href="#history?'+esc(args.toString())+'" lang="'+esc(syllabus.subjects[s].lang)+'">'+esc(q.prompt)+'</a></li>';
+  }).join('');
+  return '<section><h4>'+esc(block.section)+' · '+block.numbers.length+'ରୁ '+block.take+' · ପ୍ରତି ଉତ୍ତର '+block.marks+' ଅଙ୍କ</h4><ul>'+items+'</ul></section>';
+ }).join('');
+ return '<details class="written-index"><summary>ପ୍ରଶ୍ନ ନମ୍ବର ଅନୁସାରେ ଅଭ୍ୟାସ · '+p.attainableMarks+' ଅଙ୍କ</summary>'+blocks+'</details>';
+}
+
+
 function archiveView(){
  const f=filters(),cells=coverage.filter(c=>(!f.subject||f.subject===c.subject)&&(!f.year||+f.year===c.year)).sort((a,b)=>b.year-a.year);
  $('#status').textContent=cells.length+' ବିଷୟ ଓ ବର୍ଷ';
- $('#results').innerHTML=cells.map(c=>'<details class="archive-row"><summary><b>'+c.year+' · '+syllabus.subjects[c.subject].name+'</b> · '+esc(labels[c.status]||c.status)+'</summary><p>'+esc(c.note)+'</p><ul>'+c.papers.map(id=>{const p=papers[id];return '<li>'+link(p.url,p.year+' · '+(p.set?'Set '+p.set+' · ':'')+(p.part?'Part '+p.part+' · ':'')+(p.exam||p.status))+(p.fileUrl?' · '+link(p.fileUrl,'ମୂଳ PDF'):'')+(p.viewer?' · '+link(p.viewer,'ଦର୍ଶକ'):'')+(p.sha256?' · '+p.pages+' ପୃଷ୍ଠା · '+(p.reviewedItems||0)+' ଯାଞ୍ଚ ସ୍ଥାନ':'')+(p.note?' · '+esc(p.note):'')+'</li>';}).join('')+'</ul></details>').join('');
+ $('#results').innerHTML=cells.map(c=>'<details class="archive-row"><summary><b>'+c.year+' · '+syllabus.subjects[c.subject].name+'</b> · '+esc(labels[c.status]||c.status)+'</summary><p>'+esc(c.note)+'</p><ul>'+c.papers.map(id=>{const p=papers[id];return '<li>'+link(p.url,p.year+' · '+(p.set?'Set '+p.set+' · ':'')+(p.part?'Part '+p.part+' · ':'')+(p.exam||p.status))+(p.fileUrl?' · '+link(p.fileUrl,'ମୂଳ PDF'):'')+(p.viewer?' · '+link(p.viewer,'ଦର୍ଶକ'):'')+(p.sha256?' · '+p.pages+' ପୃଷ୍ଠା · '+(p.reviewedItems||0)+' ଯାଞ୍ଚ ସ୍ଥାନ':'')+(p.note?' · '+esc(p.note):'')+writtenPaperIndex(p,c.subject)+'</li>';}).join('')+'</ul></details>').join('');
 }
 function sheetsView(){
  const f=filters();$('#actions').innerHTML='<button id="print">ପୁନରାବୃତ୍ତି ପତ୍ର ପ୍ରିଣ୍ଟ</button>';
@@ -251,6 +280,10 @@ document.addEventListener('input',e=>{const el=e.target;if(el.id==='search')rese
 document.addEventListener('toggle',e=>{if(e.target.classList?.contains('evidence')){const k=e.target.closest('[data-key]')?.dataset.key;if(k){if(e.target.open)detailOpen.add(k);else detailOpen.delete(k);}}},true);
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.archiveBook){
+  const id=b.dataset.archiveBook;progress.book[id]=!progress.book[id];save();
+  b.setAttribute('aria-pressed',String(progress.book[id]));b.textContent=progress.book[id]?'★ ବୁକ୍‌ମାର୍କ ହଟାନ୍ତୁ':'☆ ବୁକ୍‌ମାର୍କ';return;
+ }
  if(b.dataset.chdone){const id=b.dataset.chdone;progress.chapters[id]=!progress.chapters[id];save();subjectsView();return;}
  if(b.dataset.startexam){newExam(b.dataset.startexam);return;}
  if(b.dataset.act){
@@ -286,7 +319,7 @@ async function boot(){
  const meta=await Promise.all(['syllabus','chapters','papers','questions','topics','coverage','revision','keywords','mock'].map(data));
  [syllabus,chapters,papers,hist,topics,coverage,revision,aliases,blueprints]=meta;
  papers=idx(papers);hist=idx(hist);const parts=await Promise.all(entries(syllabus.subjects).map(async([s])=>(await data('bank/'+s)).map((q,i)=>({...q,s,serial:i+1}))));
- bank=parts.flat();byId=idx(bank);for(const q of bank)q.search=searchText(q);
+ bank=parts.flat();byId=idx(bank);for(const q of bank){q.search=searchText(q);for(const ref of q.evidence||[]){if(!practiceBySource.has(ref))practiceBySource.set(ref,q);}}
  stats={years:Object.fromEntries(entries(chapters).map(([s])=>[s,yearsOf(Object.values(hist).filter(h=>topics[h.topic].subject===s))]))};
  if(exam&&(!blueprints[exam.subject]||exam.sections.some(s=>[...s.mcqs,...s.blocks.flat()].some(id=>!byId[id])))){exam=null;persist(mockKey,null);}
  setupGroups();window.addEventListener('hashchange',route);route();

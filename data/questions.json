@@ -8497,7 +8497,9 @@
     "summary": "Biographical essay about a sportsperson",
     "originalFinding": "The outline asks for an introduction to a chosen sportsperson, achievements and a conclusion. It admits many defensible answers.",
     "writtenReview": "checked",
-    "curriculumChapter": "essay"
+    "curriculumChapter": "essay",
+    "answerSource": "https://www.olympedia.org/athletes/19315",
+    "additionalAnswerSource": "https://www.hockeyindia.org/hall-of-fame/olympic-captains-of-india"
   },
   {
     "id": "ndli-9862-2015:FLO:5(ii)",
@@ -8574,6 +8576,28 @@
     "writtenReview": "checked",
     "curriculumChapter": "chilika",
     "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-01A-MIL_Odia_Class_X.pdf#page=18"
+  },
+  {
+    "id": "ndli-9862-2015:FLO:2(i)",
+    "paper": "ndli-9862-2015",
+    "page": 4,
+    "number": "2(i)",
+    "topic": "w15-flo-duryodhana-condemns-ashwatthama-s-attack-on-the-children",
+    "marks": 7,
+    "summary": "Duryodhana condemns Ashwatthama's attack on the children",
+    "originalFinding": "In Sarala Das's Managobindanka Mahanata, Duryodhana sees Draupadi's five sons' heads, grieves for the lost Kuru descendants and rebukes Ashwatthama. He had hoped the line would survive in those children and refuses to celebrate their deaths.",
+    "writtenReview": "checked",
+    "curriculumChapter": null,
+    "scopeNote": "Earlier literary selection on Duryodhana and Ashwatthama, distinct from the current Bhima poem.",
+    "archiveExercise": {
+      "chapter": "ମାନଗୋବିନ୍ଦଙ୍କ ମହାନତା",
+      "type": "C",
+      "lang": "or",
+      "prompt": "ସାରଳା ଦାସଙ୍କ ‘ମାନଗୋବିନ୍ଦଙ୍କ ମହାନତା’ରେ ଅଶ୍ୱତ୍ଥାମା ପାଞ୍ଚଟି ମସ୍ତକ ଦେଖାଇବା ପରେ ଦୁର୍ଯ୍ୟୋଧନଙ୍କ ମନୋଭାବ କାହିଁକି ବଦଳିଗଲା? ତାଙ୍କ ପ୍ରଥମ ପ୍ରତିକ୍ରିୟା, ପରେ ଦେଖାଦେଇଥିବା ଦୁଃଖ ଓ ତିରସ୍କାରର କାରଣ ବୁଝାଅ।",
+      "answer": "ପାଣ୍ଡବମାନେ ନିହତ ହୋଇଛନ୍ତି ବୋଲି ଭାବି ମୃତ୍ୟୁମୁଖରେ ପଡ଼ିଥିବା ଦୁର୍ଯ୍ୟୋଧନ ପ୍ରଥମେ ଅଶ୍ୱତ୍ଥାମାଙ୍କ ପ୍ରଶଂସା କଲେ। କିନ୍ତୁ ମସ୍ତକଗୁଡ଼ିକୁ ଦେଖି ସେ ଚିହ୍ନିଲେ ଯେ ସେମାନେ ଦ୍ରୌପଦୀଙ୍କ ପାଞ୍ଚ ପୁଅ। ବିଜୟର ଆନନ୍ଦ ସେହି ମୁହୂର୍ତ୍ତରେ ଶୋକରେ ବଦଳିଗଲା। ଯୁଦ୍ଧରେ ନିଜ ପକ୍ଷର ଅନେକଙ୍କୁ ହରାଇବା ପରେ ମଧ୍ୟ ଏହି ଶିଶୁମାନଙ୍କ ମାଧ୍ୟମରେ ବଂଶର ଧାରା ରହିବ ବୋଲି ତାଙ୍କର ଆଶା ଥିଲା। ସେମାନଙ୍କୁ ମାରିବା ନିରସ୍ତ୍ର ଶିଶୁଙ୍କ ପ୍ରତି ଅନ୍ୟାୟ ଏବଂ ନିଜ ବଂଶର ଭବିଷ୍ୟତକୁ ନଷ୍ଟ କରିବା ସହ ସମାନ। ତେଣୁ ଅଶ୍ୱତ୍ଥାମାଙ୍କୁ ସେ ତିରସ୍କାର କରି ତାଙ୍କ ମୁହଁ ଦେଖିବାକୁ ମଧ୍ୟ ମନା କଲେ। ନିଜ ପ୍ରତିହିଂସାଠାରୁ ଶିଶୁଙ୍କ ଜୀବନକୁ ବଡ଼ ମନେ କରିବାରେ କବି ତାଙ୍କ ମହାନତା ଦେଖାଇଛନ୍ତି।",
+      "marks": 7
+    },
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-01A-MIL_Odia_Class_X.pdf#page=8"
   },
   {
     "id": "ndli-9863-2015:MTH:1(i)",
@@ -9458,7 +9482,8 @@
     "summary": "What a merger agreement transferred",
     "originalFinding": "The standard merger agreements transferred ruling authority to the Indian government. Provisions typically distinguished private property and provided a privy purse and personal privileges to the ruler at the time.",
     "writtenReview": "checked",
-    "curriculumChapter": "states"
+    "curriculumChapter": "states",
+    "answerSource": "https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/188"
   },
   {
     "id": "ndli-9865-2015:SSC:4(ii) OR",
@@ -9519,7 +9544,8 @@
     "summary": "Portuguese capture of Goa",
     "originalFinding": "In 1510 Afonso de Albuquerque captured Goa with local assistance from Timoja, also called Timmayya.",
     "writtenReview": "checked",
-    "curriculumChapter": "states"
+    "curriculumChapter": "states",
+    "answerSource": "https://goatourism.gov.in/wp-content/uploads/2019/09/Goapuri-Goa-Velha.pdf"
   },
   {
     "id": "ndli-9865-2015:SSC:5(i)",
@@ -9605,7 +9631,8 @@
     "summary": "Demands of the Prajamandal movement",
     "originalFinding": "In the princely states the movement sought civil liberties, relief from arbitrary taxes and forced labour, and accountable representative government.",
     "writtenReview": "checked",
-    "curriculumChapter": "gandhiage"
+    "curriculumChapter": "gandhiage",
+    "answerSource": "https://magazines.odisha.gov.in/Orissareview/2018/Apr/engpdf/33-38.pdf"
   },
   {
     "id": "ndli-9865-2015:SSC:5(ii) OR",
@@ -9693,7 +9720,15 @@
     "originalFinding": "An acceptable report supplies a headline, place, observed outbreak and response in a compact factual account. The original names the reporting role and publication.",
     "writtenReview": "checked",
     "curriculumChapter": null,
-    "scopeNote": "Historical item. Outside the named 2026/27 teaching units."
+    "scopeNote": "Historical item. Outside the named 2026/27 teaching units.",
+    "archiveExercise": {
+      "chapter": "Newspaper report",
+      "type": "W",
+      "lang": "en",
+      "prompt": "Write a news report of about 60 words from these fictional notes. Place: Haripur. On Tuesday, heavy rain flooded the school approach road. Classes began one hour late. Residents cleared a blocked drain. The council will inspect the culvert on Wednesday. Supply a headline and distinguish what happened from what is planned.",
+      "answer": "Flooded Road Delays Haripur Classes\nHaripur, Tuesday. Heavy rain flooded the approach road to Haripur School on Tuesday morning, delaying the start of classes by an hour. Local residents cleared a blocked drain so that water could flow away from the road. The council says it will inspect the nearby culvert on Wednesday. The inspection is still to take place.",
+      "marks": 8
+    }
   },
   {
     "id": "ndli-9926-2015:SLE:3 OR",
@@ -9706,7 +9741,15 @@
     "originalFinding": "The passage weighs computers’ speed and labour-saving use against human responsibility for interpreting information and deciding what to do. A concise account must represent both sides.",
     "writtenReview": "checked",
     "curriculumChapter": null,
-    "scopeNote": "Historical item. Outside the named 2026/27 teaching units."
+    "scopeNote": "Historical item. Outside the named 2026/27 teaching units.",
+    "archiveExercise": {
+      "chapter": "Summary writing",
+      "type": "W",
+      "lang": "en",
+      "prompt": "Summarise the following passage in about 30 words. “A school library now lends books by scanning cards. Queues are shorter, and the register makes fewer mistakes. But a card cannot tell whether a shy new reader will enjoy a particular story. The librarian still listens to the child and helps choose the next book.” Preserve both main ideas.",
+      "answer": "Scanning cards makes borrowing faster and reduces recordkeeping errors. Readers still need a librarian who listens to their interests and recommends books, especially when they are unsure what to choose.",
+      "marks": 8
+    }
   },
   {
     "id": "ndli-9926-2015:SLE:4(i)",
@@ -9793,7 +9836,15 @@
     "writtenReview": "checked",
     "curriculumChapter": null,
     "scopeNote": "Historical item. Outside the named 2026/27 teaching units.",
-    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-02A-English_Text_Class_X.pdf#page=48"
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/10th-02A-English_Text_Class_X.pdf#page=42",
+    "archiveExercise": {
+      "chapter": "Kapil Dev, by Sunil Gavaskar",
+      "type": "C",
+      "lang": "en",
+      "prompt": "In his account of a Wills Trophy match, Sunil Gavaskar recalls giving Kapil Dev advice while facing him. What change did he suggest? Why were Kapil’s teammates suspicious, and how does Gavaskar explain his motive?",
+      "answer": "Gavaskar suggested bowling from closer to the stumps so the outswinger would be more effective. Some of Kapil’s teammates thought an opposing batter might be trying to make him bowl the wrong line. In his account Gavaskar explains that the advice was genuine. Gavaskar wanted the younger player to develop his delivery and welcomed the challenge of facing a better bowler.",
+      "marks": 5
+    }
   },
   {
     "id": "ndli-9926-2015:SLE:5(ii)",
@@ -10144,6 +10195,54 @@
     "curriculumChapter": "trans"
   },
   {
+    "id": "ndli-9927-2015:TLS:2(i) OR",
+    "paper": "ndli-9927-2015",
+    "page": 2,
+    "number": "2(i) OR",
+    "topic": "w15-tls-the-crane-invents-a-reason-for-abandoning-fish",
+    "marks": 5,
+    "summary": "The crane invents a reason for abandoning fish",
+    "originalFinding": "The crane claims that a soothsayer predicted twelve years without rain. The shallow lake would dry out and its inhabitants would die. He pretends concern and a fast, exploiting their trust.",
+    "writtenReview": "checked",
+    "curriculumChapter": null,
+    "scopeNote": "The crane-and-crab story in the earlier reader is outside the listed 2026/27 literature units.",
+    "archiveExercise": {
+      "chapter": "बककुलीरकथा",
+      "type": "C",
+      "lang": "or",
+      "prompt": "‘बककुलीरकथा’ରେ ମାଛ ଖାଉଥିବା ବଗ ହଠାତ୍ ଉପବାସ କରୁଛି ବୋଲି ଦାବି କଲା। ସେ କଙ୍କଡ଼ାକୁ କେଉଁ ସମ୍ବାଦ ଶୁଣାଇଲା, ଜଳଚରଙ୍କ ପାଇଁ ତାହାର ପରିଣାମ କ’ଣ ହେବ ବୋଲି କହିଲା ଏବଂ ଏହି କାହାଣୀ କହିବା ପଛରେ ତା’ର ଉଦ୍ଦେଶ୍ୟ କ’ଣ ଥିଲା? ନିଜ ଭାଷାରେ ତିନୋଟି ବାକ୍ୟ ଲେଖ।",
+      "answer": "ଜଣେ ଦୈବଜ୍ଞଙ୍କଠାରୁ ବାର ବର୍ଷ ଅନାବୃଷ୍ଟି ହେବାର ସମ୍ବାଦ ଶୁଣିଛି ବୋଲି ବଗ କଙ୍କଡ଼ାକୁ କହିଲା। ପୋଖରୀଟି ଅଗଭୀର ଥିବାରୁ ତାହା ଶୁଖିଯିବ ଓ ସେଠାରେ ତା’ ସହ ବଢ଼ିଥିବା ଜଳଚରମାନେ ମରିଯିବେ, ଏହି ଦୁଃଖରେ ସେ ଖାଦ୍ୟ ତ୍ୟାଗ କରିଛି ବୋଲି ଦେଖାଇଲା। ପ୍ରକୃତରେ ବୃଦ୍ଧ ବଗର ମାଛ ଧରିବାର ଶକ୍ତି କମିଯାଇଥିଲା, ତେଣୁ ଜଳଚରଙ୍କ ବିଶ୍ୱାସ ଜିତି ସେମାନଙ୍କୁ ଅନ୍ୟ ଜଳାଶୟକୁ ନେବା ବାହାନାରେ ଖାଇବା ଥିଲା ତା’ର ଉଦ୍ଦେଶ୍ୟ।",
+      "marks": 5
+    },
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=30"
+  },
+  {
+    "id": "ndli-9927-2015:TLS:2(ii)",
+    "paper": "ndli-9927-2015",
+    "page": 2,
+    "number": "2(ii)",
+    "topic": "w15-tls-ramakrishna-and-narendranath-as-teacher-and-disciple",
+    "marks": 5,
+    "summary": "Ramakrishna and Narendranath as teacher and disciple",
+    "originalFinding": "Ramakrishna's reply about realising God won Narendranath's confidence. Each accepted the other as disciple or teacher. The lesson presents their meeting as the beginning of a spiritual tradition intended for the welfare of the world.",
+    "writtenReview": "checked",
+    "curriculumChapter": "viveka",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=47"
+  },
+  {
+    "id": "ndli-9927-2015:TLS:2(ii) OR",
+    "paper": "ndli-9927-2015",
+    "page": 2,
+    "number": "2(ii) OR",
+    "topic": "w15-tls-fire-in-the-literary-account-of-the-five-elements",
+    "marks": 5,
+    "summary": "Fire in the literary account of the five elements",
+    "originalFinding": "The Sanskrit essay presents heat and burning as purifying powers and lists different forms of fire. This is an interpretation of the lesson. Smoke from burning materials can in fact pollute air.",
+    "writtenReview": "checked",
+    "curriculumChapter": "env",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=60"
+  },
+  {
     "id": "ndli-9928-2015:TLH:1(i)",
     "paper": "ndli-9928-2015",
     "page": 1,
@@ -10254,7 +10353,15 @@
     "originalFinding": "An acceptable sentence uses आज़ाद with its sense of being free, for example a bird free to fly after release.",
     "writtenReview": "checked",
     "curriculumChapter": null,
-    "scopeNote": "Historical item. Outside the named 2026/27 teaching units."
+    "scopeNote": "Independent vocabulary exercise from the former paper, retained in the historical supplement.",
+    "archiveExercise": {
+      "chapter": "शब्द का वाक्य में प्रयोग",
+      "type": "G",
+      "lang": "hi",
+      "prompt": "‘आज़ाद’ शब्द का प्रयोग करते हुए एक ऐसा वाक्य लिखिए जिससे बिना अर्थ बताए उसका भाव स्पष्ट हो। फिर बताइए कि वाक्य में कौन-सा प्रसंग इस भाव को प्रकट करता है।",
+      "answer": "दरवाज़ा खुला तो पिंजरे का तोता आज़ाद होकर आम की डाल पर जा बैठा। पिंजरे से बाहर अपनी इच्छा से उड़ना यहाँ बंधन से मुक्ति का भाव स्पष्ट करता है।",
+      "marks": 2
+    }
   },
   {
     "id": "ndli-9928-2015:TLH:4(i)",

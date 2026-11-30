@@ -90,6 +90,20 @@ def run():
         first.locator('input').nth(q['correct']).check();first.locator('[data-act=check]').click()
         assert '✓' in first.locator('.response').inner_text() and '1 /' in p.locator('#status').inner_text()
         view('archive');assert count('.archive-row')==84
+        select('year','2015');select('subject','FLO')
+        p.locator('.archive-row > summary').click()
+        p.locator('.written-index > summary').click()
+        legacy=p.locator('.historical-exercise').first
+        legacy.locator('summary').click()
+        assert 'ଦ୍ରୌପଦୀ' in legacy.locator('.answer').inner_text()
+        legacy.locator('[data-archive-book]').click()
+        assert legacy.locator('[data-archive-book]').get_attribute('aria-pressed')=='true'
+        p.locator('[data-source-exercise]').first.click()
+        p.wait_for_function("document.querySelector('nav [aria-current=page]')?.dataset.view==='history'")
+        assert count('.card')==1
+        p.locator('[data-act=answer]').click()
+        assert count('.response .answer')==1
+        view('archive')
         select('year','2021');assert count('.archive-row')==7 and 'ବାତିଲ' in p.locator('#results').inner_text()
         select('year','2019');select('subject','FLO');p.locator('.archive-row summary').click()
         assert 'disabled' in p.locator('#results').inner_text()

@@ -4,3 +4,10 @@
 @media(max-width:360px){.wrap{padding-inline:.65rem}.brand{gap:.3rem}.brand>a{font-size:1.05rem}.meta{font-size:.77rem}}
 @media print{@page{margin:13mm}body{background:white;color:#111;font-size:10.5pt}.wrap{max-width:none;padding:0}.layout{display:block}header,aside,#filters,#actions,#status,#end,footer,.toolbar,.choices input,.skip,.noprint,.evidence summary{display:none!important}.printonly{display:block}.card,.sheet,.panel,.exam-block{border:0;border-bottom:1px solid #bbb;padding:.4rem 0;margin:0 0 .45rem;break-inside:avoid}.card h3{font-size:11pt}.answer{padding:.3rem .6rem;border-color:#777;background:white}.card .choices label{border:0;padding:0}.evidence a::after{content:" (" attr(href) ")";overflow-wrap:anywhere}.intro{margin-bottom:0}.intro p{font-size:9pt}#results h2{break-after:avoid}}
 
+
+.written-index { margin: .65rem 0; }
+.written-index ul { padding-inline-start: 1.5rem; }
+.written-index li { margin-block: .45rem; overflow-wrap: anywhere; }
+.historical-exercise { padding: .6rem 1rem; border-inline-start: 3px solid #37716a; }
+.historical-exercise h4 { margin-block: .55rem; }
+.historical-exercise button { margin-block: .5rem; }

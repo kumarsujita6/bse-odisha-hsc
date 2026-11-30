@@ -23,12 +23,12 @@ Research snapshot, 30 November 2026. The register tracks all seven subjects from
 
 | Subject | Located examination years | Years with reviewed entries | Checked locations | Student questions with answers |
 |:---|:---|:---|---:|---:|
-| First Language Odia | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 109 | 229 |
+| First Language Odia | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 110 | 232 |
 | English | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 158 | 202 |
 | Mathematics | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 207 | 245 |
 | General Science | 2015, 2018, 2024, 2025, 2026 | 2015, 2018, 2024, 2025, 2026 | 110 | 268 |
-| Social Science | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 95 | 265 |
-| Sanskrit | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 90 | 216 |
+| Social Science | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 95 | 273 |
+| Sanskrit | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 93 | 218 |
 | Hindi | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 94 | 202 |
 
 ## Extraction and remaining verification
@@ -117,12 +117,12 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2017 | MTH | [mth-portal-1-2017](https://study.odiaportal.in/2017/03/Odisha-HSC-Exam-2017-MTH-Odia-Question-Download-PDF.html) | listed, Publisher link returned HTML or sign-in instead of a PDF. |  |  |
 | 2017 | GSC | [science-byjus-2017](https://byjus.com/bse-odisha/odisha-board-hsc-class-10-previous-year-question-papers/) · [PDF](https://cdn1.byjus.com/wp-content/uploads/2019/09/Odisha-Board-HSC-Class-10-General-Science-Previous-Year-Question-Paper-2017.pdf) | unconfirmed, Publisher-labelled excerpt or worked solutions. An original annual header with this year was not established. | 19 |  |
 | 2017 | SSC | [ssc-portal-1-2017](https://study.odiaportal.in/2017/03/Odisha-HSC-10th-SSc-SSG-SSH-Question-2017.pdf.html) | listed, Publisher link returned HTML or sign-in instead of a PDF. |  |  |
-| 2015 | FLO | [ndli-9862-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9862) | scan, annual, Set A, Part II | 14 | 17 |
+| 2015 | FLO | [ndli-9862-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9862) | scan, annual, Set A, Part II | 14 | 18 |
 | 2015 | MTH | [ndli-9863-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9863) | scan, annual, Set A, Part II | 32 | 22 |
 | 2015 | GSC | [ndli-9864-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9864) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9864) | scan, annual, Set A, Part II | 31 | 32 |
 | 2015 | SSC | [ndli-9865-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9865) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9865) | scan, annual, Set A, Part II | 23 | 32 |
 | 2015 | SLE | [ndli-9926-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9926) | scan, annual, Set A, Part II | 16 | 16 |
-| 2015 | TLS | [ndli-9927-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9927) | scan, annual, Set A, Part II | 7 | 26 |
+| 2015 | TLS | [ndli-9927-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9927) | scan, annual, Set A, Part II | 7 | 29 |
 | 2015 | TLH | [ndli-9928-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9928) | scan, annual, Set A, Part II | 7 | 24 |
 | 2018 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=19roxyp32IzQCIohxtTFoinPdeqCevGOS) | duplicate of the indexed Set C objective paper | 7 | 0 |
 | 2019 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=1x1vmHrZZFPtUXxIETQMbFs6loop_1xty) | excluded CBSE Series JMS, code 14 | 7 | 0 |

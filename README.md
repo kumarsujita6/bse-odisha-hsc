@@ -2,7 +2,7 @@
 
 Study and practise for the BSE Odisha Annual HSC Examination 2027 in the language of each subject. Open the [student website](https://kumarsujita6.github.io/bse-odisha-hsc/) or see the [chapter counts and outstanding work](CONTINUATION.md).
 
-Students can select a chapter, attempt a complete question, reveal its model answer, bookmark it and track progress on their own device. The previous-year, repetition and 2027 priority views use the same question cards. The archive gives access to the evidence behind the cards. Printable selections include the entire filtered question set, answers and citations. No account or API key is required.
+Students can select a chapter, attempt a complete question, reveal its model answer, bookmark it and track progress on their own device. The previous-year, repetition and 2027 priority views use the same question cards. The archive gives access to the evidence behind the cards. Its seven 2015 written booklets have a question-number index. Exercises from older, unlisted lessons have model answers inside that index. Printable selections include the entire filtered question set, answers and citations. No account or API key is required.
 
 ## Curriculum and evidence
 

@@ -4,20 +4,20 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 
 | Subject | Answers | Target | MCQ | Written | 2027 selection | Units with items | Listed units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| FLO | 229 | 150 | 95 | 134 | 113 | 27 | 27 |
+| FLO | 232 | 150 | 95 | 137 | 116 | 27 | 27 |
 | SLE | 202 | 150 | 82 | 120 | 98 | 29 | 29 |
 | MTH | 245 | 200 | 88 | 157 | 85 | 13 | 13 |
 | GSC | 268 | 200 | 135 | 133 | 97 | 20 | 20 |
-| SSC | 265 | 200 | 138 | 127 | 101 | 20 | 20 |
-| TLS | 216 | 100 | 99 | 117 | 113 | 23 | 23 |
+| SSC | 273 | 200 | 138 | 135 | 109 | 20 | 20 |
+| TLS | 218 | 100 | 99 | 119 | 115 | 23 | 23 |
 | TLH | 202 | 100 | 93 | 109 | 100 | 19 | 19 |
-| **Total** | 1627 | 1100 | 730 | 897 | 707 | 151 | 151 |
+| **Total** | 1640 | 1100 | 730 | 910 | 720 | 151 | 151 |
 
-75 historical-source PDFs were acquired (937 pages). 60 qualifying files contain 764 pages. 863 historical locations have been indexed. 656 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+75 historical-source PDFs were acquired (937 pages). 60 qualifying files contain 764 pages. 867 historical locations have been indexed. 669 distinct indexed locations have a directly linked student equivalent. The archive also has 6 independently worded historical exercises with model answers for material outside the current chapter list. These are excluded from the current bank and the 2027 selection. Source files remain at their publishers.
 
 The underlying register contains 1 cross-year exact group, 17 specific similar families (including overlap with the exact group), and 51 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
 
-402 original MCQs record an independently checked choice with no qualification. 33 carry a qualified choice and an explanation, and 17 have no single defensible choice as printed. 3 source keys remain unresolved. 164 written parts have an independently checked finding and 5 written parts carry qualifications. Additional earlier locations have varying levels of review. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 707 selected exercises, 476 draw on specific eligible historical evidence and 231 are curriculum selections.
+402 original MCQs record an independently checked choice with no qualification. 33 carry a qualified choice and an explanation, and 17 have no single defensible choice as printed. 3 source keys remain unresolved. 168 written parts have an independently checked finding and 5 written parts carry qualifications. Additional earlier locations have varying levels of review. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 720 selected exercises, 489 draw on specific eligible historical evidence and 231 are curriculum selections.
 
 ## Remaining historical review
 
@@ -78,15 +78,17 @@ The segmentation of 764 qualifying pages produced 1,584 candidate blocks. Blocks
 | 8tls-portal-1-2018 | 9 | 3 | 2 | Review p. 3, then recheck partial pages |
 | 8tlh-portal-1-2018 | 7 | 2 | 2 | Review p. 3, then recheck partial pages |
 | 8sle-portal-1-2018 | 10 | 2 | 2 | Review p. 3, then recheck partial pages |
-| ndli-9862-2015 | 14 | 17 | 1, 3, 4, 6, 7, 8, 10 | 17/18 printed parts indexed. Review 2(i) |
+| ndli-9862-2015 | 14 | 18 | 1, 3, 4, 6, 7, 8, 10 | All 18 printed parts and alternatives indexed (50 attainable marks) |
 | ndli-9926-2015 | 16 | 16 | 3, 6, 8, 10, 11, 12, 13 | All 16 printed parts and alternatives indexed (50 attainable marks) |
 | ndli-9928-2015 | 7 | 24 | 1, 2, 3, 4, 6, 7 | All 24 printed parts and alternatives indexed (50 attainable marks) |
-| ndli-9927-2015 | 7 | 26 | 1, 2, 3, 4, 5 | 26/29 printed parts indexed. Review 2(i) OR, 2(ii), 2(ii) OR |
+| ndli-9927-2015 | 7 | 29 | 1, 2, 3, 4, 5 | All 29 printed parts and alternatives indexed (50 attainable marks) |
 | ndli-9863-2015 | 32 | 22 | 3, 5, 8, 10, 13, 15, 18, 20, 23, 25, 27 | All 22 printed parts and alternatives indexed (50 attainable marks) |
 | ndli-9864-2015 | 31 | 32 | 2, 5, 6, 8, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 | All 32 printed parts and alternatives indexed (50 attainable marks) |
 | ndli-9865-2015 | 23 | 32 | 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19 | All 32 printed parts and alternatives indexed (50 attainable marks) |
 
 The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
+
+The 2015 written booklets contain 173 printed parts and alternatives. Each has a student exercise with a model answer. The archive indexes exercises by their original printed numbers and gives the selection rules for each section.
 
 The 2015 board collection at NDLI adds seven 50-mark written booklets. Four files include dated annual covers. The Odia, Hindi and Sanskrit files begin on the question pages and retain their catalogue attribution. The tables count each printed alternative separately for transcription and enforce the actual choice rules when calculating attainable marks. Ambiguous measurements, sign conventions and differing translations have individual notes. Original wording and scanned booklets remain at the source.
 
@@ -108,7 +110,7 @@ The 2024 First Language Odia Set A objective booklet has a complete 50-location 
 | FLO | ଜନ୍ମଭୂମି | 8 | exam |
 | FLO | କାଠ | 7 | exam |
 | FLO | ବାକ୍ୟ ବିଚାର | 21 | exam |
-| FLO | ରଚନା | 5 | exam |
+| FLO | ରଚନା | 8 | exam |
 | FLO | ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ | 8 | exam |
 | FLO | ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ | 10 | exam |
 | FLO | ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ | 8 | exam |
@@ -191,17 +193,17 @@ The 2024 First Language Odia Set A objective booklet has a complete 50-location 
 | GSC | ଆମ ପରିବେଶ | 14 | exam |
 | GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 13 | exam |
 | GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 6 | exam |
-| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 27 | exam |
+| SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 29 | exam |
 | SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 14 | exam |
-| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 12 | exam |
+| SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 13 | exam |
 | SSC | ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ | 14 | exam |
-| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 12 | exam |
+| SSC | ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ | 14 | exam |
 | SSC | ଭାରତରେ ଗଣତନ୍ତ୍ର | 17 | exam |
 | SSC | ସଡ଼କ ନିରାପତ୍ତା, ସଚେତନତା ଓ ଇନ୍ଧନ ସଂରକ୍ଷଣ | 8 | exam |
 | SSC | ଭାରତର ବୈଦେଶିକ ନୀତି | 10 | exam |
-| SSC | ସମ୍ବଳ | 11 | exam |
+| SSC | ସମ୍ବଳ | 12 | exam |
 | SSC | ଜୈବ ସମ୍ବଳ | 11 | exam |
-| SSC | ଜଳ ସମ୍ବଳ | 15 | exam |
+| SSC | ଜଳ ସମ୍ବଳ | 16 | exam |
 | SSC | ଖଣିଜ ସମ୍ବଳ | 11 | exam |
 | SSC | ଶକ୍ତି ସମ୍ବଳ | 13 | exam |
 | SSC | କୃଷି | 13 | exam |
@@ -209,7 +211,7 @@ The 2024 First Language Odia Set A objective booklet has a complete 50-location 
 | SSC | ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା | 10 | exam |
 | SSC | ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ | 14 | exam |
 | SSC | ଆର୍ଥିକ ବିକାଶ | 11 | exam |
-| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 16 | exam |
+| SSC | ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା | 17 | exam |
 | SSC | ଉଦ୍ୟୋଗ ବିକାଶ | 14 | exam |
 | TLH | अनमोल वाणी | 11 | exam |
 | TLH | मनुष्यता | 6 | exam |
@@ -245,8 +247,8 @@ The 2024 First Language Odia Set A objective booklet has a complete 50-location 
 | TLS | हीराकुदबन्धः | 9 | exam |
 | TLS | समासः | 14 | exam |
 | TLS | युधिष्ठिरयक्षसंवादः | 13 | exam |
-| TLS | भौतिकं पर्यावरणम् | 10 | exam |
-| TLS | स्वामी विवेकानन्दः | 9 | exam |
+| TLS | भौतिकं पर्यावरणम् | 11 | exam |
+| TLS | स्वामी विवेकानन्दः | 10 | exam |
 | TLS | परबुद्धिर्भयङ्करी | 4 | exam |
 | TLS | सर्वंसहा | 3 | exam |
 | TLS | किं फलमस्ति दानस्य? | 3 | exam |

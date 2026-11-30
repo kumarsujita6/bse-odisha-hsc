@@ -127,6 +127,13 @@ def inspect():
             other=history[item['sameSittingItem']]
             assert other['paper']!=item['paper'] and papers[other['paper']]['year']==papers[item['paper']]['year'], item['id']
             assert other['topic']==item['topic'] and other.get('answerKey')==item.get('answerKey'),item['id']
+        if item.get('archiveExercise'):
+            a=item['archiveExercise']
+            assert item.get('curriculumChapter') is None and item['id'] not in linked
+            assert a['lang'] in {'or','hi','en','sa'} and a['chapter'] and a['type'] in {'C','G','W'}
+            assert a['marks']==item['marks'] and len(a['prompt'])>=20 and len(a['answer'])>=20
+            assert norm(a['prompt']) not in prompts and not re.search(r'TODO|TBD|�',a['prompt']+a['answer'])
+            prompts.add(norm(a['prompt']))
         if item.get('writtenReview'):
             assert item['writtenReview'] in {'checked','qualified'} and item.get('originalFinding'), item['id']
             assert bool(item.get('keyNote')) == (item['writtenReview']=='qualified'), item['id']
@@ -188,6 +195,9 @@ def register():
     for p in eligible:
         if p.get('writtenBlueprint') or p.get('reviewRange'):
             numbered([h for h in history.values() if h['paper']==p['id']],p)
+    historical_exercises=sum(bool(h.get('archiveExercise')) for h in history.values())
+    ndli=[h for h in history.values() if h['paper'].startswith('ndli-')]
+    assert all(h['id'] in linked or h.get('archiveExercise') for h in ndli)
     written_reviews=Counter(h.get('writtenReview') for h in history.values())
     reviews=Counter(r.get('reviewStatus') for r in history.values())
     forecast=[q for s,qs in bank.items() for q in qs if q['priority']!='extra' and chapters[s][q['chapter']]['scope']=='exam']
@@ -198,7 +208,7 @@ def register():
         '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
     for s,row in table.items():out.append('| '+' | '.join(map(str,[s,*row]))+' |')
     out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
-        f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
+        f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. The archive also has {historical_exercises} independently worded historical exercises with model answers for material outside the current chapter list. These are excluded from the current bank and the 2027 selection. Source files remain at their publishers.','',
         f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.','',
         f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. {reviews["unresolved"]} source keys remain unresolved. {written_reviews["checked"]} written parts have an independently checked finding and {written_reviews["qualified"]} written parts carry qualifications. Additional earlier locations have varying levels of review. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
         '## Remaining historical review','',
@@ -212,6 +222,7 @@ def register():
         task=coverage or (f'Review p. {empty}, then recheck partial pages' if empty else 'Recheck numbered items and page 1')
         out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',task]))+' |')
     out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+        f'The 2015 written booklets contain {len(ndli)} printed parts and alternatives. Each has a student exercise with a model answer. The archive indexes exercises by their original printed numbers and gives the selection rules for each section.', '',
         'The 2015 board collection at NDLI adds seven 50-mark written booklets. Four files include dated annual covers. The Odia, Hindi and Sanskrit files begin on the question pages and retain their catalogue attribution. The tables count each printed alternative separately for transcription and enforce the actual choice rules when calculating attainable marks. Ambiguous measurements, sign conventions and differing translations have individual notes. Original wording and scanned booklets remain at the source.', '',
         'Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.','',
         'All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked. The file records the original number and page in each set, including re-ordered items used to decipher faint signs and figures. They represent one examination year. The question about an authority for following distance still needs a textbook attribution. The inventory covers questions 1 to 50 in each booklet, while the archive PDFs omit the final printed page after the questions.','',
