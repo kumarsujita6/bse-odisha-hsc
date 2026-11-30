@@ -14,7 +14,10 @@ def download(record, folder):
         with target.open('rb') as current:
             if hashlib.file_digest(current, 'sha256').hexdigest() == expected:
                 return
-    request = urllib.request.Request(record['fileUrl'], headers={'User-Agent': 'Mozilla/5.0 (HSC study archive)'})
+    headers = {'User-Agent': 'Mozilla/5.0 (HSC study archive)'}
+    if record.get('viewer'):
+        headers['Referer'] = record['viewer']
+    request = urllib.request.Request(record['fileUrl'], headers=headers)
     with urllib.request.urlopen(request, timeout=60) as response, tempfile.NamedTemporaryFile(dir=folder, delete=False) as out:
         temp = Path(out.name)
         try:

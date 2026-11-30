@@ -1,6 +1,6 @@
 {
   "targetExam": 2027,
-  "verifiedQuestionCount": 694,
+  "verifiedQuestionCount": 863,
   "sources": [
     {
       "url": "https://schools.aglasem.com/odisha-class-10-question-paper/",
@@ -34,7 +34,8 @@
     },
     {
       "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863",
-      "type": "2015 Board records at NDLI, seven linked subjects"
+      "type": "Board-supplied 2015 written papers at NDLI",
+      "verifiedPapers": 7
     },
     {
       "url": "https://www.selfstudys.com/books/odisha/state-books/class-10th/2020/43898",
@@ -79,5 +80,9 @@
   "papers": "papers.json",
   "syllabus": "syllabus.json",
   "status": "Partial question-level review",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "segmentation": {
+    "qualifyingPages": 764,
+    "candidateBlocks": 1584
+  }
 }

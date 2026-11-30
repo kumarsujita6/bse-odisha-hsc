@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 300" role="img" aria-labelledby="t d">
+<title id="t">Longitudinal section of the human kidney</title><desc id="d">One points to the cortex, two to a medullary pyramid, three to the funnel-shaped renal pelvis and four to the ureter.</desc>
+<rect width="430" height="300" fill="white"/>
+<path d="M211 29C109 5 49 68 53 151c3 70 55 123 123 117 41-4 65-33 61-58-1-21-33-26-37-52-3-18 6-31 24-45 36-30 35-67-13-84Z" fill="#edb3a7" stroke="#5d302a" stroke-width="3"/>
+<path d="M207 48c-80-21-135 34-134 102 1 57 44 106 100 99 27-3 48-23 46-37-3-13-33-25-38-52-5-29 9-48 28-63 28-22 26-39-2-49Z" fill="#f9d9c3" stroke="#9d6b55" stroke-width="2"/>
+<g fill="#b66762" stroke="#754644" stroke-width="1.6"><path d="M151 54q19-8 43 1l-13 63Z"/><path d="M86 106q7-26 28-40l46 61Z"/><path d="M76 162q-5-19-1-37l79 23Z"/><path d="M104 215q-15-16-20-33l72-16Z"/><path d="M181 241q-33 7-52-3l42-61Z"/></g>
+<path d="M179 109q3 13 11 16l19-12-10 22q-3 11-2 20l32 29q11 10 16 24l21 72-10 3-22-66q-5-14-17-21l-31-19q-7-3-14 8l-7-5 8-14-18 8-4-7 20-13-17-3 1-7 18-1-14-12 5-6 18 11 1-14Z" fill="#f7d97e" stroke="#896628" stroke-width="2"/>
+<g fill="none" stroke="#263944" stroke-width="1.6"><path d="M125 36 78 19H42"/><path d="M105 142H40"/><path d="m198 160 68-52h51"/><path d="m249 243 39 10h33"/></g>
+<g fill="#182a32" font-family="sans-serif" font-size="20" font-weight="bold"><text x="25" y="25">1</text><text x="22" y="148">2</text><text x="323" y="114">3</text><text x="327" y="260">4</text></g></svg>

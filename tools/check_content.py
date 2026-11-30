@@ -53,7 +53,16 @@ def check(bank):
     series_sum = sum(15 + 5*n for n in range(12))
     volume = Fraction(22,7)*Fraction(7,10)**2*2*1000
     heat = Fraction(2*100,1000)*5*30
+    pi = Fraction(22,7)
+    garden_radius = Fraction(864,12)/(pi+2)
+    sector_radius = 100/(2+pi/2)
+    cylinder_radius = 2*Fraction(980,280)
     values = {
+        "written-15-mth-1-i": [str(sum(Fraction(1,k*(k+1)) for k in range(3,13)))],
+        "written-15-mth-4-i": [f"{pi*garden_radius**2/2} ବର୍ଗ ମିଟର"],
+        "written-15-mth-4-i-or": [f"{pi*sector_radius**2/4} ବର୍ଗ ମିଟର"],
+        "written-15-mth-4-ii": [f"r={cylinder_radius} ସେମି",f"h={280/(2*cylinder_radius)} ସେମି"],
+        "written-15-mth-4-ii-or": [f"{Fraction(720,432//36)} ବର୍ଗ ସେମି"],
         "mth-prob-574d548cf6": [str(probability)],
         "mth-measure-4eed997ab7": [f"{volume} ଲିଟର"],
         "mth-measure-fac83056ca": [f"{480*3//4} ଘନ ସେମି"],

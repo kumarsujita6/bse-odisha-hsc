@@ -53,7 +53,7 @@ def run():
         assert p.locator('#chapter').input_value().startswith('TLH/')
         p.click('#clear')
         select('subject','GSC');select('chapter','GSC/current');select('marks','3')
-        p.fill('#search','ଓମ୍')
+        p.fill('#search','ଓମ୍ ସଙ୍କେତର')
         assert count('.card')==1
         p.locator('[data-act=answer]').click()
         assert 'V = IR' in p.locator('.response').inner_text(), (p.locator('.card').inner_text(), errors)
@@ -72,6 +72,12 @@ def run():
         p.evaluate("window.dispatchEvent(new Event('afterprint'))")
         view('history');select('subject','SLE');select('year','2024');p.fill('#search','oasis')
         assert count('.card')==1 and '#page=3' in p.locator('.card .evidence a').first.get_attribute('href')
+        p.click('#clear');select('subject','GSC');select('year','2015');select('chapter','GSC/excrete')
+        kidney=p.locator('[data-q="written-15-gsc-5-i"]')
+        kidney.locator('[data-act=answer]').click()
+        kidney.locator('img[src$="kidney.svg"]').evaluate('(el) => el.decode()')
+        assert 'ଗବିକା' in kidney.locator('.answer').inner_text()
+        assert '#page=22' in kidney.locator('.evidence a').first.get_attribute('href')
         view('repeats');select('category','exact');text=p.locator('#results').inner_text()
         assert '2023, 2025' in text
         view('probable')

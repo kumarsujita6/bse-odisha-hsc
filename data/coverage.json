@@ -2,8 +2,8 @@
   {
     "subject": "FLO",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover. Written paper only.",
     "papers": [
       "ndli-9862-2015"
     ]
@@ -38,11 +38,12 @@
     "subject": "FLO",
     "year": 2019,
     "status": "Source lead only",
-    "note": "The ExamSiri download remains restricted. A separate Neucademy PDF was obtained and identified as the CBSE Series JMS paper. A verified BSE annual FLO paper for 2019 is still missing.",
+    "note": "The ExamSiri download remains restricted. A separate Neucademy PDF was obtained and identified as the CBSE Series JMS paper. A verified BSE annual FLO paper for 2019 is still missing. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
     "papers": [
       "odia-14-2019",
       "examsiri-flo-2019",
-      "neucademy-flo-2019"
+      "neucademy-flo-2019",
+      "odia-portal-app-2019"
     ]
   },
   {
@@ -113,8 +114,8 @@
   {
     "subject": "SLE",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks. Written paper only.",
     "papers": [
       "ndli-9926-2015"
     ]
@@ -147,9 +148,11 @@
   {
     "subject": "SLE",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
-    "papers": []
+    "status": "Source lead only",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
+    "papers": [
+      "odia-portal-app-2019"
+    ]
   },
   {
     "subject": "SLE",
@@ -218,8 +221,8 @@
   {
     "subject": "MTH",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks. Written paper only.",
     "papers": [
       "ndli-9863-2015"
     ]
@@ -254,9 +257,10 @@
     "subject": "MTH",
     "year": 2019,
     "status": "Year or original unconfirmed",
-    "note": "Secondary material located. Original annual booklet or header still needed.",
+    "note": "Secondary material located. Original annual booklet or header still needed. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
     "papers": [
-      "mathematics-code-ar-axr-15-2019"
+      "mathematics-code-ar-axr-15-2019",
+      "odia-portal-app-2019"
     ]
   },
   {
@@ -330,8 +334,8 @@
   {
     "subject": "GSC",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks. Written paper only.",
     "papers": [
       "ndli-9864-2015"
     ]
@@ -365,9 +369,11 @@
   {
     "subject": "GSC",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
-    "papers": []
+    "status": "Source lead only",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
+    "papers": [
+      "odia-portal-app-2019"
+    ]
   },
   {
     "subject": "GSC",
@@ -435,8 +441,8 @@
   {
     "subject": "SSC",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks. Written paper only.",
     "papers": [
       "ndli-9865-2015"
     ]
@@ -469,9 +475,11 @@
   {
     "subject": "SSC",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
-    "papers": []
+    "status": "Source lead only",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
+    "papers": [
+      "odia-portal-app-2019"
+    ]
   },
   {
     "subject": "SSC",
@@ -538,8 +546,8 @@
   {
     "subject": "TLS",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover. Written paper only.",
     "papers": [
       "ndli-9927-2015"
     ]
@@ -572,9 +580,11 @@
   {
     "subject": "TLS",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
-    "papers": []
+    "status": "Source lead only",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
+    "papers": [
+      "odia-portal-app-2019"
+    ]
   },
   {
     "subject": "TLS",
@@ -638,8 +648,8 @@
   {
     "subject": "TLH",
     "year": 2015,
-    "status": "Source lead only",
-    "note": "Original annual scan unavailable or unverified.",
+    "status": "Scan located",
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover. Written paper only.",
     "papers": [
       "ndli-9928-2015"
     ]
@@ -672,9 +682,11 @@
   {
     "subject": "TLH",
     "year": 2019,
-    "status": "Missing",
-    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app.",
-    "papers": []
+    "status": "Source lead only",
+    "note": "No qualifying annual scan located in the sources searched. The 2019 OdiaPortal index directs readers to its app. The publisher also lists this subject in its 2019 app archive. A qualifying public PDF remains outstanding.",
+    "papers": [
+      "odia-portal-app-2019"
+    ]
   },
   {
     "subject": "TLH",

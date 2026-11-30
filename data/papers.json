@@ -1473,9 +1473,91 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9862",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab8e1ed3a7e54396f67",
+    "pages": 14,
+    "sha256": "e338f5ff278dcc4edb7b6a6b2de7695535eac39fd609d837ac7be2536574e02a",
+    "set": "A",
+    "extraction": {
+      "OCR": 14
+    },
+    "pageTextDigest": "1d639bebec50c010a74f67f2f4b816238500a5985047958bae3d69aa1eb519b9",
+    "candidateBlocks": 6,
+    "reviewedItems": 17,
+    "writtenBlueprint": [
+      {
+        "section": "1(i)",
+        "numbers": [
+          "1(i)",
+          "1(i) OR"
+        ],
+        "take": 1,
+        "marks": 7
+      },
+      {
+        "section": "1(ii)",
+        "numbers": [
+          "1(ii)",
+          "1(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "2(i)",
+        "numbers": [
+          "2(i)",
+          "2(i) OR"
+        ],
+        "take": 1,
+        "marks": 7
+      },
+      {
+        "section": "2(ii)",
+        "numbers": [
+          "2(ii)",
+          "2(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3",
+        "numbers": [
+          "3",
+          "3 OR"
+        ],
+        "take": 1,
+        "marks": 6
+      },
+      {
+        "section": "4",
+        "numbers": [
+          "4(i)",
+          "4(ii)",
+          "4(iii)",
+          "4(iv)",
+          "4(v)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "5",
+        "numbers": [
+          "5(i)",
+          "5(ii)",
+          "5(iii)"
+        ],
+        "take": 1,
+        "marks": 10
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9926-2015",
@@ -1485,9 +1567,83 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9926",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab782d0356ebc1f0c07",
+    "pages": 16,
+    "sha256": "9686fc943af38d40401de59cd37f105b2f9ff2dff44893d812ab6b74ec7dfc53",
+    "set": "A",
+    "extraction": {
+      "embedded text": 5,
+      "OCR": 11
+    },
+    "pageTextDigest": "54109e2f7caa2e276e6e8bb663fddb673dab1d7866d2233380163370b3f11d03",
+    "candidateBlocks": 9,
+    "reviewedItems": 16,
+    "writtenBlueprint": [
+      {
+        "section": "1",
+        "numbers": [
+          "1(i)",
+          "1(ii)",
+          "1(iii)"
+        ],
+        "take": 1,
+        "marks": 12
+      },
+      {
+        "section": "2",
+        "numbers": [
+          "2",
+          "2 OR"
+        ],
+        "take": 1,
+        "marks": 10
+      },
+      {
+        "section": "3",
+        "numbers": [
+          "3",
+          "3 OR"
+        ],
+        "take": 1,
+        "marks": 8
+      },
+      {
+        "section": "4",
+        "numbers": [
+          "4(i)",
+          "4(ii)",
+          "4(iii)",
+          "4(iv)",
+          "4(v)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "5(i)",
+        "numbers": [
+          "5(i)",
+          "5(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "5(ii)",
+        "numbers": [
+          "5(ii)",
+          "5(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9928-2015",
@@ -1497,9 +1653,83 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9928",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab7415074141b4dd8f7",
+    "pages": 7,
+    "sha256": "3603b22083b6168ed0dce8ce6716ac748b4a059444f3a56d81dd1d014d8bffa1",
+    "set": "A",
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "e390928ddab251e36db19fbdef483223af0c20110765a3645ce19e4481cf5b63",
+    "candidateBlocks": 6,
+    "reviewedItems": 24,
+    "writtenBlueprint": [
+      {
+        "section": "1",
+        "numbers": [
+          "1(i)",
+          "1(ii)",
+          "1(iii)"
+        ],
+        "take": 2,
+        "marks": 5
+      },
+      {
+        "section": "2",
+        "numbers": [
+          "2(i)",
+          "2(ii)",
+          "2(iii)"
+        ],
+        "take": 2,
+        "marks": 5
+      },
+      {
+        "section": "3",
+        "numbers": [
+          "3(i)",
+          "3(ii)",
+          "3(iii)",
+          "3(iv)",
+          "3(v)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "4",
+        "numbers": [
+          "4(i)",
+          "4(ii)",
+          "4(iii)",
+          "4(iv)",
+          "4(v)",
+          "4(vi)",
+          "4(vii)",
+          "4(viii)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "5",
+        "numbers": [
+          "5(i)",
+          "5(ii)",
+          "5(iii)",
+          "5(iv)",
+          "5(v)"
+        ],
+        "take": 5,
+        "marks": 2
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9927-2015",
@@ -1509,9 +1739,102 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The NDLI Board record supplies the year. Interior pages print subject code, Set A, Part II and 50 marks; this file begins after the common cover.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9927",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab766cb2e6dce39f3b7",
+    "pages": 7,
+    "sha256": "f72e97f2aeed078d08f4a1572cf82739c48d1d21cf62566e4c49c5ffb23e52f6",
+    "set": "A",
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "372ca31388781c2a0aac7444b391939011a85e3917bded9e5684b19792c83f82",
+    "candidateBlocks": 5,
+    "reviewedItems": 26,
+    "writtenBlueprint": [
+      {
+        "section": "1(i)",
+        "numbers": [
+          "1(i)",
+          "1(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "1(ii)",
+        "numbers": [
+          "1(ii)",
+          "1(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "2(i)",
+        "numbers": [
+          "2(i)",
+          "2(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "2(ii)",
+        "numbers": [
+          "2(ii)",
+          "2(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3",
+        "numbers": [
+          "3(i)",
+          "3(ii)",
+          "3(iii)",
+          "3(iv)",
+          "3(v)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "4",
+        "numbers": [
+          "4(i)",
+          "4(ii)",
+          "4(iii)",
+          "4(iv)",
+          "4(v)",
+          "4(vi)",
+          "4(vii)",
+          "4(viii)"
+        ],
+        "take": 5,
+        "marks": 2
+      },
+      {
+        "section": "5",
+        "numbers": [
+          "5(i)",
+          "5(ii)",
+          "5(iii)",
+          "5(iv)",
+          "5(v)",
+          "5(vi)",
+          "5(vii)",
+          "5(viii)"
+        ],
+        "take": 5,
+        "marks": 2
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9863-2015",
@@ -1521,9 +1844,123 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9863",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab8b7fea065a93c8017",
+    "pages": 32,
+    "sha256": "364838a260e357ed934ddf5e88e2b38bef26e6da5ae43e559969f494589bbfb9",
+    "set": "A",
+    "extraction": {
+      "OCR": 32
+    },
+    "pageTextDigest": "462623d32944deeb17c1e57b9a9a6f4e7d090697c8a67dca6fc2c047ba9448c0",
+    "candidateBlocks": 5,
+    "reviewedItems": 22,
+    "writtenBlueprint": [
+      {
+        "section": "1(i)",
+        "numbers": [
+          "1(i)",
+          "1(i) OR"
+        ],
+        "take": 1,
+        "marks": 4
+      },
+      {
+        "section": "1(ii)",
+        "numbers": [
+          "1(ii)",
+          "1(ii) OR"
+        ],
+        "take": 1,
+        "marks": 4
+      },
+      {
+        "section": "1(iii)",
+        "numbers": [
+          "1(iii)",
+          "1(iii) OR"
+        ],
+        "take": 1,
+        "marks": 4
+      },
+      {
+        "section": "2(i)",
+        "numbers": [
+          "2(i)",
+          "2(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "2(ii)",
+        "numbers": [
+          "2(ii)",
+          "2(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3(i)",
+        "numbers": [
+          "3(i)",
+          "3(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3(ii)",
+        "numbers": [
+          "3(ii)",
+          "3(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "4(i)",
+        "numbers": [
+          "4(i)",
+          "4(i) OR"
+        ],
+        "take": 1,
+        "marks": 4
+      },
+      {
+        "section": "4(ii)",
+        "numbers": [
+          "4(ii)",
+          "4(ii) OR"
+        ],
+        "take": 1,
+        "marks": 4
+      },
+      {
+        "section": "5(i)",
+        "numbers": [
+          "5(i)",
+          "5(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "5(ii)",
+        "numbers": [
+          "5(ii)",
+          "5(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9864-2015",
@@ -1533,9 +1970,169 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9864",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9864",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab8db64050b1a3d3089",
+    "pages": 31,
+    "sha256": "0bbeb58b18a445988edf24ab92372119212f28725eca6bfde6eeaa96866d8a45",
+    "set": "A",
+    "extraction": {
+      "OCR": 30,
+      "embedded text": 1
+    },
+    "pageTextDigest": "82b1e397b37d4d770cb6239e9a23e19ea498d35996b37d169925137e99a286ce",
+    "candidateBlocks": 5,
+    "reviewedItems": 32,
+    "writtenBlueprint": [
+      {
+        "section": "1(i)",
+        "numbers": [
+          "1(i)",
+          "1(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "1(ii)",
+        "numbers": [
+          "1(ii)",
+          "1(ii) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "1(iii)",
+        "numbers": [
+          "1(iii)",
+          "1(iii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "2(i)",
+        "numbers": [
+          "2(i)",
+          "2(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "2(ii)",
+        "numbers": [
+          "2(ii)",
+          "2(ii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "3(i)",
+        "numbers": [
+          "3(i)",
+          "3(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3(ii)",
+        "numbers": [
+          "3(ii)",
+          "3(ii) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "3(iii)",
+        "numbers": [
+          "3(iii)",
+          "3(iii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "4(i)",
+        "numbers": [
+          "4(i)",
+          "4(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "4(ii)",
+        "numbers": [
+          "4(ii)",
+          "4(ii) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "4(iii)",
+        "numbers": [
+          "4(iii)",
+          "4(iii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "4(iv)",
+        "numbers": [
+          "4(iv)",
+          "4(iv) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "5(i)",
+        "numbers": [
+          "5(i)",
+          "5(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "5(ii)",
+        "numbers": [
+          "5(ii)",
+          "5(ii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "6(i)",
+        "numbers": [
+          "6(i)",
+          "6(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "6(ii)",
+        "numbers": [
+          "6(ii)",
+          "6(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "ndli-9865-2015",
@@ -1545,9 +2142,168 @@
     "year": 2015,
     "exam": "annual",
     "part": "II",
-    "status": "listed",
+    "status": "scan",
     "url": "https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9865",
-    "note": "Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition."
+    "note": "Board-supplied NDLI file. The cover prints 2015 AH, subject, Set A, Part II and 50 marks.",
+    "viewer": "https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9865",
+    "fileUrl": "https://ndl.iitkgp.ac.in/serveFile/od_secondary_board/60425ab77cebb805082e5477",
+    "pages": 23,
+    "sha256": "0404032e25b538222f701bfd6b45eb6fd649cc17d894abc9eb03c008be96b6a8",
+    "set": "A",
+    "extraction": {
+      "OCR": 23
+    },
+    "pageTextDigest": "27872fb9eca9f9301390af87450ae81e19de5b5ecbbd189352af6929602dc3c9",
+    "candidateBlocks": 6,
+    "reviewedItems": 32,
+    "writtenBlueprint": [
+      {
+        "section": "1(i)",
+        "numbers": [
+          "1(i)",
+          "1(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "1(ii)",
+        "numbers": [
+          "1(ii)",
+          "1(ii) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "1(iii)",
+        "numbers": [
+          "1(iii)",
+          "1(iii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "1(iv)",
+        "numbers": [
+          "1(iv)",
+          "1(iv) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "2(i)",
+        "numbers": [
+          "2(i)",
+          "2(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "2(ii)",
+        "numbers": [
+          "2(ii)",
+          "2(ii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "3(i)",
+        "numbers": [
+          "3(i)",
+          "3(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "3(ii)",
+        "numbers": [
+          "3(ii)",
+          "3(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "4(i)",
+        "numbers": [
+          "4(i)",
+          "4(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "4(ii)",
+        "numbers": [
+          "4(ii)",
+          "4(ii) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "4(iii)",
+        "numbers": [
+          "4(iii)",
+          "4(iii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "4(iv)",
+        "numbers": [
+          "4(iv)",
+          "4(iv) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "5(i)",
+        "numbers": [
+          "5(i)",
+          "5(i) OR"
+        ],
+        "take": 1,
+        "marks": 3
+      },
+      {
+        "section": "5(ii)",
+        "numbers": [
+          "5(ii)",
+          "5(ii) OR"
+        ],
+        "take": 1,
+        "marks": 2
+      },
+      {
+        "section": "6(i)",
+        "numbers": [
+          "6(i)",
+          "6(i) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      },
+      {
+        "section": "6(ii)",
+        "numbers": [
+          "6(ii)",
+          "6(ii) OR"
+        ],
+        "take": 1,
+        "marks": 5
+      }
+    ],
+    "attainableMarks": 50,
+    "durationMinutes": 90
   },
   {
     "id": "video-mth-2020",
@@ -1622,5 +2378,24 @@
     "status": "excluded",
     "note": "Wrong board. The seven-page scan has Series JMS, code 14, eleven questions and an 80-mark, three-hour layout. These match the CBSE Class X 2019 Odia paper. Excluded from BSE statistics.",
     "corroboration": "https://www.careerindia.com/cbse-class-10-odia-question-paper-2019-pdf-question-papers-vqp8603.html"
+  },
+  {
+    "id": "odia-portal-app-2019",
+    "subjects": [
+      "FLO",
+      "SLE",
+      "MTH",
+      "GSC",
+      "SSC",
+      "TLH",
+      "TLS"
+    ],
+    "year": 2019,
+    "exam": "unconfirmed",
+    "part": "publisher listing",
+    "status": "listed",
+    "url": "https://www.odiaportal.in/2017/03/Download-Matric-10th-HSC-2017-Exam-All-Question-Paper-PDF.html",
+    "viewer": "https://play.google.com/store/apps/details?id=com.odiaportallab.odiaquestionbank",
+    "note": "Publisher names its 2019 subject papers and directs readers to its Android application. No public PDF was obtained from this listing. Excluded from year counts."
   }
 ]

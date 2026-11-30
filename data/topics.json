@@ -1833,5 +1833,855 @@
     "subject": "FLO",
     "chapter": "ରୂଢ଼ି ଓ ଲୋକବାଣୀ",
     "topic": "Proverb for conceit after gaining high office"
+  },
+  "w15-flo-vivekananda-s-travels-around-india": {
+    "subject": "FLO",
+    "chapter": "ନରେନ୍‌ରୁ ବିବେକାନନ୍ଦ",
+    "topic": "Vivekananda's travels around India"
+  },
+  "w15-flo-language-barrier-to-mass-education": {
+    "subject": "FLO",
+    "chapter": "ମାତୃଭାଷା ଓ ଲୋକଶିକ୍ଷା",
+    "topic": "Language barrier to mass education"
+  },
+  "w15-flo-nature-personified-at-dawn": {
+    "subject": "FLO",
+    "chapter": "ମଙ୍ଗଳେ ଅଇଲା ଉଷା",
+    "topic": "Nature personified at dawn"
+  },
+  "w15-flo-the-sea-personified-during-bridge-building": {
+    "subject": "FLO",
+    "chapter": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ",
+    "topic": "The sea personified during bridge building"
+  },
+  "w15-flo-request-for-a-safe-water-supply": {
+    "subject": "FLO",
+    "chapter": "ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ",
+    "topic": "Request for a safe water supply"
+  },
+  "w15-flo-informing-a-relative-of-a-family-difficulty": {
+    "subject": "FLO",
+    "chapter": "ପତ୍ରଲିଖନ ଓ ଦରଖାସ୍ତ",
+    "topic": "Informing a relative of a family difficulty"
+  },
+  "w15-flo-identify-a-comparison-in-a-passage": {
+    "subject": "FLO",
+    "chapter": "ଅନୁଚ୍ଛେଦ",
+    "topic": "Identify a comparison in a passage"
+  },
+  "w15-flo-extract-a-cause-of-decline": {
+    "subject": "FLO",
+    "chapter": "ଅନୁଚ୍ଛେଦ",
+    "topic": "Extract a cause of decline"
+  },
+  "w15-flo-extract-an-author-s-guiding-principle": {
+    "subject": "FLO",
+    "chapter": "ଅନୁଚ୍ଛେଦ",
+    "topic": "Extract an author's guiding principle"
+  },
+  "w15-flo-identify-a-decision-in-a-narrative": {
+    "subject": "FLO",
+    "chapter": "ଅନୁଚ୍ଛେଦ",
+    "topic": "Identify a decision in a narrative"
+  },
+  "w15-flo-explain-why-a-character-perseveres": {
+    "subject": "FLO",
+    "chapter": "ଅନୁଚ୍ଛେଦ",
+    "topic": "Explain why a character perseveres"
+  },
+  "w15-flo-biographical-essay-about-a-sportsperson": {
+    "subject": "FLO",
+    "chapter": "ରଚନା",
+    "topic": "Biographical essay about a sportsperson"
+  },
+  "w15-flo-essay-on-environmental-cleanliness": {
+    "subject": "FLO",
+    "chapter": "ରଚନା",
+    "topic": "Essay on environmental cleanliness"
+  },
+  "w15-flo-a-descriptive-essay-about-winter": {
+    "subject": "FLO",
+    "chapter": "ରଚନା",
+    "topic": "A descriptive essay about winter"
+  },
+  "w15-mth-telescoping-reciprocal-series": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Telescoping reciprocal series"
+  },
+  "w15-mth-reconstruct-four-arithmetic-terms": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Reconstruct four arithmetic terms"
+  },
+  "w15-mth-union-of-die-events": {
+    "subject": "MTH",
+    "chapter": "ସମ୍ଭାବ୍ୟତା",
+    "topic": "Union of die events"
+  },
+  "w15-mth-triangle-area-from-three-coordinates": {
+    "subject": "MTH",
+    "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+    "topic": "Triangle area from three coordinates"
+  },
+  "w15-mth-grouped-median-by-interpolation": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "Grouped median by interpolation"
+  },
+  "w15-mth-grouped-mean-using-midpoints": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "Grouped mean using midpoints"
+  },
+  "w15-mth-equal-tangents-theorem": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "Equal tangents theorem"
+  },
+  "w15-mth-tangent-and-secant-power-theorem": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "Tangent and secant power theorem"
+  },
+  "w15-mth-inscribe-an-isosceles-triangle": {
+    "subject": "MTH",
+    "chapter": "ଅଙ୍କନ",
+    "topic": "Inscribe an isosceles triangle"
+  },
+  "w15-mth-construct-tangents-with-a-given-angle": {
+    "subject": "MTH",
+    "chapter": "ଅଙ୍କନ",
+    "topic": "Construct tangents with a given angle"
+  },
+  "w15-mth-parallel-intercepts-and-angle-bisectors": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Parallel intercepts and angle bisectors"
+  },
+  "w15-mth-angle-between-chord-and-radius": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତ",
+    "topic": "Angle between chord and radius"
+  },
+  "w15-mth-sine-product-from-compound-angles": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Sine product from compound angles"
+  },
+  "w15-mth-sine-of-a-sum-with-quadrant-conditions": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Sine of a sum with quadrant conditions"
+  },
+  "w15-mth-semicircle-area-from-boundary-cost": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Semicircle area from boundary cost"
+  },
+  "w15-mth-sector-perimeter-to-area": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Sector perimeter to area"
+  },
+  "w15-mth-cylinder-dimensions-from-volume-and-side-area": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Cylinder dimensions from volume and side area"
+  },
+  "w15-mth-prism-base-area-from-lateral-area-and-volume": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Prism base area from lateral area and volume"
+  },
+  "w15-mth-elimination-by-cross-multiplication": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Elimination by cross multiplication"
+  },
+  "w15-mth-identify-a-fraction-from-two-changes": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Identify a fraction from two changes"
+  },
+  "w15-mth-complete-the-square-in-a-quadratic": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Complete the square in a quadratic"
+  },
+  "w15-mth-symmetric-expression-in-quadratic-roots": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Symmetric expression in quadratic roots"
+  },
+  "w15-gsc-electron-transfer-and-the-stability-of-ionic-solids": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "Electron transfer and the stability of ionic solids"
+  },
+  "w15-gsc-strengths-and-limits-of-early-periodic-tables": {
+    "subject": "GSC",
+    "chapter": "ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ",
+    "topic": "Strengths and limits of early periodic tables"
+  },
+  "w15-gsc-redox-during-reaction-of-iron-with-steam": {
+    "subject": "GSC",
+    "chapter": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ",
+    "topic": "Redox during reaction of iron with steam"
+  },
+  "w15-gsc-reactivity-relative-to-hydrogen-and-other-metals": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "Reactivity relative to hydrogen and other metals"
+  },
+  "w15-gsc-protective-anodised-aluminium": {
+    "subject": "GSC",
+    "chapter": "ଧାତୁ ଓ ଅଧାତୁ",
+    "topic": "Protective anodised aluminium"
+  },
+  "w15-gsc-physical-state-symbols-in-the-chloralkali-reaction": {
+    "subject": "GSC",
+    "chapter": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ",
+    "topic": "Physical state symbols in the chloralkali reaction"
+  },
+  "w15-gsc-image-sign-in-the-thin-lens-formula": {
+    "subject": "GSC",
+    "chapter": "ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ",
+    "topic": "Image sign in the thin lens formula"
+  },
+  "w15-gsc-mixed-series-and-parallel-resistors": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "Mixed series and parallel resistors"
+  },
+  "w15-gsc-bond-saturation-and-the-isomers-of-butane": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "Bond saturation and the isomers of butane"
+  },
+  "w15-gsc-alkyne-homologues-and-the-carboxyl-group": {
+    "subject": "GSC",
+    "chapter": "କାର୍ବନ ଓ ଏହାର ଯୌଗିକ",
+    "topic": "Alkyne homologues and the carboxyl group"
+  },
+  "w15-gsc-circular-field-around-a-straight-current": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+    "topic": "Circular field around a straight current"
+  },
+  "w15-gsc-energy-conversion-in-an-alternating-generator": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+    "topic": "Energy conversion in an alternating generator"
+  },
+  "w15-gsc-retinal-focus-in-myopia-and-hypermetropia": {
+    "subject": "GSC",
+    "chapter": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+    "topic": "Retinal focus in myopia and hypermetropia"
+  },
+  "w15-gsc-index-and-speed-in-refraction": {
+    "subject": "GSC",
+    "chapter": "ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ",
+    "topic": "Index and speed in refraction"
+  },
+  "w15-gsc-how-series-and-parallel-connections-differ": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "How series and parallel connections differ"
+  },
+  "w15-gsc-dispersion-of-white-light": {
+    "subject": "GSC",
+    "chapter": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+    "topic": "Dispersion of white light"
+  },
+  "w15-gsc-transpiration-and-transport-of-water": {
+    "subject": "GSC",
+    "chapter": "ପରିବହନ",
+    "topic": "Transpiration and transport of water"
+  },
+  "w15-gsc-kidney-functions-beyond-removing-wastes": {
+    "subject": "GSC",
+    "chapter": "ରେଚନ",
+    "topic": "Kidney functions beyond removing wastes"
+  },
+  "w15-gsc-saprotrophic-nutrition": {
+    "subject": "GSC",
+    "chapter": "ପୋଷଣ",
+    "topic": "Saprotrophic nutrition"
+  },
+  "w15-gsc-glycolysis-and-fermentation": {
+    "subject": "GSC",
+    "chapter": "ଶ୍ୱସନ",
+    "topic": "Glycolysis and fermentation"
+  },
+  "w15-gsc-why-a-food-chain-matters": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "Why a food chain matters"
+  },
+  "w15-gsc-the-biosphere": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "The biosphere"
+  },
+  "w15-gsc-vulnerable-species": {
+    "subject": "GSC",
+    "chapter": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+    "topic": "Vulnerable species"
+  },
+  "w15-gsc-reuse-of-industrial-water": {
+    "subject": "GSC",
+    "chapter": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+    "topic": "Reuse of industrial water"
+  },
+  "w15-gsc-meaning-of-a-red-data-book": {
+    "subject": "GSC",
+    "chapter": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+    "topic": "Meaning of a Red Data Book"
+  },
+  "w15-gsc-karyokinesis-of-mitosis": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "Karyokinesis of mitosis"
+  },
+  "w15-gsc-double-fertilisation-in-flowering-plants": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "Double fertilisation in flowering plants"
+  },
+  "w15-gsc-one-way-energy-transfer-between-trophic-levels": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "One-way energy transfer between trophic levels"
+  },
+  "w15-gsc-biomagnification-along-a-food-chain": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "Biomagnification along a food chain"
+  },
+  "w15-ssc-intensive-cultivation-in-the-plains": {
+    "subject": "SSC",
+    "chapter": "କୃଷି",
+    "topic": "Intensive cultivation in the plains"
+  },
+  "w15-ssc-climate-for-paddy": {
+    "subject": "SSC",
+    "chapter": "କୃଷି",
+    "topic": "Climate for paddy"
+  },
+  "w15-ssc-thermal-electricity-generation": {
+    "subject": "SSC",
+    "chapter": "ଶକ୍ତି ସମ୍ବଳ",
+    "topic": "Thermal electricity generation"
+  },
+  "w15-ssc-biogas-as-a-rural-energy-resource": {
+    "subject": "SSC",
+    "chapter": "ଶକ୍ତି ସମ୍ବଳ",
+    "topic": "Biogas as a rural energy resource"
+  },
+  "w15-ssc-mutual-relationship-between-towns-and-industry": {
+    "subject": "SSC",
+    "chapter": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+    "topic": "Mutual relationship between towns and industry"
+  },
+  "w15-ssc-industrial-pollution-near-settlements": {
+    "subject": "SSC",
+    "chapter": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+    "topic": "Industrial pollution near settlements"
+  },
+  "w15-ssc-magnetite-and-hematite": {
+    "subject": "SSC",
+    "chapter": "ଖଣିଜ ସମ୍ବଳ",
+    "topic": "Magnetite and hematite"
+  },
+  "w15-ssc-ore-versus-a-lode": {
+    "subject": "SSC",
+    "chapter": "ଖଣିଜ ସମ୍ବଳ",
+    "topic": "Ore versus a lode"
+  },
+  "w15-ssc-economic-liberalisation": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Economic liberalisation"
+  },
+  "w15-ssc-features-of-the-indian-economy": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Features of the Indian economy"
+  },
+  "w15-ssc-total-output-or-income-versus-per-capita-income": {
+    "subject": "SSC",
+    "chapter": "ଆର୍ଥିକ ବିକାଶ",
+    "topic": "Total output or income versus per capita income"
+  },
+  "w15-ssc-domestic-versus-multinational-enterprises": {
+    "subject": "SSC",
+    "chapter": "ଅର୍ଥନୈତିକ ବ୍ୟବସ୍ଥା",
+    "topic": "Domestic versus multinational enterprises"
+  },
+  "w15-ssc-renewability-of-resources": {
+    "subject": "SSC",
+    "chapter": "ସମ୍ବଳ",
+    "topic": "Renewability of resources"
+  },
+  "w15-ssc-need-for-resource-conservation": {
+    "subject": "SSC",
+    "chapter": "ସମ୍ବଳ",
+    "topic": "Need for resource conservation"
+  },
+  "w15-ssc-multipurpose-dams": {
+    "subject": "SSC",
+    "chapter": "ଜଳ ସମ୍ବଳ",
+    "topic": "Multipurpose dams"
+  },
+  "w15-ssc-why-water-can-be-scarce": {
+    "subject": "SSC",
+    "chapter": "ଜଳ ସମ୍ବଳ",
+    "topic": "Why water can be scarce"
+  },
+  "w15-ssc-second-round-table-conference": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Second Round Table Conference"
+  },
+  "w15-ssc-laxman-naik-in-the-quit-india-movement": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Laxman Naik in the Quit India movement"
+  },
+  "w15-ssc-what-a-merger-agreement-transferred": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "What a merger agreement transferred"
+  },
+  "w15-ssc-objectives-of-the-hirakud-project": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱାଧୀନତୋତ୍ତର ଓଡ଼ିଶାର ବିକାଶ",
+    "topic": "Objectives of the Hirakud project"
+  },
+  "w15-ssc-founding-purpose-of-the-ganjam-jatiya-samiti": {
+    "subject": "SSC",
+    "chapter": "ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ",
+    "topic": "Founding purpose of the Ganjam Jatiya Samiti"
+  },
+  "w15-ssc-objectives-of-rmsa": {
+    "subject": "SSC",
+    "chapter": "୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ",
+    "topic": "Objectives of RMSA"
+  },
+  "w15-ssc-setbacks-to-the-third-five-year-plan": {
+    "subject": "SSC",
+    "chapter": "୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ",
+    "topic": "Setbacks to the Third Five Year Plan"
+  },
+  "w15-ssc-portuguese-capture-of-goa": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "Portuguese capture of Goa"
+  },
+  "w15-ssc-formation-of-the-states-reorganisation-commission": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ରାଜ୍ୟ ପୁନର୍ଗଠନ",
+    "topic": "Formation of the States Reorganisation Commission"
+  },
+  "w15-ssc-universal-adult-suffrage": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ଗଣତନ୍ତ୍ର",
+    "topic": "Universal adult suffrage"
+  },
+  "w15-ssc-reserved-representation-under-articles-330-and-332": {
+    "subject": "SSC",
+    "chapter": "ଭାରତରେ ଗଣତନ୍ତ୍ର",
+    "topic": "Reserved representation under Articles 330 and 332"
+  },
+  "w15-ssc-champaran-indigo-cultivators-and-gandhi": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Champaran indigo cultivators and Gandhi"
+  },
+  "w15-ssc-why-the-quit-india-uprising-was-suppressed": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Why the Quit India uprising was suppressed"
+  },
+  "w15-ssc-bose-s-purpose-in-leaving-colonial-india": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Bose's purpose in leaving colonial India"
+  },
+  "w15-ssc-demands-of-the-prajamandal-movement": {
+    "subject": "SSC",
+    "chapter": "ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ",
+    "topic": "Demands of the Prajamandal movement"
+  },
+  "w15-sle-biographical-portrait-of-a-relative": {
+    "subject": "SLE",
+    "chapter": "Essay",
+    "topic": "Biographical portrait of a relative"
+  },
+  "w15-sle-describe-a-village-and-its-community": {
+    "subject": "SLE",
+    "chapter": "Essay",
+    "topic": "Describe a village and its community"
+  },
+  "w15-sle-narrate-and-evaluate-a-sporting-event": {
+    "subject": "SLE",
+    "chapter": "Essay",
+    "topic": "Narrate and evaluate a sporting event"
+  },
+  "w15-sle-a-supportive-personal-letter": {
+    "subject": "SLE",
+    "chapter": "Letters and Applications",
+    "topic": "A supportive personal letter"
+  },
+  "w15-sle-formal-leave-application": {
+    "subject": "SLE",
+    "chapter": "Letters and Applications",
+    "topic": "Formal leave application"
+  },
+  "w15-sle-write-a-newspaper-report": {
+    "subject": "SLE",
+    "chapter": "Earlier examination curriculum",
+    "topic": "Write a newspaper report"
+  },
+  "w15-sle-write-a-summary-of-a-supplied-argument": {
+    "subject": "SLE",
+    "chapter": "Earlier examination curriculum",
+    "topic": "Write a summary of a supplied argument"
+  },
+  "w15-sle-identify-a-person-s-national-background": {
+    "subject": "SLE",
+    "chapter": "Unseen Passage",
+    "topic": "Identify a person's national background"
+  },
+  "w15-sle-extract-how-an-athlete-trained": {
+    "subject": "SLE",
+    "chapter": "Unseen Passage",
+    "topic": "Extract how an athlete trained"
+  },
+  "w15-sle-read-a-highest-score-statistic": {
+    "subject": "SLE",
+    "chapter": "Unseen Passage",
+    "topic": "Read a highest-score statistic"
+  },
+  "w15-sle-distinguish-a-player-s-side-from-the-opponent": {
+    "subject": "SLE",
+    "chapter": "Unseen Passage",
+    "topic": "Distinguish a player's side from the opponent"
+  },
+  "w15-sle-read-the-age-attached-to-an-achievement": {
+    "subject": "SLE",
+    "chapter": "Unseen Passage",
+    "topic": "Read the age attached to an achievement"
+  },
+  "w15-sle-lencho-s-response-on-the-night-of-the-hail": {
+    "subject": "SLE",
+    "chapter": "A Letter to God",
+    "topic": "Lencho's response on the night of the hail"
+  },
+  "w15-sle-gavaskar-s-advice-to-a-young-fast-bowler": {
+    "subject": "SLE",
+    "chapter": "Earlier examination curriculum",
+    "topic": "Gavaskar's advice to a young fast bowler"
+  },
+  "w15-sle-bhopal-gas-disaster-as-an-example-of-air-pollution": {
+    "subject": "SLE",
+    "chapter": "Air Pollution: A Hidden Menace",
+    "topic": "Bhopal gas disaster as an example of air pollution"
+  },
+  "w15-sle-character-and-conduct-after-leaving-school": {
+    "subject": "SLE",
+    "chapter": "School’s Goodbye",
+    "topic": "Character and conduct after leaving school"
+  },
+  "w15-tls-rama-s-counsel-about-forest-life": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "Rama's counsel about forest life"
+  },
+  "w15-tls-rama-s-grief-on-seeing-sita": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "Rama's grief on seeing Sita"
+  },
+  "w15-tls-figurative-death-in-the-yaksha-dialogue": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "Figurative death in the Yaksha dialogue"
+  },
+  "w15-tls-the-contented-householder-in-the-dialogue": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "The contented householder in the dialogue"
+  },
+  "w15-tls-upamanyu-s-hunger-and-loss-of-sight": {
+    "subject": "TLS",
+    "chapter": "सुशिष्यः उपमन्युः",
+    "topic": "Upamanyu's hunger and loss of sight"
+  },
+  "w15-tls-when-bodhisattva-left-household-comforts": {
+    "subject": "TLS",
+    "chapter": "सन्निमित्ते वरं त्यागः",
+    "topic": "When Bodhisattva left household comforts"
+  },
+  "w15-tls-bodhisattva-s-discovery-in-the-forest": {
+    "subject": "TLS",
+    "chapter": "सन्निमित्ते वरं त्यागः",
+    "topic": "Bodhisattva's discovery in the forest"
+  },
+  "w15-tls-why-the-tigress-was-distressed": {
+    "subject": "TLS",
+    "chapter": "सन्निमित्ते वरं त्यागः",
+    "topic": "Why the tigress was distressed"
+  },
+  "w15-tls-bodhisattva-s-response-to-another-creature-s-suffering": {
+    "subject": "TLS",
+    "chapter": "सन्निमित्ते वरं त्यागः",
+    "topic": "Bodhisattva's response to another creature's suffering"
+  },
+  "w15-tls-purpose-of-giving-in-the-story-s-final-maxim": {
+    "subject": "TLS",
+    "chapter": "सन्निमित्ते वरं त्यागः",
+    "topic": "Purpose of giving in the story's final maxim"
+  },
+  "w15-tls-accusative-with-prati": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Accusative with prati"
+  },
+  "w15-tls-use-the-naming-particle-nama": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Use the naming particle nama"
+  },
+  "w15-tls-rite-and-exclusion": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Rite and exclusion"
+  },
+  "w15-tls-use-the-verb-dharayati": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Use the verb dharayati"
+  },
+  "w15-tls-position-below-an-object": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Position below an object"
+  },
+  "w15-tls-use-a-present-time-adverb": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Use a present-time adverb"
+  },
+  "w15-tls-recipient-of-a-gift": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Recipient of a gift"
+  },
+  "w15-tls-use-the-indeclinable-numeral-adverb-chatuh": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Use the indeclinable numeral adverb chatuh"
+  },
+  "w15-tls-plural-movement-with-direction-adverbs": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Plural movement with direction adverbs"
+  },
+  "w15-tls-future-question-with-kada": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Future question with kada"
+  },
+  "w15-tls-accusative-with-paritah": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Accusative with paritah"
+  },
+  "w15-tls-time-taken-to-finish-an-action": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Time taken to finish an action"
+  },
+  "w15-tls-dative-of-the-person-who-likes-something": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Dative of the person who likes something"
+  },
+  "w15-tls-ablative-with-fear": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Ablative with fear"
+  },
+  "w15-tls-genitive-with-a-compass-direction": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Genitive with a compass direction"
+  },
+  "w15-tls-translate-a-third-person-wish": {
+    "subject": "TLS",
+    "chapter": "अनुवादः",
+    "topic": "Translate a third-person wish"
+  },
+  "w15-tlh-truth-as-an-ethical-discipline": {
+    "subject": "TLH",
+    "chapter": "अनमोल वाणी",
+    "topic": "Truth as an ethical discipline"
+  },
+  "w15-tlh-rahim-on-the-usefulness-of-small-things": {
+    "subject": "TLH",
+    "chapter": "अनमोल वाणी",
+    "topic": "Rahim on the usefulness of small things"
+  },
+  "w15-tlh-flowers-and-thorns-as-choices-of-conduct": {
+    "subject": "TLH",
+    "chapter": "काँटे कम-से-कम मत बोओ",
+    "topic": "Flowers and thorns as choices of conduct"
+  },
+  "w15-tlh-courtesy-in-conversation": {
+    "subject": "TLH",
+    "chapter": "मधुर भाषण",
+    "topic": "Courtesy in conversation"
+  },
+  "w15-tlh-plural-agreement-after-changing-a-pronoun": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Plural agreement after changing a pronoun"
+  },
+  "w15-tlh-change-a-subject-to-the-feminine": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Change a subject to the feminine"
+  },
+  "w15-tlh-correct-agreement-with-a-feminine-object": {
+    "subject": "TLH",
+    "chapter": "संज्ञा, लिंग और वचन",
+    "topic": "Correct agreement with a feminine object"
+  },
+  "w15-tlh-convert-future-to-simple-past": {
+    "subject": "TLH",
+    "chapter": "क्रिया, काल और क्रिया के भेद",
+    "topic": "Convert future to simple past"
+  },
+  "w15-tlh-use-a-given-word-in-a-meaningful-sentence": {
+    "subject": "TLH",
+    "chapter": "Earlier examination curriculum",
+    "topic": "Use a given word in a meaningful sentence"
+  },
+  "w15-tlh-translate-a-first-person-plural-wish": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate a first-person plural wish"
+  },
+  "w15-tlh-translate-a-result-and-future-intention": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate a result and future intention"
+  },
+  "w15-tlh-negative-future-with-place-expression": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Negative future with place expression"
+  },
+  "w15-tlh-translate-an-instrument-into-hindi": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate an instrument into Hindi"
+  },
+  "w15-tlh-translate-idiomatic-loss-of-dignity": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate idiomatic loss of dignity"
+  },
+  "w15-tlh-translate-a-non-finite-cause": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate a non-finite cause"
+  },
+  "w15-tlh-additive-particle-in-translation": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Additive particle in translation"
+  },
+  "w15-tlh-translate-a-condition-and-its-outcome": {
+    "subject": "TLH",
+    "chapter": "अनुवाद",
+    "topic": "Translate a condition and its outcome"
+  },
+  "w15-tlh-identify-the-speaker-in-a-passage": {
+    "subject": "TLH",
+    "chapter": "अपठित अनुच्छेद",
+    "topic": "Identify the speaker in a passage"
+  },
+  "w15-tlh-identify-a-traveller-s-point-of-origin": {
+    "subject": "TLH",
+    "chapter": "अपठित अनुच्छेद",
+    "topic": "Identify a traveller’s point of origin"
+  },
+  "w15-tlh-infer-fear-from-weather-clues": {
+    "subject": "TLH",
+    "chapter": "अपठित अनुच्छेद",
+    "topic": "Infer fear from weather clues"
+  },
+  "w15-tlh-report-a-speaker-s-advice": {
+    "subject": "TLH",
+    "chapter": "अपठित अनुच्छेद",
+    "topic": "Report a speaker’s advice"
+  },
+  "w15-tlh-explain-a-conflict-of-loyalties": {
+    "subject": "TLH",
+    "chapter": "अपठित अनुच्छेद",
+    "topic": "Explain a conflict of loyalties"
+  },
+  "w15-flo-civilisational-ideals-in-sabhyata-o-bigyana": {
+    "subject": "FLO",
+    "chapter": "ସଭ୍ୟତା ଓ ବିଜ୍ଞାନ",
+    "topic": "Civilisational ideals in Sabhyata O Bigyana"
+  },
+  "w15-flo-contrasting-readings-of-the-same-village-landscape": {
+    "subject": "FLO",
+    "chapter": "ଜନ୍ମଭୂମି",
+    "topic": "Contrasting readings of the same village landscape"
+  },
+  "w15-flo-rama-s-austerity-before-crossing-the-sea": {
+    "subject": "FLO",
+    "chapter": "ରାଘବଙ୍କ ଲଙ୍କା ଯାତ୍ରାନୁକୂଳ",
+    "topic": "Rama's austerity before crossing the sea"
+  },
+  "w15-flo-a-torch-that-attracts-fish-in-the-chilika-poem": {
+    "subject": "FLO",
+    "chapter": "ଚିଲିକାରେ ସାୟନ୍ତନ ଦୃଶ୍ୟ",
+    "topic": "A torch that attracts fish in the Chilika poem"
+  },
+  "w15-tlh-the-abuse-of-office-against-chokhelal": {
+    "subject": "TLH",
+    "chapter": "बोध",
+    "topic": "The abuse of office against Chokhelal"
+  },
+  "w15-tlh-kalinga-s-resistance-to-ashoka": {
+    "subject": "TLH",
+    "chapter": "जननी जन्मभूमि",
+    "topic": "Kalinga's resistance to Ashoka"
+  },
+  "w15-gsc-distinguish-biomass-from-bioenergy": {
+    "subject": "GSC",
+    "chapter": "ଶକ୍ତିର ଉତ୍ସ",
+    "topic": "Distinguish biomass from bioenergy"
+  },
+  "w15-gsc-label-the-kidney-in-longitudinal-section": {
+    "subject": "GSC",
+    "chapter": "ରେଚନ",
+    "topic": "Label the kidney in longitudinal section"
+  },
+  "w15-gsc-locate-the-calvin-cycle-within-a-chloroplast": {
+    "subject": "GSC",
+    "chapter": "ପୋଷଣ",
+    "topic": "Locate the Calvin cycle within a chloroplast"
+  },
+  "w15-ssc-two-issues-in-india-and-bangladesh-relations": {
+    "subject": "SSC",
+    "chapter": "ଭାରତର ବୈଦେଶିକ ନୀତି",
+    "topic": "Two issues in India and Bangladesh relations"
   }
 }

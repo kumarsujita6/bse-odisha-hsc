@@ -127,6 +127,9 @@ def inspect():
             other=history[item['sameSittingItem']]
             assert other['paper']!=item['paper'] and papers[other['paper']]['year']==papers[item['paper']]['year'], item['id']
             assert other['topic']==item['topic'] and other.get('answerKey')==item.get('answerKey'),item['id']
+        if item.get('writtenReview'):
+            assert item['writtenReview'] in {'checked','qualified'} and item.get('originalFinding'), item['id']
+            assert bool(item.get('keyNote')) == (item['writtenReview']=='qualified'), item['id']
         state=item.get('reviewStatus')
         if state:
             assert state in {'checked','qualified','ungradeable','unresolved'} and item.get('optionReview'),item['id']
@@ -136,9 +139,27 @@ def inspect():
     return bank,chapters,papers,history,groups,years,linked
 
 def counts_for_priority(item):
-    return item.get('reviewStatus') not in {'qualified', 'ungradeable', 'unresolved'}
+    return (item.get('reviewStatus') or item.get('writtenReview')) not in {'qualified', 'ungradeable', 'unresolved'}
 
 def numbered(hs, p):
+    if p.get('writtenBlueprint'):
+        expected = {}
+        attainable = 0
+        for section in p['writtenBlueprint']:
+            options = section['numbers']
+            assert len(options) == len(set(options)) and not (expected.keys() & set(options)), p['id']
+            assert 1 <= section['take'] <= len(options) and section['marks'] > 0, p['id']
+            expected.update({n:section['marks'] for n in options})
+            attainable += section['take'] * section['marks']
+        assert attainable == p['attainableMarks'] and p['durationMinutes'] > 0, p['id']
+        seen = {h['number'] for h in hs}
+        assert len(seen) == len(hs), p['id']
+        for h in hs:
+            assert h['number'] in expected and h['marks'] == expected[h['number']], h['id']
+        missing = [n for n in expected if n not in seen]
+        if missing:
+            return f'{len(seen)}/{len(expected)} printed parts indexed. Review ' + ', '.join(missing)
+        return f'All {len(seen)} printed parts and alternatives indexed ({attainable} attainable marks)'
     if not p.get('reviewRange'):
         return None
     start, end = p['reviewRange']
@@ -162,6 +183,12 @@ def register():
     concepts=sum(len(years(r))>=2 for r in groups['topic'].values())
     acquired=[p for p in papers.values() if p.get('sha256')]
     eligible=[p for p in acquired if p['status']=='scan']
+    segmentation=read('sources')['segmentation']
+    assert segmentation['qualifyingPages']==sum(p['pages'] for p in eligible)
+    for p in eligible:
+        if p.get('writtenBlueprint') or p.get('reviewRange'):
+            numbered([h for h in history.values() if h['paper']==p['id']],p)
+    written_reviews=Counter(h.get('writtenReview') for h in history.values())
     reviews=Counter(r.get('reviewStatus') for r in history.values())
     forecast=[q for s,qs in bank.items() for q in qs if q['priority']!='extra' and chapters[s][q['chapter']]['scope']=='exam']
     supported=sum(any(counts_for_priority(history[r]) for r in q.get('evidence',[])) for q in forecast)
@@ -173,9 +200,9 @@ def register():
     out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
         f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
         f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.','',
-        f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. {reviews["unresolved"]} source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
+        f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. {reviews["unresolved"]} source keys remain unresolved. {written_reviews["checked"]} written parts have an independently checked finding and {written_reviews["qualified"]} written parts carry qualifications. Additional earlier locations have varying levels of review. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
         '## Remaining historical review','',
-        'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table distinguishes checked number ranges from partially indexed files. For a partial file, the suggested page is the first interior PDF page without a location. Recheck previously indexed pages and the cover or first page for additional items before calling any booklet complete.','',
+        f'The segmentation of {segmentation["qualifyingPages"]} qualifying pages produced {segmentation["candidateBlocks"]:,} candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table distinguishes checked number ranges from partially indexed files. For a partial file, the suggested page is the first interior PDF page without a location. Recheck previously indexed pages and the cover or first page for additional items before calling any booklet complete.','',
         '| File | Pages | Indexed locations | Pages with an indexed location | Verified range or next step |',
         '| --- | ---: | ---: | --- | --- |']
     for p in eligible:
@@ -185,6 +212,7 @@ def register():
         task=coverage or (f'Review p. {empty}, then recheck partial pages' if empty else 'Recheck numbered items and page 1')
         out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',task]))+' |')
     out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+        'The 2015 board collection at NDLI adds seven 50-mark written booklets. Four files include dated annual covers. The Odia, Hindi and Sanskrit files begin on the question pages and retain their catalogue attribution. The tables count each printed alternative separately for transcription and enforce the actual choice rules when calculating attainable marks. Ambiguous measurements, sign conventions and differing translations have individual notes. Original wording and scanned booklets remain at the source.', '',
         'Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.','',
         'All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked. The file records the original number and page in each set, including re-ordered items used to decipher faint signs and figures. They represent one examination year. The question about an authority for following distance still needs a textbook attribution. The inventory covers questions 1 to 50 in each booklet, while the archive PDFs omit the final printed page after the questions.','',
         'The 2024 Sanskrit Set A objective booklet has 50 checked numbered locations. The literature answers cite specific pages of the prescribed Sanskrit reader. The 2024 and 2025 questions about the basis of life both test air (different option positions). The printed expansion of the hunger compound at 2024 question 36 has no fully correct choice. Questions 33 and 35 offer overlapping case descriptions.', '',
@@ -195,7 +223,7 @@ def register():
         c=Counter(q['chapter'] for q in bank[s])
         for k,v in ch.items():out.append(f'| {s} | {v["name"]} | {c[k]} | {v["scope"]} |')
     out+=['','## Continuation priorities','',
-        '1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.',
+        '1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The 2019 Odia catalogue restricts downloading. A publisher also lists seven subjects in a 2019 Android archive. These entries remain leads.',
         '2. All subject minimums have been reached. Use the chapter counts above to identify the next additions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.',
         '3. Timed papers are published for all seven subjects. Develop further independent written forms, more language objective items for rotation, and additional diagram and map practice. The seven revision sheets include worked examples and comparisons. Add further chapter-specific revision notes.',
         '4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.','',

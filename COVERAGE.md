@@ -4,11 +4,11 @@ Research snapshot, 30 November 2026. The register tracks all seven subjects from
 
 | Year | FLO | SLE | MTH | GSC | SSC | TLS | TLH |
 |:---|---|---|---|---|---|---|---|
-| 2015 | Lead | Lead | Lead | Lead | Lead | Lead | Lead |
+| 2015 | Scan | Scan | Scan | Scan | Scan | Scan | Scan |
 | 2016 | Missing | Missing | Missing | Missing | Missing | Missing | Missing |
 | 2017 | Lead | Lead | Unconfirmed | Unconfirmed | Lead | Lead | Lead |
 | 2018 | Scan | Scan | Scan | Scan | Scan | Scan | Scan |
-| 2019 | Lead | Missing | Unconfirmed | Missing | Missing | Missing | Missing |
+| 2019 | Lead | Lead | Unconfirmed | Lead | Lead | Lead | Lead |
 | 2020 | Missing | Missing | Lead | Missing | Missing | Missing | Missing |
 | 2021 | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled | Cancelled |
 | 2022 | Scan | Missing | Missing | Missing | Missing | Missing | Missing |
@@ -23,19 +23,19 @@ Research snapshot, 30 November 2026. The register tracks all seven subjects from
 
 | Subject | Located examination years | Years with reviewed entries | Checked locations | Student questions with answers |
 |:---|:---|:---|---:|---:|
-| First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 92 | 217 |
-| English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 142 | 191 |
-| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 185 | 231 |
-| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 78 | 241 |
-| Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 63 | 242 |
-| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 64 | 190 |
-| Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 70 | 181 |
+| First Language Odia | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 2015, 2018, 2022, 2023, 2024, 2025, 2026 | 109 | 229 |
+| English | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 158 | 202 |
+| Mathematics | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 207 | 245 |
+| General Science | 2015, 2018, 2024, 2025, 2026 | 2015, 2018, 2024, 2025, 2026 | 110 | 268 |
+| Social Science | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 95 | 265 |
+| Sanskrit | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 90 | 216 |
+| Hindi | 2015, 2018, 2023, 2024, 2025, 2026 | 2015, 2018, 2023, 2024, 2025, 2026 | 94 | 202 |
 
 ## Extraction and remaining verification
 
-The acquisition contains 68 PDFs and 807 pages. Of those pages, 749 needed OCR and 58 yielded embedded text. The 53 qualifying scan files contain 634 pages. Each qualifying file has at least one independently indexed question. Some files cover only one section or contain pages missing from the booklet. Two science section files have a Set A cover attached to Set C interior questions. Their source notes identify the discrepancy.
+The acquisition contains 75 PDFs and 937 pages. Of those pages, 873 needed OCR and 64 yielded embedded text. The 60 qualifying scan files contain 764 pages. Each qualifying file has at least one independently indexed question. Some files cover only one section or contain pages missing from the booklet. Two science section files have a Set A cover attached to Set C interior questions. Their source notes identify the discrepancy.
 
-The private page register covers all 634 qualifying pages. Automated segmentation yielded 1,542 candidate text blocks. A block can contain a header, duplicated language column, combined questions or an incomplete question. Full visual verification of the remaining material is open. The public index counts only scan-checked locations. One same-year question can have several source locations without adding another annual repetition.
+The private page register covers all 764 qualifying pages. Automated segmentation yielded 1,584 candidate text blocks. A block can contain a header, duplicated language column, combined questions or an incomplete question. Full visual verification of the remaining material is open. The public index counts only scan-checked locations. One same-year question can have several source locations without adding another annual repetition.
 
 ## File and page evidence
 
@@ -117,13 +117,13 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2017 | MTH | [mth-portal-1-2017](https://study.odiaportal.in/2017/03/Odisha-HSC-Exam-2017-MTH-Odia-Question-Download-PDF.html) | listed, Publisher link returned HTML or sign-in instead of a PDF. |  |  |
 | 2017 | GSC | [science-byjus-2017](https://byjus.com/bse-odisha/odisha-board-hsc-class-10-previous-year-question-papers/) · [PDF](https://cdn1.byjus.com/wp-content/uploads/2019/09/Odisha-Board-HSC-Class-10-General-Science-Previous-Year-Question-Paper-2017.pdf) | unconfirmed, Publisher-labelled excerpt or worked solutions. An original annual header with this year was not established. | 19 |  |
 | 2017 | SSC | [ssc-portal-1-2017](https://study.odiaportal.in/2017/03/Odisha-HSC-10th-SSc-SSG-SSH-Question-2017.pdf.html) | listed, Publisher link returned HTML or sign-in instead of a PDF. |  |  |
-| 2015 | FLO | [ndli-9862-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | MTH | [ndli-9863-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | GSC | [ndli-9864-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9864) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | SSC | [ndli-9865-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9865) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | SLE | [ndli-9926-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | TLS | [ndli-9927-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
-| 2015 | TLH | [ndli-9928-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
+| 2015 | FLO | [ndli-9862-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9862) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9862) | scan, annual, Set A, Part II | 14 | 17 |
+| 2015 | MTH | [ndli-9863-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9863) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9863) | scan, annual, Set A, Part II | 32 | 22 |
+| 2015 | GSC | [ndli-9864-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9864) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9864) | scan, annual, Set A, Part II | 31 | 32 |
+| 2015 | SSC | [ndli-9865-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9865) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9865) | scan, annual, Set A, Part II | 23 | 32 |
+| 2015 | SLE | [ndli-9926-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9926) | scan, annual, Set A, Part II | 16 | 16 |
+| 2015 | TLS | [ndli-9927-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9927) | scan, annual, Set A, Part II | 7 | 26 |
+| 2015 | TLH | [ndli-9928-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928) · [PDF viewer](https://ndl.iitkgp.ac.in/module-viewer/viewer.php?domain=se&id=od_secondary_board/12345678_OdishaBoard/9928) | scan, annual, Set A, Part II | 7 | 24 |
 | 2018 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=19roxyp32IzQCIohxtTFoinPdeqCevGOS) | duplicate of the indexed Set C objective paper | 7 | 0 |
 | 2019 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=1x1vmHrZZFPtUXxIETQMbFs6loop_1xty) | excluded CBSE Series JMS, code 14 | 7 | 0 |
 
@@ -134,3 +134,5 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 The [2019 Odia catalogue entry](https://www.examsiri.com/board/odisha/class10/odia/2019/odisha-class10-odia-2019) links to a [restricted-download viewer](https://drive.google.com/file/d/1yNxt1nNHfbVncWdcmxATzGyhceFDk4am/preview). The owner does not permit downloading the file. It remains a documented lead. Searches for 2022 English and Mathematics also returned SA-I and pattern documents. These do not establish a year-end paper. The [continuation register](CONTINUATION.md) gives page-level work still open.
 
 The second 2019 archive supplied a downloadable seven-page paper. Its Series JMS, code 14, 80 marks, 11 questions and layout identify it as the [CBSE Odia paper](https://www.careerindia.com/cbse-class-10-odia-question-paper-2019-pdf-question-papers-vqp8603.html). Its exclusion is recorded separately from the restricted ExamSiri file.
+
+A further publisher lists seven subjects for 2019 in an Android archive. The public listing has no qualifying downloadable booklet. The [publisher archive](https://www.odiaportal.in/2017/03/Download-Matric-10th-HSC-2017-Exam-All-Question-Paper-PDF.html) is recorded against each subject.
