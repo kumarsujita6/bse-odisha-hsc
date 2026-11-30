@@ -553,5 +553,170 @@
     "subject": "SLE",
     "chapter": "Noun Clauses and Relative Clauses",
     "topic": "Object relative clauses"
+  },
+  "retina": {
+    "subject": "GSC",
+    "chapter": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+    "topic": "Image formation in the eye"
+  },
+  "scattering": {
+    "subject": "GSC",
+    "chapter": "ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ",
+    "topic": "Red signals and wavelength dependence of scattering"
+  },
+  "volt": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "Unit of potential difference"
+  },
+  "ohmic-current": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "Current from heater voltage and resistance"
+  },
+  "mixed-network": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "A parallel pair followed by a series resistor"
+  },
+  "solenoid": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+    "topic": "Field inside a long solenoid"
+  },
+  "ac-reversal": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+    "topic": "Alternating generator reversal interval"
+  },
+  "magnetic-force": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ",
+    "topic": "Magnetic deflection of a proton"
+  },
+  "short-circuit": {
+    "subject": "GSC",
+    "chapter": "ବିଦ୍ୟୁତ୍",
+    "topic": "Effect of an electrical short circuit"
+  },
+  "hiv-aids": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "HIV infection and the AIDS stage"
+  },
+  "pea-traits": {
+    "subject": "GSC",
+    "chapter": "ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ",
+    "topic": "The seven pea characteristics studied by Mendel"
+  },
+  "analogous": {
+    "subject": "GSC",
+    "chapter": "ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ",
+    "topic": "Analogous structures in evolution"
+  },
+  "human-origins": {
+    "subject": "GSC",
+    "chapter": "ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ",
+    "topic": "African origin of Homo sapiens"
+  },
+  "coal-rank": {
+    "subject": "GSC",
+    "chapter": "ଶକ୍ତିର ଉତ୍ସ",
+    "topic": "Carbon content of coal ranks"
+  },
+  "decomposer": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "The ecological role of decomposer bacteria"
+  },
+  "trophic-transfer": {
+    "subject": "GSC",
+    "chapter": "ଆମ ପରିବେଶ",
+    "topic": "Energy transfer along a food chain"
+  },
+  "renewable": {
+    "subject": "GSC",
+    "chapter": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+    "topic": "Renewable resources"
+  },
+  "elephant-habitat": {
+    "subject": "GSC",
+    "chapter": "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
+    "topic": "Odisha elephant habitat"
+  },
+  "covid-order": {
+    "subject": "GSC",
+    "chapter": "କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା",
+    "topic": "Taxonomic rank of coronaviruses"
+  },
+  "pandemic-date": {
+    "subject": "GSC",
+    "chapter": "କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା",
+    "topic": "WHO’s COVID-19 pandemic characterisation"
+  },
+  "pancreas": {
+    "subject": "GSC",
+    "chapter": "ପୋଷଣ",
+    "topic": "Exocrine and endocrine functions of the pancreas"
+  },
+  "calvin": {
+    "subject": "GSC",
+    "chapter": "ପୋଷଣ",
+    "topic": "Sugar precursors in the Calvin cycle"
+  },
+  "muscle-lactate": {
+    "subject": "GSC",
+    "chapter": "ଶ୍ୱସନ",
+    "topic": "Respiration and lactate formation in muscle"
+  },
+  "airway": {
+    "subject": "GSC",
+    "chapter": "ଶ୍ୱସନ",
+    "topic": "Airway sequence"
+  },
+  "xylem-adhesion": {
+    "subject": "GSC",
+    "chapter": "ପରିବହନ",
+    "topic": "Water adhering to xylem walls"
+  },
+  "transport": {
+    "subject": "GSC",
+    "chapter": "ପରିବହନ",
+    "topic": "Direction of flow through the right heart"
+  },
+  "renal-glucose": {
+    "subject": "GSC",
+    "chapter": "ରେଚନ",
+    "topic": "Glucose in filtrate and urine"
+  },
+  "plant-excretion": {
+    "subject": "GSC",
+    "chapter": "ରେଚନ",
+    "topic": "Plant products contrasted with animal excretion"
+  },
+  "cytokinin": {
+    "subject": "GSC",
+    "chapter": "ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ",
+    "topic": "Plant hormones and cell division"
+  },
+  "circadian": {
+    "subject": "GSC",
+    "chapter": "ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ",
+    "topic": "Glands and hormones in circadian regulation"
+  },
+  "anaphase": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "Sister chromatids separating in mitosis"
+  },
+  "endosperm": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "Ploidy of typical flowering-plant endosperm"
+  },
+  "ovulation": {
+    "subject": "GSC",
+    "chapter": "ଜନନ",
+    "topic": "Ovulation in a typical human cycle"
   }
 }

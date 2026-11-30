@@ -108,6 +108,12 @@ def inspect():
                 weights={q['marks'] for q in questions};assert len(weights)==1
                 total_written+=weights.pop()
         assert (total_mcq,total_written)==(50,50)
+    representatives=[q for subject in bank.values() for q in subject]
+    for topic,rows in groups['topic'].items():
+        if len(years(rows))>=2:
+            assert any(q.get('topic')==topic for q in representatives), ('Missing concept example',topic)
+    for item in history.values():
+        if item.get('answerSource'):assert valid_web(item['answerSource'])
     check_worked_answers(bank)
     return bank,chapters,papers,history,groups,years,linked
 
@@ -141,7 +147,7 @@ def register():
         hs=[h for h in history.values() if h['paper']==p['id']];pp=sorted({h['page'] for h in hs})
         empty=next((i for i in range(1,p['pages']+1) if i not in pp),None)
         out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',empty or 'None']))+' |')
-    out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
+    out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
         '## Chapter coverage','',
         '| Subject | Chapter or teaching unit | Current items | Board scope |','| --- | --- | ---: | --- |']
     for s,ch in chapters.items():

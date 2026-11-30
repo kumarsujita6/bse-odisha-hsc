@@ -1,6 +1,6 @@
 # Coverage for the 2027 Annual HSC examination
 
-Research snapshot, 29 November 2026. The register tracks all seven subjects from 2015 through 2026. A located scan can contain only one section or a subset of the printed booklet. Question review is ongoing.
+Research snapshot, 30 November 2026. The register tracks all seven subjects from 2015 through 2026. A located scan can contain only one section or a subset of the printed booklet. Question review is ongoing.
 
 | Year | FLO | SLE | MTH | GSC | SSC | TLS | TLH |
 |:---|---|---|---|---|---|---|---|
@@ -26,14 +26,14 @@ Research snapshot, 29 November 2026. The register tracks all seven subjects from
 | First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 46 | 172 |
 | English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 142 | 191 |
 | Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 200 |
-| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 31 | 200 |
+| General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 78 | 241 |
 | Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 18 | 201 |
 | Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 142 |
 | Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 29 | 139 |
 
 ## Extraction and remaining verification
 
-The acquisition contains 66 PDFs and 793 pages. Of those pages, 735 needed OCR and 58 yielded embedded text. The 53 qualifying scan files contain 634 pages. Each qualifying file has at least one independently indexed question. Some files cover only one section or contain pages missing from the booklet. Two science section files have a Set A cover attached to Set C interior questions. Their source notes identify the discrepancy.
+The acquisition contains 68 PDFs and 807 pages. Of those pages, 749 needed OCR and 58 yielded embedded text. The 53 qualifying scan files contain 634 pages. Each qualifying file has at least one independently indexed question. Some files cover only one section or contain pages missing from the booklet. Two science section files have a Set A cover attached to Set C interior questions. Their source notes identify the discrepancy.
 
 The private page register covers all 634 qualifying pages. Automated segmentation yielded 1,542 candidate text blocks. A block can contain a header, duplicated language column, combined questions or an incomplete question. Full visual verification of the remaining material is open. The public index counts only scan-checked locations. One same-year question can have several source locations without adding another annual repetition.
 
@@ -54,14 +54,14 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2026 | SSC | [half-yearly-social-science-set-1-141125-2026](https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-social-science-set-1-141125-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-half-yearly-social-science-set-1-141125-2026.pdf) | excluded, Half-yearly examination printed on the cover. | 7 |  |
 | 2026 | TLH, TLS | [hindi-sanskrit-ar-axr-10-11-set-b-2026](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-b-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-b-2026.pdf) | scan, annual | 15 | 10 |
 | 2026 | SSC | [history-social-science-part-1-ar-17-set-d-2026](https://www.odishaboard.com/papers/odisha-board-class-10-history-social-science-part-1-ar-17-set-d-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-history-social-science-part-1-ar-17-set-d-2026.pdf) | scan, annual | 8 | 3 |
-| 2026 | GSC | [life-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 10 | 1 |
+| 2026 | GSC | [life-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-life-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 10 | 25 |
 | 2026 | MTH | [mathematics-mth-part-1-ar-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-15-set-a-2026.pdf) | scan, annual | 15 | 1 |
 | 2026 | MTH | [mathematics-mth-part-1-ar-axr-16-set-b-2026](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-1-ar-axr-16-set-b-2026.pdf) | scan, annual | 22 | 2 |
 | 2026 | MTH | [mathematics-mth-part-2-ar-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-part-2-ar-15-set-a-2026.pdf) | scan, annual | 12 | 22 |
 | 2026 | FLO | [odia-flo-ar-01-set-d-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2026.pdf) | scan, annual | 9 | 2 |
 | 2026 | FLO | [odia-part-1-ar-01-flo-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-a-2026.pdf) | scan, annual | 9 | 11 |
 | 2026 | FLO | [odia-part-1-ar-01-flo-set-b-2026](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-part-1-ar-01-flo-set-b-2026.pdf) | scan, annual | 9 | 2 |
-| 2026 | GSC | [physical-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 12 | 2 |
+| 2026 | GSC | [physical-science-gsc-part-1-ar-axr-15-set-a-2026](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-physical-science-gsc-part-1-ar-axr-15-set-a-2026.pdf) | scan, Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions. | 12 | 25 |
 | 2026 | SSC | [social-science-ssc-part-1-ar-17-set-c-2026](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ssc-part-1-ar-17-set-c-2026.pdf) | scan, annual | 14 | 3 |
 | 2025 | Other course | [bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025](https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-bengali-hindi-urdu-telugu-alt-english-ar-02-06-2025.pdf) | excluded, Different language course. | 31 |  |
 | 2025 | SLE | [english-sle-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-a-2025.pdf) | scan, annual | 6 | 50 |
@@ -124,9 +124,13 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2015 | SLE | [ndli-9926-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9926) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
 | 2015 | TLS | [ndli-9927-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9927) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
 | 2015 | TLH | [ndli-9928-2015](https://ndl.iitkgp.ac.in/se_document/od_secondary_board/12345678_OdishaBoard/9928) | listed, Board-supplied NDLI catalogue record. Original scan was unavailable from the viewer during acquisition. |  |  |
+| 2018 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=19roxyp32IzQCIohxtTFoinPdeqCevGOS) | duplicate of the indexed Set C objective paper | 7 | 0 |
+| 2019 | FLO | [Neucademy catalogue](https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/) · [PDF](https://drive.google.com/uc?export=download&id=1x1vmHrZZFPtUXxIETQMbFs6loop_1xty) | excluded CBSE Series JMS, code 14 | 7 | 0 |
 
 [Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Sources and notices](data/sources.json) · [Subject and year records](data/coverage.json) · [File hashes and extraction totals](data/papers.json)
 
 ## Additional paper search
 
 The [2019 Odia catalogue entry](https://www.examsiri.com/board/odisha/class10/odia/2019/odisha-class10-odia-2019) links to a [restricted-download viewer](https://drive.google.com/file/d/1yNxt1nNHfbVncWdcmxATzGyhceFDk4am/preview). The owner does not permit downloading the file. It remains a documented lead. Searches for 2022 English and Mathematics also returned SA-I and pattern documents. These do not establish a year-end paper. The [continuation register](CONTINUATION.md) gives page-level work still open.
+
+The second 2019 archive supplied a downloadable seven-page paper. Its Series JMS, code 14, 80 marks, 11 questions and layout identify it as the [CBSE Odia paper](https://www.careerindia.com/cbse-class-10-odia-question-paper-2019-pdf-question-papers-vqp8603.html). Its exclusion is recorded separately from the restricted ExamSiri file.

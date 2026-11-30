@@ -7,13 +7,13 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 | FLO | 172 | 150 | 50 | 122 | 58 | 27 | 27 |
 | SLE | 191 | 150 | 82 | 109 | 94 | 29 | 29 |
 | MTH | 200 | 200 | 52 | 148 | 35 | 13 | 13 |
-| GSC | 200 | 200 | 94 | 106 | 42 | 20 | 20 |
+| GSC | 241 | 200 | 135 | 106 | 88 | 20 | 20 |
 | SSC | 201 | 200 | 96 | 105 | 41 | 20 | 20 |
 | TLS | 142 | 100 | 51 | 91 | 47 | 23 | 23 |
 | TLH | 139 | 100 | 50 | 89 | 40 | 19 | 19 |
-| **Total** | 1245 | 1100 | 475 | 770 | 357 | 151 | 151 |
+| **Total** | 1286 | 1100 | 516 | 770 | 403 | 151 | 151 |
 
-66 historical-source PDFs were acquired (793 pages). 53 qualifying files contain 634 pages. 330 historical locations have been indexed. 106 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 377 historical locations have been indexed. 154 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
 The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 47 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
 
@@ -39,7 +39,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | hindi-sanskrit-ar-axr-10-11-set-b-2026 | 15 | 10 | 2, 8, 9, 10 | 1 |
 | hindi-sanskrit-tl-ar-10-and-11-set-b-2025 | 19 | 3 | 3 | 1 |
 | history-social-science-part-1-ar-17-set-d-2026 | 8 | 3 | 2 | 1 |
-| life-science-gsc-part-1-ar-axr-15-set-a-2026 | 10 | 1 | 2 | 1 |
+| life-science-gsc-part-1-ar-axr-15-set-a-2026 | 10 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10 | 1 |
 | mathematics-ar-axr-15-mth-set-d-2024 | 15 | 3 | 3 | 1 |
 | mathematics-mth-ar-axr-15-set-a-2025 | 15 | 4 | 6 | 1 |
 | mathematics-mth-ar-axr-15-set-b-2025 | 15 | 2 | 2 | 1 |
@@ -57,7 +57,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | odia-flo-ar-01-set-d-2026 | 9 | 2 | 2 | 1 |
 | odia-part-1-ar-01-flo-set-a-2026 | 9 | 11 | 8, 9 | 1 |
 | odia-part-1-ar-01-flo-set-b-2026 | 9 | 2 | 8 | 1 |
-| physical-science-gsc-part-1-ar-axr-15-set-a-2026 | 12 | 2 | 3 | 1 |
+| physical-science-gsc-part-1-ar-axr-15-set-a-2026 | 12 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1 |
 | sa2-english-ar-axr-07-sle-set-d-2023 | 7 | 12 | 6, 7 | 1 |
 | sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023 | 15 | 10 | 2, 9 | 1 |
 | sa2-odia-ar-01-flo-set-c-2023 | 8 | 4 | 2 | 1 |
@@ -77,7 +77,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | 8tlh-portal-1-2018 | 7 | 2 | 2 | 1 |
 | 8sle-portal-1-2018 | 10 | 2 | 2 | 1 |
 
-The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
+The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
 
 ## Chapter coverage
 
@@ -153,25 +153,25 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 | MTH | ପରିମିତି | 21 | exam |
 | MTH | ଅଙ୍କନ | 7 | exam |
 | GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 18 | exam |
-| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 14 | exam |
-| GSC | ଧାତୁ ଓ ଅଧାତୁ | 12 | exam |
-| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 12 | exam |
-| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 10 | exam |
-| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 12 | exam |
-| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 10 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ | 14 | exam |
-| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 9 | exam |
-| GSC | ପୋଷଣ | 10 | exam |
-| GSC | ଶ୍ୱସନ | 7 | exam |
-| GSC | ପରିବହନ | 12 | exam |
-| GSC | ରେଚନ | 7 | exam |
-| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 7 | exam |
-| GSC | ଜନନ | 9 | exam |
-| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 9 | exam |
-| GSC | ଶକ୍ତିର ଉତ୍ସ | 6 | exam |
-| GSC | ଆମ ପରିବେଶ | 10 | exam |
-| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 8 | exam |
-| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 4 | exam |
+| GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 15 | exam |
+| GSC | ଧାତୁ ଓ ଅଧାତୁ | 15 | exam |
+| GSC | ଆଲୋକ ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ | 13 | exam |
+| GSC | ମାନବ ଚକ୍ଷୁ ଓ ବର୍ଣ୍ଣ ଜଗତ | 12 | exam |
+| GSC | କାର୍ବନ ଓ ଏହାର ଯୌଗିକ | 15 | exam |
+| GSC | ମୌଳିକ ପଦାର୍ଥର ପର୍ଯ୍ୟାୟୀ ଶ୍ରେଣୀକରଣ | 12 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ | 18 | exam |
+| GSC | ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ | 12 | exam |
+| GSC | ପୋଷଣ | 12 | exam |
+| GSC | ଶ୍ୱସନ | 9 | exam |
+| GSC | ପରିବହନ | 13 | exam |
+| GSC | ରେଚନ | 9 | exam |
+| GSC | ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ | 9 | exam |
+| GSC | ଜନନ | 13 | exam |
+| GSC | ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ | 12 | exam |
+| GSC | ଶକ୍ତିର ଉତ୍ସ | 7 | exam |
+| GSC | ଆମ ପରିବେଶ | 11 | exam |
+| GSC | ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ | 10 | exam |
+| GSC | କୋଭିଡ୍‌-୧୯ ମହାମାରୀ ପରିଚାଳନା | 6 | exam |
 | SSC | ଗାନ୍ଧିଯୁଗ ଓ ଭାରତର ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ | 17 | exam |
 | SSC | ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ପ୍ରଦେଶ ଗଠନ | 11 | exam |
 | SSC | ୨୦୦୦ ଖ୍ରୀଷ୍ଟାବ୍ଦ ପର୍ଯ୍ୟନ୍ତ ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଭାରତ | 11 | exam |

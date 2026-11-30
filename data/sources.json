@@ -1,6 +1,6 @@
 {
   "targetExam": 2027,
-  "verifiedQuestionCount": 330,
+  "verifiedQuestionCount": 377,
   "sources": [
     {
       "url": "https://schools.aglasem.com/odisha-class-10-question-paper/",
@@ -67,6 +67,11 @@
     {
       "url": "https://onlineapp.bseodisha.ac.in/formfillupHSCSA2_X_202223/General_%26%20Step_by_Step_Instruction_2022_23_SA-II.pdf",
       "type": "Board instructions for year-end SA-II in 2023"
+    },
+    {
+      "url": "https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/",
+      "type": "secondary catalogue; one duplicated set and one misidentified CBSE file",
+      "verifiedPapers": 0
     }
   ],
   "questions": "questions.json",
@@ -74,5 +79,5 @@
   "papers": "papers.json",
   "syllabus": "syllabus.json",
   "status": "Partial question-level review",
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
 }

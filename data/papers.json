@@ -406,7 +406,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 1,
+    "reviewedItems": 25,
     "note": "Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions.",
     "extraction": {
       "OCR": 10
@@ -835,7 +835,7 @@
     "status": "scan",
     "part": "I",
     "set": "C",
-    "reviewedItems": 2,
+    "reviewedItems": 25,
     "note": "Publisher cover says Set A. The interior belongs to Set C (printed GP-1C/10 and matching combined booklet). Set C is cited for the interior questions.",
     "extraction": {
       "OCR": 12
@@ -1498,5 +1498,45 @@
     "exam": "unconfirmed",
     "status": "lead",
     "note": "Publisher lists a 2019 paper. The owner disabled downloads. Annual header, completeness and set are unverified."
+  },
+  {
+    "id": "neucademy-flo-2018",
+    "url": "https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=19roxyp32IzQCIohxtTFoinPdeqCevGOS",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2018,
+    "pages": 7,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "76aec721608ca93cfb490677b555b473db54632cd65a3cb4a46b7a8145c57a25",
+    "sha256": "87ee04c4ee612c5108623798ab7dc8d1caf03c3df9ee05ce14ef93575a60d4ce",
+    "exam": "excluded",
+    "status": "duplicate",
+    "note": "Watermarked copy of the 2018 BSE Set C objective booklet already indexed as 8flo-portal-1-2018. Same printed course code and content. No additional occurrence.",
+    "duplicateOf": "8flo-portal-1-2018",
+    "set": "C",
+    "part": "I"
+  },
+  {
+    "id": "neucademy-flo-2019",
+    "url": "https://neucademy.com/pyqs/odisha-bseo-hsc-class-10-odia/",
+    "fileUrl": "https://drive.google.com/uc?export=download&id=1x1vmHrZZFPtUXxIETQMbFs6loop_1xty",
+    "subjects": [
+      "FLO"
+    ],
+    "year": 2019,
+    "pages": 7,
+    "extraction": {
+      "OCR": 7
+    },
+    "pageTextDigest": "b1c2038561c8953d989c788739e105e77b6e3cbe51856fb33cf22a7ba8d748d0",
+    "sha256": "d3091669d88a8647de5bd676bcb3298bada30e5c1a81a080ab3f43716a170bf6",
+    "exam": "excluded",
+    "status": "excluded",
+    "note": "Wrong board. The seven-page scan has Series JMS, code 14, eleven questions and an 80-mark, three-hour layout. These match the CBSE Class X 2019 Odia paper. Excluded from BSE statistics.",
+    "corroboration": "https://www.careerindia.com/cbse-class-10-odia-question-paper-2019-pdf-question-papers-vqp8603.html"
   }
 ]

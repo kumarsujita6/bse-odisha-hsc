@@ -30,17 +30,19 @@
     "status": "Scan located",
     "note": "Refer to the individual parts and sets. A downloaded PDF can omit printed pages.",
     "papers": [
-      "8flo-portal-1-2018"
+      "8flo-portal-1-2018",
+      "neucademy-flo-2018"
     ]
   },
   {
     "subject": "FLO",
     "year": 2019,
     "status": "Source lead only",
-    "note": "ExamSiri lists a 2019 Odia PDF. Its owner disabled downloads. Annual identity is unconfirmed.",
+    "note": "The ExamSiri download remains restricted. A separate Neucademy PDF was obtained and identified as the CBSE Series JMS paper. A verified BSE annual FLO paper for 2019 is still missing.",
     "papers": [
       "odia-14-2019",
-      "examsiri-flo-2019"
+      "examsiri-flo-2019",
+      "neucademy-flo-2019"
     ]
   },
   {
