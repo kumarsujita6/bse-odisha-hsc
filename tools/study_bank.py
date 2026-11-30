@@ -6,6 +6,7 @@ import json
 import re
 import unicodedata
 from urllib.parse import urlsplit
+from check_content import check as check_worked_answers
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -42,7 +43,7 @@ def inspect():
             assert msg not in ids, f'Duplicate ID {msg}'
             ids.add(msg)
             assert q['chapter'] in chapters[s], f'Invalid chapter {msg}'
-            assert q['type'] in set('MSLNG RDWCFVAKB'.replace(' ','')) and q['marks'] in {1,2,3,4,5,10}, msg
+            assert q['type'] in set('MSLNG RDWCFVAKB'.replace(' ','')) and q['marks'] in {1,2,2.5,3,4,5,10}, msg
             assert q['priority'] in {'very','high','moderate','extra'}, msg
             prompt, ans = q['prompt'].strip(), q['answer'].strip()
             assert len(prompt)>=16 and len(ans)>=12, f'Incomplete {msg}'
@@ -94,7 +95,20 @@ def inspect():
                 reserved.update(eligible)
                 assert len(eligible)>=2*n,(s,section['name'],n,m)
                 total_written+=n*m
+        used=set()
+        by_id={q['id']:q for q in bank[s]}
+        for section in b.get('fixed',[]):
+            assert section['blocks'] and section['name']
+            for options in section['blocks']:
+                assert 1<=len(options)<=3 and len(set(options))==len(options)
+                assert not used.intersection(options)
+                used.update(options)
+                questions=[by_id[i] for i in options]
+                assert all(q['type']!='M' and chapters[s][q['chapter']]['scope']=='exam' for q in questions)
+                weights={q['marks'] for q in questions};assert len(weights)==1
+                total_written+=weights.pop()
         assert (total_mcq,total_written)==(50,50)
+    check_worked_answers(bank)
     return bank,chapters,papers,history,groups,years,linked
 
 def register():
@@ -118,7 +132,7 @@ def register():
     for s,row in table.items():out.append('| '+' | '.join(map(str,[s,*row]))+' |')
     out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
         f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
-        f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. The Repetitions view only shows groups with an authored representative. It includes the sources for every year used.','',
+        f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.','',
         '## Remaining historical review','',
         'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table below gives the next page with no indexed item and the number of indexed locations per file. Pages with indexed locations can still contain additional questions.','',
         '| File | Pages | Indexed locations | Pages with an indexed location | First page with no indexed item |',
@@ -136,7 +150,7 @@ def register():
     out+=['','## Continuation priorities','',
         '1. Review still-unindexed printed questions on the qualifying scans. Check complete option sets, diagrams, marks, language, chapter and answer against the source page. Resolve ambiguous questions separately. The archive includes all 84 subject and year combinations. The additional 2019 Odia catalogue restricts downloads and remains a lead.',
         '2. All subject minimums have been reached. Use the chapter counts above to identify the next additions. Give priority to lightly covered literature, diagrams, map interpretation and longer written tasks. The question banks still require further independent subject-teacher review.',
-        '3. Extend the timed mock collection beyond the subjects listed in data/mock.json only when the required mark bands, section quotas and alternatives exist. Expand the seven revision sheets alongside that work.',
+        '3. Timed papers are published for all seven subjects. Develop further independent written forms, more language objective items for rotation, and additional diagram and map practice. Expand the seven revision sheets alongside that work.',
         '4. Keep curriculum-only and reading-only units out of historical claims. Practice-only writing or reading identified by the board stays outside the 2027 selection. Review new evidence before promoting a priority.','',
         '[Official syllabus](https://bseodisha.nic.in/wp-content/uploads/2026/05/ANNUAL-Subject_wise_syllabus_class_X_26_27-2.pdf) · [Pattern](https://bseodisha.ac.in/images12/Pattern%20of%20syllabus_2026.pdf) · [Source archive](COVERAGE.md)']
     return '\n'.join(out)+'\n'

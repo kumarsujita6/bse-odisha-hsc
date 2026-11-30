@@ -100,6 +100,20 @@ def run():
                 assert len(part['mcqs'])==plan['mcq']
                 for pair in part['blocks']:
                     assert len(set(pair))==2 and all(source[k]['chapter'] in plan['chapters'] for k in pair)
+            all_sections=exam['sections']
+            fixed=spec.get('fixed',[])
+            for generated,expected in zip(all_sections[len(spec['sections']):],fixed):
+                assert generated['blocks']==expected['blocks']
+            blocks=[ids for sec in all_sections for ids in sec['blocks']]
+            assert sum(source[ids[0]]['marks'] for ids in blocks)==50
+            assert len({k for ids in blocks for k in ids})==sum(map(len,blocks))
+            if subject in ('FLO','SLE'):assert any(len(ids)==3 for ids in blocks)
+            if subject=='SLE':
+                p.click('#examfinish');p.click('#confirmfinish')
+                assert p.locator('[data-self] option[value="2.5"]').count()==2
+                p.locator('[data-self]').first.select_option('2')
+                p.click('#resetexam')
+                continue
             p.click('#examfinish');p.click('#confirmfinish');p.click('#resetexam')
         p.locator('[data-startexam="GSC"]').click()
         assert count('[data-examq]')==50 and count('[data-slot]')==18

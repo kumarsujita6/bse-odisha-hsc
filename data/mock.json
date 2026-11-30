@@ -256,5 +256,490 @@
         ]
       }
     ]
+  },
+  "FLO": {
+    "minutes": 150,
+    "note": "ଗଦ୍ୟ ଓ ପଦ୍ୟ ଉତ୍ତର ୧୦, ଭାବ ବ୍ୟାଖ୍ୟା ୧୦, ରଚନା ୧୦, ଚିଠି ଓ ଦରଖାସ୍ତ ୧୦, ଅପଠିତ ଅନୁଚ୍ଛେଦ ୧୦। ରଚନା ପାଇଁ ତିନୋଟି ବିକଳ୍ପ ଅଛି। ବ୍ୟାଖ୍ୟା ପାଇଁ ଦିଆ ଉକ୍ତିଗୁଡ଼ିକ ସ୍ୱରଚିତ।",
+    "sections": [
+      {
+        "name": "ବସ୍ତୁନିଷ୍ଠ ପ୍ରଶ୍ନ",
+        "chapters": [
+          "utkalPoem",
+          "bhima",
+          "kanta",
+          "janma",
+          "katha",
+          "sentence",
+          "essay",
+          "raghab",
+          "chilika",
+          "civil",
+          "kala",
+          "falgu",
+          "retro",
+          "para",
+          "letterwork",
+          "usha",
+          "jaga",
+          "soil",
+          "mother",
+          "naren",
+          "konark",
+          "figure",
+          "idiom",
+          "odiaLit",
+          "trees"
+        ],
+        "mcq": 50,
+        "written": []
+      }
+    ],
+    "fixed": [
+      {
+        "name": "୧ · ଗଦ୍ୟ ଓ ପଦ୍ୟ",
+        "blocks": [
+          [
+            "flo-katha-b519940815",
+            "flo-civil-63ff68ba4a"
+          ],
+          [
+            "flo-utkalpoem-6c7674888c",
+            "flo-chilika-b6d516684c"
+          ]
+        ]
+      },
+      {
+        "name": "୨ · ଗଦ୍ୟ ଓ ପଦ୍ୟର ଭାବ ବ୍ୟାଖ୍ୟା",
+        "blocks": [
+          [
+            "flo-mother-12eb23c3b4",
+            "flo-civil-e6be0ef5ed"
+          ],
+          [
+            "flo-usha-5e4cbca9c1",
+            "flo-jaga-f8c3f9db16"
+          ]
+        ]
+      },
+      {
+        "name": "୩ · ରଚନା",
+        "blocks": [
+          [
+            "flo-essay-6ea786cfa2",
+            "flo-essay-98a2fc29bd",
+            "flo-essay-37cf2582b7"
+          ]
+        ]
+      },
+      {
+        "name": "୪ · ପତ୍ର ଓ ଦରଖାସ୍ତ",
+        "blocks": [
+          [
+            "flo-letterwork-ad45abaa85",
+            "flo-letterwork-20773002d5"
+          ],
+          [
+            "flo-letterwork-bb6bfe359f",
+            "flo-letterwork-2e0dc4b99c"
+          ]
+        ]
+      },
+      {
+        "name": "୫ · ଅପଠିତ ଅନୁଚ୍ଛେଦ",
+        "blocks": [
+          [
+            "flo-para-fcdbc6e4e0"
+          ],
+          [
+            "flo-para-e51b19a5a6"
+          ],
+          [
+            "flo-para-02fe9a3222"
+          ],
+          [
+            "flo-para-051563ed4b"
+          ],
+          [
+            "flo-para-2c2d9f9793"
+          ]
+        ]
+      }
+    ]
+  },
+  "SLE": {
+    "minutes": 150,
+    "note": "Prose and poetry 10. Two short responses at 2½ marks each plus a 5-mark report or summary. One of three essays 10. Letter or application 5, unseen comprehension 5 and five translations 10.",
+    "sections": [
+      {
+        "name": "ବସ୍ତୁନିଷ୍ଠ ପ୍ରଶ୍ନ",
+        "chapters": [
+          "nature",
+          "letter",
+          "gandhi",
+          "tiger",
+          "reaper",
+          "fest",
+          "beggar",
+          "air",
+          "song",
+          "school",
+          "judge",
+          "grain",
+          "jar",
+          "leave",
+          "tense",
+          "sent",
+          "agree",
+          "essay",
+          "translation",
+          "verbs",
+          "prep",
+          "letters",
+          "passage",
+          "phrasal",
+          "noun",
+          "clause",
+          "voice",
+          "speech"
+        ],
+        "mcq": 50,
+        "written": []
+      }
+    ],
+    "fixed": [
+      {
+        "name": "1 · Prose and poetry",
+        "blocks": [
+          [
+            "sle-letter-f43a3d9cfe",
+            "sle-gandhi-169497136a"
+          ],
+          [
+            "sle-nature-a2c3231f79",
+            "sle-reaper-3c1353c87e"
+          ]
+        ]
+      },
+      {
+        "name": "2 · Short responses and reporting",
+        "blocks": [
+          [
+            "sle-letter-0d8f281a96",
+            "sle-gandhi-3ce557b81d"
+          ],
+          [
+            "sle-reaper-aa018c0788",
+            "sle-song-a28635d4d6"
+          ],
+          [
+            "sle-translation-3be5fba893",
+            "sle-translation-18b6eb6d9a"
+          ]
+        ]
+      },
+      {
+        "name": "3 · Essay",
+        "blocks": [
+          [
+            "sle-essay-d906a7e1c1",
+            "sle-essay-2ec21758e1",
+            "sle-essay-44a2d40fcf"
+          ]
+        ]
+      },
+      {
+        "name": "4 · Letter or application",
+        "blocks": [
+          [
+            "sle-letters-af8f86bfb6",
+            "sle-letters-25936831fc"
+          ]
+        ]
+      },
+      {
+        "name": "4 · Unseen comprehension",
+        "blocks": [
+          [
+            "sle-passage-6c32857bff"
+          ],
+          [
+            "sle-passage-ba744fd845"
+          ],
+          [
+            "sle-passage-d6fa209462"
+          ],
+          [
+            "sle-passage-77609414a8"
+          ],
+          [
+            "sle-passage-ca26fb296b"
+          ]
+        ]
+      },
+      {
+        "name": "5 · Translation from Odia",
+        "blocks": [
+          [
+            "sle-translation-3a90684110"
+          ],
+          [
+            "sle-translation-9e168bdd66"
+          ],
+          [
+            "sle-translation-c37943a15f"
+          ],
+          [
+            "sle-translation-50bcd465b8"
+          ],
+          [
+            "sle-translation-740c3ffd0a"
+          ]
+        ]
+      }
+    ]
+  },
+  "TLH": {
+    "minutes": 150,
+    "note": "गद्य और पद्य से दो-दो उत्तर, प्रत्येक 5 अंक। अपठित अनुच्छेद, अनुवाद और निर्देशानुसार व्याकरण से पाँच-पाँच उत्तर, प्रत्येक 2 अंक।",
+    "sections": [
+      {
+        "name": "ବସ୍ତୁନିଷ୍ଠ ପ୍ରଶ୍ନ",
+        "chapters": [
+          "doha",
+          "man",
+          "sweet",
+          "gender",
+          "karak",
+          "trans",
+          "straw",
+          "bodh",
+          "vivek",
+          "adj",
+          "passage",
+          "moon",
+          "nest",
+          "thorn",
+          "gillu",
+          "verb",
+          "vocab",
+          "janani",
+          "affix"
+        ],
+        "mcq": 50,
+        "written": []
+      }
+    ],
+    "fixed": [
+      {
+        "name": "१ · गद्य",
+        "blocks": [
+          [
+            "tlh-bodh-e6db0c12d6",
+            "tlh-sweet-438d41d6d2"
+          ],
+          [
+            "tlh-vivek-4605bb0441",
+            "tlh-gillu-329de52608"
+          ]
+        ]
+      },
+      {
+        "name": "२ · पद्य",
+        "blocks": [
+          [
+            "tlh-man-522a7a7ea9",
+            "tlh-straw-c58235df87"
+          ],
+          [
+            "tlh-nest-ddbc284cd0",
+            "tlh-moon-863e0cf1c5"
+          ]
+        ]
+      },
+      {
+        "name": "३ · अपठित अनुच्छेद",
+        "blocks": [
+          [
+            "tlh-passage-b1d9b242ff"
+          ],
+          [
+            "tlh-passage-bc122056d9"
+          ],
+          [
+            "tlh-passage-e1159296a1"
+          ],
+          [
+            "tlh-passage-ce93c724ed"
+          ],
+          [
+            "tlh-passage-e58c5b381e"
+          ]
+        ]
+      },
+      {
+        "name": "४ · अनुवाद",
+        "blocks": [
+          [
+            "tlh-trans-be3582af66"
+          ],
+          [
+            "tlh-trans-79cad6422a"
+          ],
+          [
+            "tlh-trans-30d3ed1da3"
+          ],
+          [
+            "tlh-trans-b626a4e298"
+          ],
+          [
+            "tlh-trans-add5dfcc38"
+          ]
+        ]
+      },
+      {
+        "name": "५ · निर्देशानुसार उत्तर",
+        "blocks": [
+          [
+            "tlh-gender-f8bf4cec75"
+          ],
+          [
+            "tlh-verb-c8f8b7dc3f"
+          ],
+          [
+            "tlh-adj-bf972d1d0f"
+          ],
+          [
+            "tlh-affix-de14a4f690"
+          ],
+          [
+            "tlh-karak-449d76bdb4"
+          ]
+        ]
+      }
+    ]
+  },
+  "TLS": {
+    "minutes": 150,
+    "note": "गद्ये पद्ये च द्वे द्वे उत्तरे, प्रत्येकस्य पञ्च अङ्काः। निर्दिष्टानुच्छेदेषु, अनुवादे, वाक्यरचनायां च पञ्च पञ्च उत्तराणि, प्रत्येकस्य द्वौ अङ्कौ।",
+    "sections": [
+      {
+        "name": "ବସ୍ତୁନିଷ୍ଠ ପ୍ରଶ୍ନ",
+        "chapters": [
+          "upamanyu",
+          "child",
+          "asadhya",
+          "tyag",
+          "buddhi",
+          "stri",
+          "trans",
+          "sandhi",
+          "karak",
+          "jackal",
+          "rama",
+          "yash",
+          "dam",
+          "samas",
+          "yaksha",
+          "env",
+          "viveka",
+          "para",
+          "sarva",
+          "daan",
+          "ahimsa",
+          "flag",
+          "krit"
+        ],
+        "mcq": 50,
+        "written": []
+      }
+    ],
+    "fixed": [
+      {
+        "name": "१ · गद्यम्",
+        "blocks": [
+          [
+            "tls-upamanyu-55b9db4b13",
+            "tls-yaksha-f0022310f2"
+          ],
+          [
+            "tls-jackal-aefeda1648",
+            "tls-yaksha-7cc89da737"
+          ]
+        ]
+      },
+      {
+        "name": "२ · पद्यम्",
+        "blocks": [
+          [
+            "tls-rama-32256cd9e1",
+            "tls-env-cdcea074e0"
+          ],
+          [
+            "tls-rama-f2be7db6e0",
+            "tls-viveka-4ab029f1ad"
+          ]
+        ]
+      },
+      {
+        "name": "३ · अनुच्छेदाः",
+        "blocks": [
+          [
+            "tls-asadhya-cd5406ec77"
+          ],
+          [
+            "tls-yash-4aa1eb1218"
+          ],
+          [
+            "tls-dam-f101b77ef8"
+          ],
+          [
+            "tls-para-acf56a1037"
+          ],
+          [
+            "tls-daan-9e6fd52a0b"
+          ]
+        ]
+      },
+      {
+        "name": "४ · अनुवादः",
+        "blocks": [
+          [
+            "tls-trans-b95c0d476e"
+          ],
+          [
+            "tls-trans-c4f1993de7"
+          ],
+          [
+            "tls-trans-57e9c348f9"
+          ],
+          [
+            "tls-trans-12c49ad19b"
+          ],
+          [
+            "tls-trans-78e2f21c4f"
+          ]
+        ]
+      },
+      {
+        "name": "५ · वाक्यरचना",
+        "blocks": [
+          [
+            "tls-karak-dc95dbf3a7"
+          ],
+          [
+            "tls-karak-f112dbd19c"
+          ],
+          [
+            "tls-krit-42acc0ceac"
+          ],
+          [
+            "tls-sandhi-58c94e97df"
+          ],
+          [
+            "tls-karak-b2f503231c"
+          ]
+        ]
+      }
+    ]
   }
 }

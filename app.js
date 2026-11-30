@@ -177,6 +177,9 @@ function newExam(subject){
   if(mcqs.length!==sec.mcq)throw Error('Insufficient MCQs');
   sections.push({name:sec.name,mcqs,blocks});
  }
+ for(const sec of spec.fixed||[]){
+  sections.push({name:sec.name,mcqs:[],blocks:sec.blocks.map(ids=>[...ids])});
+ }
  exam={subject,sections,deadline:Date.now()+spec.minutes*60000,picks:{},texts:{},selected:{},self:{},finished:false};
  persist(mockKey,exam);render();
 }
@@ -196,19 +199,23 @@ function mockView(){
  if(!exam){
   const ready=Object.keys(blueprints);
   r.innerHTML=ready.map(s=>{const b=blueprints[s];return '<div class="panel"><h2>'+syllabus.subjects[s].name+'</h2><p>'+b.minutes+' ମିନିଟ୍ · 100 ଅଙ୍କ · 50 MCQ + 50 ଲିଖିତ</p><p>'+esc(b.note)+'</p><p>'+link(patternURL+'#page='+subpages[s],'ବୋର୍ଡର ଅଙ୍କ ବଣ୍ଟନ')+'</p><button class="mainbtn" data-startexam="'+s+'">ସମୟ ଗଣନା ସହ ଆରମ୍ଭ</button></div>';}).join('')+
-  '<p class="sub">ଅନ୍ୟ ବିଷୟର ପୂର୍ଣ୍ଣାଙ୍ଗ ପ୍ରଶ୍ନପତ୍ର ପ୍ରସ୍ତୁତି ବାକି। ସେଗୁଡ଼ିକର ପ୍ରଶ୍ନୋତ୍ତର ବିଷୟ ବିଭାଗରେ ଅଛି।</p>';return;
+  '<p class="sub">ପ୍ରତି ପତ୍ରର ସମୟ ଓ ଲିଖିତ ଅଂଶର ଅଙ୍କ ବୋର୍ଡ ଢାଞ୍ଚା ଅନୁସାରେ ଦିଆଯାଇଛି। MCQ ବାଛିବା କ୍ରମ ଅଭ୍ୟାସ ପାଇଁ ବଦଳେ।</p>';return;
  }
  const marks=examMark();
  const intro=exam.finished?'<div class="panel"><h2>ଅଭ୍ୟାସ ପରୀକ୍ଷା ଫଳ</h2><p>MCQ '+marks.obj+' / 50 · ଲିଖିତ ସ୍ୱମୂଲ୍ୟାୟନ '+marks.graded+' / '+marks.count+' ଉତ୍ତର।</p><b id="examtotal">'+(marks.graded===marks.count?'ମୋଟ '+(marks.obj+marks.subjective)+' / 100':'ଲିଖିତ ମୂଲ୍ୟାୟନ ସରିଲେ ମୋଟ ଅଙ୍କ ଦେଖାଯିବ।')+'</b><p><button id="resetexam">ନୂଆ ପରୀକ୍ଷା ବାଛନ୍ତୁ</button></p></div>':
  '<div class="examhead row"><span>'+syllabus.subjects[exam.subject].name+' · ଅବଶିଷ୍ଟ ସମୟ</span> <strong id="clock">'+timeText(exam.deadline-Date.now())+'</strong><button id="examfinish">ଉତ୍ତର ଜମା କରନ୍ତୁ</button><span id="finishconfirm"></span></div>';
  let objective=0,written=0;
  function numberWritten(){written++;return exam.subject==='MTH'?Math.ceil(written/2)+' ('+(written%2?'i':'ii')+')':written;}
- const objectiveHTML=exam.sections.map(sec=>'<h2>'+esc(sec.name)+' · MCQ</h2>'+sec.mcqs.map(id=>{const q=byId[id];return '<div class="exam-block" data-examq="'+id+'"><b>'+(++objective)+'. '+esc(q.prompt)+'</b>'+figure(q)+choices(q,'exam-'+id,exam.picks[id],exam.finished)+(exam.finished?answer(q,exam.picks[id]):'')+'</div>';}).join('')).join('');
- const writtenHTML=exam.sections.map((sec,s)=>'<h2>'+esc(sec.name)+' · ଲିଖିତ ଅଂଶ</h2>'+sec.blocks.map((pair,i)=>{
+ const objectiveHTML=exam.sections.filter(sec=>sec.mcqs.length).map(sec=>'<h2>'+esc(sec.name)+' · MCQ</h2>'+sec.mcqs.map(id=>{const q=byId[id];return '<div class="exam-block" data-examq="'+id+'"><b>'+(++objective)+'. '+esc(q.prompt)+'</b>'+figure(q)+choices(q,'exam-'+id,exam.picks[id],exam.finished)+(exam.finished?answer(q,exam.picks[id]):'')+'</div>';}).join('')).join('');
+ const writtenHTML=exam.sections.map((sec,s)=>(sec.blocks.length?'<h2>'+esc(sec.name)+' · ଲିଖିତ ଅଂଶ</h2>':'')+sec.blocks.map((pair,i)=>{
   const key=s+'-'+i,id=exam.selected[key]||pair[0],q=byId[id];
-  return '<div class="exam-block" data-slot="'+key+'"><b>'+numberWritten()+'. '+q.marks+' ଅଙ୍କ · ଦୁଇଟିରୁ ଗୋଟିଏ କରନ୍ତୁ</b>'+
-   (exam.finished?'':'<div class="choices">'+pair.map((x,j)=>'<label><input type="radio" data-alt="'+key+'" name="alt-'+key+'" value="'+x+'" '+(x===id?'checked':'')+'><span>'+(j?'ବିକଳ୍ପ B':'ବିକଳ୍ପ A')+' · '+esc(byId[x].prompt)+'</span></label>').join('')+'</div>')+
-   '<div class="written"><p>'+esc(q.prompt)+'</p>'+figure(q)+(exam.finished?'<div><b>ଆପଣଙ୍କ ଉତ୍ତର</b><p>'+esc(exam.texts[id]||'ଉତ୍ତର ଦିଆଯାଇନାହିଁ।')+'</p></div>'+answer(q)+'<label>ନିଜ ଅଙ୍କ (0 ରୁ '+q.marks+')<select data-self="'+key+'" class="short">'+options([['','ବାଛନ୍ତୁ'],...Array.from({length:q.marks+1},(_,v)=>[String(v),v])],String(exam.self[key]??''))+'</select></label>':
+  const passage=q.passage||'', firstInGroup=i===0||byId[sec.blocks[i-1][0]].passage!==passage;
+  const prompt=passage?q.prompt.slice(passage.length).trim():q.prompt;
+  const displayPassage=passage&&firstInGroup?'<p class="panel" lang="'+syllabus.subjects[exam.subject].lang+'">'+esc(passage)+'</p>':'';
+  const step=Number.isInteger(q.marks)?1:0.5;
+  return displayPassage+'<div class="exam-block" data-slot="'+key+'"><b>'+numberWritten()+'. '+q.marks+' ଅଙ୍କ'+(pair.length>1?' · '+pair.length+'ଟିରୁ ଗୋଟିଏ କରନ୍ତୁ':'')+'</b>'+
+   (exam.finished||pair.length===1?'':'<div class="choices">'+pair.map((x,j)=>'<label><input type="radio" data-alt="'+key+'" name="alt-'+key+'" value="'+x+'" '+(x===id?'checked':'')+'><span>'+('ବିକଳ୍ପ '+String.fromCharCode(65+j))+' · '+esc(byId[x].prompt)+'</span></label>').join('')+'</div>')+
+   '<div class="written"><p>'+esc(prompt)+'</p>'+figure(q)+(exam.finished?'<div><b>ଆପଣଙ୍କ ଉତ୍ତର</b><p>'+esc(exam.texts[id]||'ଉତ୍ତର ଦିଆଯାଇନାହିଁ।')+'</p></div>'+answer(q)+'<label>ନିଜ ଅଙ୍କ (0 ରୁ '+q.marks+')<select data-self="'+key+'" class="short">'+options([['','ବାଛନ୍ତୁ'],...Array.from({length:Math.round(q.marks/step)+1},(_,v)=>[String(v*step),v*step])],String(exam.self[key]??''))+'</select></label>':
     '<label>ନିଜ ଉତ୍ତର ଲେଖନ୍ତୁ<textarea rows="3" data-written="'+id+'">'+esc(exam.texts[id]||'')+'</textarea></label>')+'</div></div>';
  }).join('')).join('');
  r.innerHTML=intro+objectiveHTML+writtenHTML;
