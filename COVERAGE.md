@@ -25,7 +25,7 @@ Research snapshot, 30 November 2026. The register tracks all seven subjects from
 |:---|:---|:---|---:|---:|
 | First Language Odia | 2018, 2022, 2023, 2024, 2025, 2026 | 2018, 2022, 2023, 2024, 2025, 2026 | 46 | 172 |
 | English | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 142 | 191 |
-| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 43 | 200 |
+| Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 185 | 231 |
 | General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 78 | 241 |
 | Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 63 | 242 |
 | Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 142 |
@@ -69,9 +69,9 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2025 | SLE | [english-sle-ar-axr-15-set-d-2025](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-english-sle-ar-axr-15-set-d-2025.pdf) | scan, annual | 6 | 5 |
 | 2025 | TLH, TLS | [hindi-sanskrit-ar-axr-10-11-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-ar-axr-10-11-set-a-2025.pdf) | scan, annual | 15 | 6 |
 | 2025 | TLH, TLS | [hindi-sanskrit-tl-ar-10-and-11-set-b-2025](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-tl-ar-10-and-11-set-b-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hindi-sanskrit-tl-ar-10-and-11-set-b-2025.pdf) | scan, annual | 19 | 3 |
-| 2025 | MTH | [mathematics-mth-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.pdf) | scan, annual | 15 | 4 |
-| 2025 | MTH | [mathematics-mth-ar-axr-15-set-b-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.pdf) | scan, annual | 15 | 2 |
-| 2025 | MTH | [mathematics-mth-ar-axr-15-set-d-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.pdf) | scan, annual | 15 | 2 |
+| 2025 | MTH | [mathematics-mth-ar-axr-15-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-a-2025.pdf) | scan, annual | 15 | 50 |
+| 2025 | MTH | [mathematics-mth-ar-axr-15-set-b-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-b-2025.pdf) | scan, annual | 15 | 50 |
+| 2025 | MTH | [mathematics-mth-ar-axr-15-set-d-2025](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-d-2025.pdf) | scan, annual | 15 | 50 |
 | 2025 | FLO | [odia-flo-ar-01-set-a-2025](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2025.pdf) | scan, annual | 11 | 3 |
 | 2025 | FLO | [odia-flo-ar-01-set-b-2025](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-b-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-b-2025.pdf) | scan, annual | 11 | 2 |
 | 2025 | FLO | [odia-flo-ar-01-set-d-2025](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2025.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-d-2025.pdf) | scan, annual | 11 | 1 |

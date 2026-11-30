@@ -69,7 +69,7 @@ def main():
         assert (c['status'] == 'Scan located') == any(papers[i]['status'] == 'scan' for i in relevant)
         assert (c['status'] == 'Regular sitting cancelled') == (c['year'] == 2021)
     assert read('sources')['verifiedQuestionCount'] == len(questions)
-    print(f'Validated {len(questions)} reviewed locations, {len(practice)} practice questions, {len(cells)} subject/year records.')
+    print(f'Validated {len(questions)} reviewed locations, {len(practice)} legacy practice records, {len(cells)} subject/year records.')
 
 
 if __name__ == '__main__':

@@ -1,5 +1,6 @@
 """Recalculate selected worked answers and count atoms in neutral equations in model answers."""
 import itertools
+import math
 import re
 from collections import Counter
 from fractions import Fraction
@@ -61,5 +62,30 @@ def check(bank):
     for qid, targets in values.items():
         for target in targets:
             assert target in qmap[qid], (qid, target)
-    return len(equations), len(values)
-
+    # Check the displayed option itself, after shuffling, against independent calculations.
+    items = {q['id']: q for q in bank['MTH']}
+    coin_count = next(x for x in range(19) if 5*x + 2*(18-x) == 60)
+    divisors = [x for x in range(1,19) if 18 % x == 0]
+    scale = Fraction(5,12)
+    results = {
+        'mth-linear-2fd4055281': str(coin_count),
+        'mth-ap-53fdc584a5': str(sum(n % 9 == 0 for n in range(120,311))),
+        'mth-stats-28531d26db': str(Fraction(sum(divisors),len(divisors))),
+        'mth-stats-a6a9803d31': str(3*24-2*26),
+        'mth-prob-5816a10446': str(1-Fraction(3,8)-Fraction(1,4)),
+        'mth-similar-d9259286ef': f'{36*scale} ସେମି',
+        'mth-similar-1d3d1fbe49': f'{8*Fraction(15,10)} ସେମି',
+        'mth-similar-ffe1a0cde9': f'{math.isqrt(4*16)} ସେମି',
+        'mth-tangent-1c55f26b5b': f'{90-72//2}°',
+        'mth-circle-381526873f': f'{96//2}° ଓ {(360-96)//2}°',
+        'mth-trig-8c689fbb2a': f'{round(18*math.sin(math.radians(30)))} ମିଟର',
+        'mth-trig-175cfd1af2': f'{(45+30)/2}°',
+        'mth-similar-1f08ce9f1f': f'{next(x for x in range(1,10) if x*(x+5)==36)} ସେମି',
+        'mth-measure-621ea80321': f'{Fraction(22,7)*14**2} ବର୍ଗ ମିଟର',
+        'mth-measure-f7f138b50d': f'{96//(3+4+5)} ସେମି',
+        'mth-measure-32fd8fcfd7': f'{2*3*(5+5)+2*3**2}π ବର୍ଗ ସେମି',
+    }
+    for qid,value in results.items():
+        item=items[qid]
+        assert item['options'][item['correct']] == value, (qid,value)
+    return len(equations), len(values)+len(results)

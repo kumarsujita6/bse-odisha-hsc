@@ -141,5 +141,5 @@ try:
     run()
 finally:
     server.shutdown()
-print('PASS: 10 views, 7 subject banks, chapter navigation and tracking, combined filters, search, references, repeat evidence, persistent bookmarks and answers, print, all-subject quizzes, 100-mark timed mock, alternative selection, reload, expiry, scoring and mobile layout.')
+print('PASS: 10 views, 7 subject banks, chapter navigation and tracking, combined filters, search, references, repeat evidence, persistent bookmarks and answers, print, all-subject quizzes, seven 100-mark timed mocks, alternative selection, reload, expiry, scoring and mobile layout.')
 

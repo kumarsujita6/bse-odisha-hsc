@@ -37,7 +37,8 @@ def inspect():
     ids, prompts, linked = set(), set(), set()
     for s in TARGET:
         bank[s] = read('bank/'+s)
-        assert set(chapters[s])==set(keywords[s])
+        assert len(bank[s])>=TARGET[s], (s,'below the agreed subject target')
+        assert set(chapters[s])==set(keywords[s])=={q['chapter'] for q in bank[s]}, (s,'missing chapter coverage')
         for q in bank[s]:
             msg = q['id']
             assert msg not in ids, f'Duplicate ID {msg}'
@@ -75,6 +76,7 @@ def inspect():
                 assert len(ys)>=2 and chapters[s][q['chapter']]['scope']=='exam',msg
             if q['priority']=='very': assert len(ys)>=3 and max(ys)>=2025,msg
             if q.get('family'): assert all(history[r].get('similar')==q['family'] for r in refs),msg
+    assert set(read('mock'))==set(TARGET), 'Missing mock subject'
     for s,b in read('mock').items():
         assert b['minutes']>0
         sections=b['sections']; covered=set(); total_mcq=total_written=0
@@ -109,22 +111,32 @@ def inspect():
                 total_written+=weights.pop()
         assert (total_mcq,total_written)==(50,50)
     representatives=[q for subject in bank.values() for q in subject]
+    for key, rows in groups['similar'].items():
+        if len(years(rows))>=2:
+            assert any(q.get('family')==key and {h['id'] for h in rows} <= set(q.get('evidence',[])) for q in representatives), ('Missing specific family or source',key)
+    for key, rows in groups['exact'].items():
+        if len(years(rows))>=2:
+            assert any(q.get('family') and {h['id'] for h in rows} <= set(q.get('evidence',[])) for q in representatives), ('Missing exact family or source',key)
     for topic,rows in groups['topic'].items():
         if len(years(rows))>=2:
             assert any(q.get('topic')==topic for q in representatives), ('Missing concept example',topic)
     for item in history.values():
         for field in ('answerSource','additionalAnswerSource'):
             if item.get(field):assert valid_web(item[field]),item['id']
+        if item.get('sameSittingItem'):
+            other=history[item['sameSittingItem']]
+            assert other['paper']!=item['paper'] and papers[other['paper']]['year']==papers[item['paper']]['year'], item['id']
+            assert other['topic']==item['topic'] and other.get('answerKey')==item.get('answerKey'),item['id']
         state=item.get('reviewStatus')
         if state:
-            assert state in {'checked','qualified','ungradeable'} and item.get('optionReview'),item['id']
+            assert state in {'checked','qualified','ungradeable','unresolved'} and item.get('optionReview'),item['id']
             assert bool(item.get('keyNote')) == (state!='checked'),item['id']
-            assert (item.get('answerKey') in set('ABCD')) == (state!='ungradeable'),item['id']
+            assert (item.get('answerKey') in set('ABCD')) == (state not in {'ungradeable','unresolved'}),item['id']
     check_worked_answers(bank)
     return bank,chapters,papers,history,groups,years,linked
 
 def counts_for_priority(item):
-    return item.get('reviewStatus') not in {'qualified', 'ungradeable'}
+    return item.get('reviewStatus') not in {'qualified', 'ungradeable', 'unresolved'}
 
 def numbered(hs, p):
     if not p.get('reviewRange'):
@@ -161,7 +173,7 @@ def register():
     out+=['| **Total** | '+' | '.join(str(sum(v[i] for v in table.values())) for i in range(7))+' |','',
         f'{len(acquired)} historical-source PDFs were acquired ({sum(p["pages"] for p in acquired)} pages). {len(eligible)} qualifying files contain {sum(p["pages"] for p in eligible)} pages. {len(history)} historical locations have been indexed. {len(linked)} distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.','',
         f'The underlying register contains {exact} cross-year exact group, {similar} specific similar families (including overlap with the exact group), and {concepts} granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.','',
-        f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
+        f'{reviews["checked"]} original MCQs record an independently checked choice with no qualification. {reviews["qualified"]} carry a qualified choice and an explanation, and {reviews["ungradeable"]} have no single defensible choice as printed. {reviews["unresolved"]} source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the {len(forecast)} selected exercises, {supported} draw on specific eligible historical evidence and {len(forecast)-supported} are curriculum selections.','',
         '## Remaining historical review','',
         'The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, duplicate or omit printed questions, and cannot be subtracted from location counts. Handwritten ticks are not an answer key. The table distinguishes checked number ranges from partially indexed files. For a partial file, the suggested page is the first interior PDF page without a location. Recheck previously indexed pages and the cover or first page for additional items before calling any booklet complete.','',
         '| File | Pages | Indexed locations | Pages with an indexed location | Verified range or next step |',
@@ -174,6 +186,7 @@ def register():
         out.append('| '+' | '.join(map(str,[p['id'],p['pages'],len(hs),', '.join(map(str,pp)) or 'None',task]))+' |')
     out+=['','The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.','',
         'Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.','',
+        'All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked. The file records the original number and page in each set, including re-ordered items used to decipher faint signs and figures. They represent one examination year. The question about an authority for following distance still needs a textbook attribution. The inventory covers questions 1 to 50 in each booklet, while the archive PDFs omit the final printed page after the questions.','',
         '## Chapter coverage','',
         '| Subject | Chapter or teaching unit | Current items | Board scope |','| --- | --- | ---: | --- |']
     for s,ch in chapters.items():

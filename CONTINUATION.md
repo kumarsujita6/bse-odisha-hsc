@@ -6,18 +6,18 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | FLO | 172 | 150 | 50 | 122 | 57 | 27 | 27 |
 | SLE | 191 | 150 | 82 | 109 | 87 | 29 | 29 |
-| MTH | 200 | 200 | 52 | 148 | 35 | 13 | 13 |
+| MTH | 231 | 200 | 88 | 143 | 68 | 13 | 13 |
 | GSC | 241 | 200 | 135 | 106 | 70 | 20 | 20 |
 | SSC | 242 | 200 | 138 | 104 | 79 | 20 | 20 |
 | TLS | 142 | 100 | 51 | 91 | 47 | 23 | 23 |
 | TLH | 181 | 100 | 93 | 88 | 78 | 19 | 19 |
-| **Total** | 1369 | 1100 | 601 | 768 | 453 | 151 | 151 |
+| **Total** | 1400 | 1100 | 637 | 763 | 486 | 151 | 151 |
 
-68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 463 historical locations have been indexed. 253 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 605 historical locations have been indexed. 407 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
-The underlying register contains 1 cross-year exact group, 9 specific similar families (including overlap with the exact group), and 48 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
+The underlying register contains 1 cross-year exact group, 15 specific similar families (including overlap with the exact group), and 51 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
 
-162 original MCQs record an independently checked choice with no qualification. 26 carry a qualified choice and an explanation, and 16 have no single defensible choice as printed. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified or ungradeable source items supply context only. Of the 453 selected exercises, 195 draw on specific eligible historical evidence and 258 are curriculum selections.
+310 original MCQs record an independently checked choice with no qualification. 29 carry a qualified choice and an explanation, and 16 have no single defensible choice as printed. 3 source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 486 selected exercises, 240 draw on specific eligible historical evidence and 246 are curriculum selections.
 
 ## Remaining historical review
 
@@ -43,11 +43,11 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | history-social-science-part-1-ar-17-set-d-2026 | 8 | 25 | 2, 3, 4, 5, 6, 7, 8 | All printed items 1 to 25 indexed |
 | life-science-gsc-part-1-ar-axr-15-set-a-2026 | 10 | 25 | 2, 3, 4, 5, 6, 7, 8, 9, 10 | All printed items 26 to 50 indexed |
 | mathematics-ar-axr-15-mth-set-d-2024 | 15 | 3 | 3 | Review p. 2, then recheck partial pages |
-| mathematics-mth-ar-axr-15-set-a-2025 | 15 | 4 | 6 | Review p. 2, then recheck partial pages |
-| mathematics-mth-ar-axr-15-set-b-2025 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-a-2025 | 15 | 50 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | All printed items 1 to 50 indexed |
+| mathematics-mth-ar-axr-15-set-b-2025 | 15 | 50 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | All printed items 1 to 50 indexed |
 | mathematics-mth-ar-axr-15-set-c-2024 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
 | mathematics-mth-ar-axr-15-set-d-2023 | 13 | 2 | 2 | Review p. 3, then recheck partial pages |
-| mathematics-mth-ar-axr-15-set-d-2025 | 15 | 2 | 2 | Review p. 3, then recheck partial pages |
+| mathematics-mth-ar-axr-15-set-d-2025 | 15 | 50 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | All printed items 1 to 50 indexed |
 | mathematics-mth-part-1-ar-15-set-a-2026 | 15 | 1 | 2 | Review p. 3, then recheck partial pages |
 | mathematics-mth-part-1-ar-axr-16-set-b-2026 | 22 | 2 | 2 | Review p. 3, then recheck partial pages |
 | mathematics-mth-part-2-ar-15-set-a-2026 | 12 | 22 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | Recheck numbered items and page 1 |
@@ -82,6 +82,8 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 The 2024 English Set C objective booklet now has all 50 numbered locations. The 18 newly indexed items on PDF pages 3, 4 and 6 have the original option letter and scan-review note in the machine-readable register. Questions 37 and 38 have context-sensitive tense choices. Each practice equivalent supplies an explicit context. The 2025 English Set A objective booklet also has all 50 numbered locations. All 24 newly indexed stems and choice sets on pages 2, 4, 5 and 6 were read from the scan. Questions 43 and 44 have no valid answer to the printed instruction. Other ambiguous grammar items have individual notes. The separate 2026 Set C Physical Science and Life Science scans now account for all 50 printed MCQs. The cover on each file says Set A. Interior codes and the combined Set C booklet identify the actual set. Misworded, ambiguous or outdated source items carry individual annotations and independent practice versions. The 22 locators in the 2026 Mathematics Set A written booklet have independently worded practice counterparts, including different numerical data or related proof tasks.
 
 Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.
+
+All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked. The file records the original number and page in each set, including re-ordered items used to decipher faint signs and figures. They represent one examination year. The question about an authority for following distance still needs a textbook attribution. The inventory covers questions 1 to 50 in each booklet, while the archive PDFs omit the final printed page after the questions.
 
 ## Chapter coverage
 
@@ -143,18 +145,18 @@ Both parts of the 2026 Social Science Set D objective booklet have been checked 
 | SLE | Adverb Clauses | 8 | exam |
 | SLE | The Passive | 7 | exam |
 | SLE | Direct and Indirect Speech | 6 | exam |
-| MTH | ସରଳ ସହସମୀକରଣ | 19 | exam |
-| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 23 | exam |
-| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 18 | exam |
-| MTH | ସମାନ୍ତର ପ୍ରଗତି | 17 | exam |
+| MTH | ସରଳ ସହସମୀକରଣ | 21 | exam |
+| MTH | ଦ୍ୱିଘାତ ସମୀକରଣ | 24 | exam |
+| MTH | ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି | 19 | exam |
+| MTH | ସମାନ୍ତର ପ୍ରଗତି | 19 | exam |
 | MTH | ସମ୍ଭାବ୍ୟତା | 15 | exam |
-| MTH | ପରିସଂଖ୍ୟାନ | 20 | exam |
-| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 7 | exam |
-| MTH | ବୃତ୍ତ | 16 | exam |
-| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 11 | exam |
-| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 11 | exam |
-| MTH | ତ୍ରିକୋଣମିତି | 15 | exam |
-| MTH | ପରିମିତି | 21 | exam |
+| MTH | ପରିସଂଖ୍ୟାନ | 23 | exam |
+| MTH | ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା | 9 | exam |
+| MTH | ବୃତ୍ତ | 18 | exam |
+| MTH | ବୃତ୍ତର ସ୍ପର୍ଶକ | 14 | exam |
+| MTH | ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ | 15 | exam |
+| MTH | ତ୍ରିକୋଣମିତି | 22 | exam |
+| MTH | ପରିମିତି | 25 | exam |
 | MTH | ଅଙ୍କନ | 7 | exam |
 | GSC | ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ରାସାୟନିକ ସମୀକରଣ | 18 | exam |
 | GSC | ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ | 15 | exam |

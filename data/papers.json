@@ -507,11 +507,18 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 4,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 15
     },
-    "pageTextDigest": "6ea296fc564094f48747ec3fab708b0c35fa65ef6cf14c6115390a912a3da37e"
+    "pageTextDigest": "6ea296fc564094f48747ec3fab708b0c35fa65ef6cf14c6115390a912a3da37e",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025",
@@ -527,11 +534,18 @@
     "status": "scan",
     "part": "I",
     "set": "B",
-    "reviewedItems": 2,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 15
     },
-    "pageTextDigest": "527b45a0bf3108b687b5ca2d5fc7b6886932820b55f8cdf87eb2b3c9a6bd246c"
+    "pageTextDigest": "527b45a0bf3108b687b5ca2d5fc7b6886932820b55f8cdf87eb2b3c9a6bd246c",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-c-2024",
@@ -587,11 +601,18 @@
     "status": "scan",
     "part": "I",
     "set": "D",
-    "reviewedItems": 2,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 15
     },
-    "pageTextDigest": "40c760880aaabcc3ad3e2fdb8dda092f6ad0065741c3c15b98d43e75b6eddc86"
+    "pageTextDigest": "40c760880aaabcc3ad3e2fdb8dda092f6ad0065741c3c15b98d43e75b6eddc86",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "mathematics-mth-part-1-ar-15-set-a-2026",

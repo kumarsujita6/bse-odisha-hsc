@@ -1123,5 +1123,240 @@
     "subject": "TLH",
     "chapter": "उपसर्ग और प्रत्यय",
     "topic": "Feminine suffix in anuja"
+  },
+  "mth-coincident-lines": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Coincident straight lines"
+  },
+  "mth-parallel-lines": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Distinct parallel straight lines"
+  },
+  "mth-coin-count": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Two coin denominations and a given total"
+  },
+  "mth-fraction-system": {
+    "subject": "MTH",
+    "chapter": "ସରଳ ସହସମୀକରଣ",
+    "topic": "Change the numerator and denominator separately"
+  },
+  "mth-root-sum": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Roots and coefficients of a quadratic"
+  },
+  "mth-squared-roots": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Forming an equation for the squared roots"
+  },
+  "mth-discriminant": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Sign of the discriminant and real roots"
+  },
+  "mth-sum-equals-product": {
+    "subject": "MTH",
+    "chapter": "ଦ୍ୱିଘାତ ସମୀକରଣ",
+    "topic": "Equal numerical values of the sum and product of the roots"
+  },
+  "mth-first-negative": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Crossing zero in a decreasing arithmetic progression"
+  },
+  "mth-count-multiples": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Counting multiples in an integer interval"
+  },
+  "mth-right-triangle-ap": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Testing an arithmetic progression claim about right triangles"
+  },
+  "mth-probability-partition": {
+    "subject": "MTH",
+    "chapter": "ସମ୍ଭାବ୍ୟତା",
+    "topic": "Remaining probability in a partition"
+  },
+  "mth-empty-event": {
+    "subject": "MTH",
+    "chapter": "ସମ୍ଭାବ୍ୟତା",
+    "topic": "Probability of an impossible event"
+  },
+  "mth-die-prime": {
+    "subject": "MTH",
+    "chapter": "ସମ୍ଭାବ୍ୟତା",
+    "topic": "Prime outcomes of a fair die"
+  },
+  "mth-divisor-mean": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "Arithmetic mean of the positive factors"
+  },
+  "mth-empirical-mode": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "Empirical relation among the three averages"
+  },
+  "mth-cumulative-difference": {
+    "subject": "MTH",
+    "chapter": "ପରିସଂଖ୍ୟାନ",
+    "topic": "Recover a class frequency from cumulative frequencies"
+  },
+  "mth-centroid": {
+    "subject": "MTH",
+    "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+    "topic": "Centroid as the mean of the three vertex coordinates"
+  },
+  "mth-missing-endpoint": {
+    "subject": "MTH",
+    "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+    "topic": "Missing endpoint from a midpoint"
+  },
+  "mth-following-distance": {
+    "subject": "MTH",
+    "chapter": "ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା",
+    "topic": "Following distance and the source of road-safety guidance"
+  },
+  "mth-emergency-vehicle": {
+    "subject": "MTH",
+    "chapter": "ସଡ଼କ ସୁରକ୍ଷା ଶିକ୍ଷା",
+    "topic": "Identifying failure to give way to an emergency vehicle"
+  },
+  "mth-collinearity": {
+    "subject": "MTH",
+    "chapter": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି",
+    "topic": "Determine an unknown coordinate for collinearity"
+  },
+  "mth-algebraic-ap": {
+    "subject": "MTH",
+    "chapter": "ସମାନ୍ତର ପ୍ରଗତି",
+    "topic": "Arithmetic progression with algebraic terms"
+  },
+  "mth-parallel-segments": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Proportional division by a line parallel to a side"
+  },
+  "mth-parallel-scale": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "A parallel segment and the scale of similar triangles"
+  },
+  "mth-similar-sides-product": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Similarity with a common angle"
+  },
+  "mth-similar-perimeters": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Scaling a perimeter by the side ratio"
+  },
+  "mth-similar-area": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Scaling areas of similar triangles"
+  },
+  "mth-tangent-chord-central": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "Tangent and chord determine a central angle"
+  },
+  "mth-arc-vertex": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତ",
+    "topic": "Choose the vertex on the complementary arc"
+  },
+  "mth-diameter-diagonals": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତ",
+    "topic": "Classifying a cyclic quadrilateral with diagonal diameters"
+  },
+  "mth-tangent-secant-angle": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "Tangent, diameter and a secant angle"
+  },
+  "mth-excircle-perimeter": {
+    "subject": "MTH",
+    "chapter": "ବୃତ୍ତର ସ୍ପର୍ଶକ",
+    "topic": "Excircle tangent lengths and a triangle’s perimeter"
+  },
+  "mth-complementary-acute": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Sum of the acute angles in a right triangle"
+  },
+  "mth-special-angle-identity": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Compare standard-angle expressions with a Pythagorean identity"
+  },
+  "mth-opposite-hyp": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Identify the opposite side from the hypotenuse and angle"
+  },
+  "mth-obtuse-cos": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Cosine of a supplementary-to-complement angle"
+  },
+  "mth-tan-sum-difference": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Recovering angles from the tangents of their sum and difference"
+  },
+  "mth-sine-addition": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Divide the sine addition formula by the product of cosines"
+  },
+  "mth-supplement-cot": {
+    "subject": "MTH",
+    "chapter": "ତ୍ରିକୋଣମିତି",
+    "topic": "Square of the cotangent of supplementary angles"
+  },
+  "mth-altitude-projection": {
+    "subject": "MTH",
+    "chapter": "ଜ୍ୟାମିତିରେ ସାଦୃଶ୍ୟ",
+    "topic": "Leg squared equals hypotenuse times its adjacent projection"
+  },
+  "mth-circle-perimeter-area": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Area from circumference"
+  },
+  "mth-arc-angle": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Central angle from arc length"
+  },
+  "mth-cone-ratio-volume": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Cone radius from an aspect ratio and volume"
+  },
+  "mth-hemisphere-total": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Surface area of a solid hemisphere including its base"
+  },
+  "mth-prism-lateral": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "Height of a right prism from lateral surface area"
+  },
+  "mth-stacked-cylinders": {
+    "subject": "MTH",
+    "chapter": "ପରିମିତି",
+    "topic": "External area of two equal cylinders joined at a base"
   }
 }
