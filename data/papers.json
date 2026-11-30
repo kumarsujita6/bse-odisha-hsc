@@ -1043,11 +1043,18 @@
     "status": "scan",
     "part": "I",
     "set": "A",
-    "reviewedItems": 7,
+    "reviewedItems": 50,
     "extraction": {
       "OCR": 10
     },
-    "pageTextDigest": "9b93238b8a6f342716339c1b0532c6680ecb5daa2721f3d48dfdb22628c5262b"
+    "pageTextDigest": "9b93238b8a6f342716339c1b0532c6680ecb5daa2721f3d48dfdb22628c5262b",
+    "reviewRange": [
+      1,
+      50
+    ],
+    "coverPages": [
+      1
+    ]
   },
   {
     "id": "science-general-ar-16-gsc-set-b-2024",

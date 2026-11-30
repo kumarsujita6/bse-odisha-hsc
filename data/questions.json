@@ -1683,7 +1683,12 @@
     "topic": "env",
     "marks": 1,
     "summary": "जीवनस्य आधारभूतस्य तत्त्वस्य चयनम्।",
-    "similar": "basis-of-life"
+    "similar": "basis-of-life",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=60",
+    "answerKey": "B",
+    "originalFinding": "The question asks for the element identified as the basis of life. Vayu, air, is B in this set and D in the 2024 set.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "reviewStatus": "checked"
   },
   {
     "id": "hindi-sanskrit-ar-axr-10-11-set-b-2026:TLH:1",
@@ -1809,54 +1814,84 @@
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 2,
     "number": "2",
-    "topic": "upamanyu",
+    "topic": "tls-boon",
     "marks": 1,
-    "summary": "गुरुणा शिष्याय प्रदत्तस्य वरस्य आशयः।"
+    "summary": "Recipient of the teacher's blessing of knowledge.",
+    "originalFinding": "The blessing is addressed to the disciple Upamanyu.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=15",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:3",
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 2,
     "number": "3",
-    "topic": "upamanyu",
+    "topic": "tls-well",
     "marks": 1,
-    "summary": "उपमन्योः पतनस्थानस्य परिचयः।"
+    "summary": "Exact place into which Upamanyu fell.",
+    "originalFinding": "He falls into a well in the forest. The precise answer is C despite the handwritten mark at B.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=14",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:4",
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 2,
     "number": "4",
-    "topic": "jackal",
+    "topic": "tls-jackal-rescue",
     "marks": 1,
-    "summary": "शृगालशिशुं प्राप्तवतः प्राणिनः परिचयः।"
+    "summary": "Animal that brought the jackal cub home.",
+    "originalFinding": "The male lion finds the cub and carries it home.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=24",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:6",
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 2,
     "number": "6",
-    "topic": "jackal",
+    "topic": "tls-elephant-flight",
     "marks": 1,
-    "summary": "सिंहस्य गृहे वर्धितस्य शिशोः परिचयः।"
+    "summary": "The cub's reaction to an elephant.",
+    "originalFinding": "It is the jackal cub that runs home, not one of the lions.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=24",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:8",
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 3,
     "number": "8",
-    "topic": "viveka",
+    "topic": "tls-narendra-curious",
     "marks": 1,
-    "summary": "बाल्यात् ज्ञानपिपासोः पात्रस्य परिचयः।"
+    "summary": "Narendra's thirst for knowledge in childhood.",
+    "originalFinding": "Narendra, later Vivekananda, is described as thirsty for knowledge from childhood.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=47",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:9",
     "paper": "sanskrit-tlh-tls-11-set-a-2024",
     "page": 3,
     "number": "9",
-    "topic": "viveka",
+    "topic": "tls-human-dharma",
     "marks": 1,
-    "summary": "विवेकानन्दस्य विश्वभ्रमणस्य प्रयोजनम्।"
+    "summary": "The message Vivekananda spread according to the prescribed lesson.",
+    "originalFinding": "The prose specifically names human dharma, so D is supported by the textbook.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=48",
+    "reviewStatus": "checked"
   },
   {
     "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:12",
@@ -1865,8 +1900,13 @@
     "number": "12",
     "topic": "env",
     "marks": 1,
-    "summary": "जीवनस्य आधारभूतस्य तत्त्वस्य चयनम्।",
-    "similar": "basis-of-life"
+    "summary": "Element identified as the basis of life.",
+    "similar": "basis-of-life",
+    "originalFinding": "The textbook explicitly identifies air. The two annual papers have different distractors.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=60",
+    "reviewStatus": "checked"
   },
   {
     "id": "8tls-portal-1-2018:TLS:1",
@@ -5810,8 +5850,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "A",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:24",
-    "similar": "unknown-collinear-ordinate"
+    "similar": "unknown-collinear-ordinate",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:24"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:9",
@@ -5825,8 +5865,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:23",
-    "answerSource": "https://www.indiacode.nic.in/bitstream/123456789/19009/1/aaa1988___59.pdf"
+    "answerSource": "https://www.indiacode.nic.in/bitstream/123456789/19009/1/aaa1988___59.pdf",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:23"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:10",
@@ -5952,9 +5992,9 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "keyNote": "The printed question does not distinguish legal authority from advisory guidance. An official board key or explicit textbook attribution for the named body is still needed.",
     "reviewStatus": "unresolved",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:22",
     "answerSource": "https://morth.gov.in/sites/default/files/Motor-Vehicle-Driving-Regulation-2017.pdf",
-    "answerUnresolved": true
+    "answerUnresolved": true,
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:22"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:19",
@@ -6094,8 +6134,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:46",
-    "similar": "arc-central-angle"
+    "similar": "arc-central-angle",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:46"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:29",
@@ -6109,8 +6149,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "D",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:7",
-    "similar": "negative-discriminant"
+    "similar": "negative-discriminant",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:7"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:30",
@@ -6279,8 +6319,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "B",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:1",
-    "similar": "coincident-lines"
+    "similar": "coincident-lines",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:1"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:42",
@@ -6308,8 +6348,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "A",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:44",
-    "similar": "leg-projection"
+    "similar": "leg-projection",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:44"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:44",
@@ -6365,8 +6405,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:11",
-    "similar": "right-triangle-ap"
+    "similar": "right-triangle-ap",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:11"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-b-2025:MTH:48",
@@ -6450,9 +6490,9 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "keyNote": "The printed question does not distinguish legal authority from advisory guidance. An official board key or explicit textbook attribution for the named body is still needed.",
     "reviewStatus": "unresolved",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:22",
     "answerSource": "https://morth.gov.in/sites/default/files/Motor-Vehicle-Driving-Regulation-2017.pdf",
-    "answerUnresolved": true
+    "answerUnresolved": true,
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:22"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:6",
@@ -6466,8 +6506,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:23",
-    "answerSource": "https://www.indiacode.nic.in/bitstream/123456789/19009/1/aaa1988___59.pdf"
+    "answerSource": "https://www.indiacode.nic.in/bitstream/123456789/19009/1/aaa1988___59.pdf",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:23"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:7",
@@ -6537,8 +6577,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "B",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:1",
-    "similar": "coincident-lines"
+    "similar": "coincident-lines",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:1"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:12",
@@ -6735,8 +6775,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:11",
-    "similar": "right-triangle-ap"
+    "similar": "right-triangle-ap",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:11"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:26",
@@ -6764,8 +6804,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "D",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:7",
-    "similar": "negative-discriminant"
+    "similar": "negative-discriminant",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:7"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:28",
@@ -6863,8 +6903,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "A",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:24",
-    "similar": "unknown-collinear-ordinate"
+    "similar": "unknown-collinear-ordinate",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:24"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:35",
@@ -6962,8 +7002,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "A",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:44",
-    "similar": "leg-projection"
+    "similar": "leg-projection",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:44"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:42",
@@ -7019,8 +7059,8 @@
     "optionReview": "The printed question, values and option order were compared with the parallel 2025 booklet. This is the same annual sitting.",
     "answerKey": "C",
     "reviewStatus": "checked",
-    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:46",
-    "similar": "arc-central-angle"
+    "similar": "arc-central-angle",
+    "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:46"
   },
   {
     "id": "mathematics-mth-ar-axr-15-set-d-2025:MTH:46",
@@ -7091,5 +7131,584 @@
     "answerKey": "B",
     "reviewStatus": "checked",
     "sameSittingItem": "mathematics-mth-ar-axr-15-set-a-2025:MTH:47"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:1",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "1",
+    "marks": 1,
+    "page": 2,
+    "topic": "tls-sight",
+    "summary": "Restoration of sight in Upamanyu's story.",
+    "originalFinding": "It is Upamanyu who regains his sight; the Ashvins help him.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=15",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:5",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "5",
+    "marks": 1,
+    "page": 2,
+    "topic": "tls-jackal-duty",
+    "summary": "Refusing a wrongful act in peril.",
+    "originalFinding": "The injunction applies even at the cost of one's life.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=24",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:7",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "7",
+    "marks": 1,
+    "page": 3,
+    "topic": "tls-earth-descent",
+    "summary": "Earth as the destination of the great souls.",
+    "originalFinding": "The question asks where they descend; the locative meaning is on earth.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=47",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:10",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "10",
+    "marks": 1,
+    "page": 3,
+    "topic": "tls-earth-prakriti",
+    "summary": "The element called prakriti in the lesson.",
+    "originalFinding": "The prescribed sentence identifies the earth with prakriti.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=60",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:11",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "11",
+    "marks": 1,
+    "page": 3,
+    "topic": "tls-gita-food",
+    "summary": "Source of the verse on food and living beings.",
+    "originalFinding": "The quotation is from the Bhagavad Gita, 3.14.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=60",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:13",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "13",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-count-teeth",
+    "summary": "Identity of the child counting teeth.",
+    "originalFinding": "The child is Sarvadamana; the teeth belong to a lion cub.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=67",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:14",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "14",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-puru-lineage",
+    "summary": "The child's Puru lineage.",
+    "originalFinding": "The description applies to the boy, not to the woman ascetic.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=68",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:15",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "15",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-restraint",
+    "summary": "Dushyanta's hesitation to inquire about another man's wife.",
+    "originalFinding": "In this dialogue he calls the conduct ignoble. The tick against D conflicts with the text.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=68",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:16",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "16",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-valmiki",
+    "summary": "The poet traditionally called Adikavi.",
+    "originalFinding": "Valmiki, author of the Ramayana, is the poet named by this title.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=82",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:17",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "17",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-sita-speaking",
+    "summary": "Sita's epithet for pleasant speech.",
+    "originalFinding": "In verse 13 Vaidehi, that is Sita, is the pleasant speaker.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=82",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:18",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "18",
+    "marks": 1,
+    "page": 4,
+    "topic": "tls-sita-fate",
+    "summary": "Sita's explanation of sharing Rama's fate.",
+    "originalFinding": "The answer is her husband. This is Sita's stated argument in the narrative.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=83",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:19",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "19",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-leaf-bed",
+    "summary": "A leaf bed during forest life.",
+    "originalFinding": "The text contrasts a bed of leaves with the comforts of the palace.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=83",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:20",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "20",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-rama-message",
+    "summary": "The speaker whose words sadden Sita.",
+    "originalFinding": "Rama directly tells Sita about his exile. Dasharatha issued the order but is not speaking to her here.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=83",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:21",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "21",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-yaksha-murkha",
+    "summary": "Paired terms in Yudhishthira's textual response.",
+    "originalFinding": "Verse 12 associates nastika with murkha. The question concerns that verse.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=90",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:22",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "22",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-yaksha-poverty",
+    "summary": "Poverty metaphor in the literary dialogue.",
+    "originalFinding": "Verse 4 uses this figurative description of a poor person, not a statement of human worth.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "D",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=90",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:23",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "23",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-yaksha-physician",
+    "summary": "The friend of the sick person.",
+    "originalFinding": "The person named is a physician, not the gift mentioned in the answer to a different part of the verse.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=90",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:24",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "24",
+    "marks": 1,
+    "page": 5,
+    "topic": "tls-yaksha-contentment",
+    "summary": "The householder who rejoices.",
+    "originalFinding": "Along with freedom from debt, verse 14 mentions living at home, apravasi.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=91",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:25",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "25",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-yaksha-greed",
+    "summary": "Greed likened to an unending illness.",
+    "originalFinding": "Verse 10 calls greed the unending disease and anger the difficult enemy.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "answerSource": "https://osepa.odisha.gov.in/upload/ebooks/CLASS-X/95%20-%20OD_SANSKRIT_SANSKRITLANGUAGE_CLASS10_TERM1.pdf#page=90",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:26",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "26",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-visarga-r",
+    "summary": "Visarga after i before a vowel.",
+    "originalFinding": "B retains the full word anantaka and supplies r between the two vowels. C drops a syllable.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:27",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "27",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-a-i-guna",
+    "summary": "Combining final a with initial i by guna.",
+    "originalFinding": "The printed example gives nedanim. Short a plus i yields e, whereas C has a long i.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:28",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "28",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-visarga-avagraha",
+    "summary": "Visarga with an initial short a.",
+    "originalFinding": "The correct form has o and avagraha before tra.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:29",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "29",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-vowel-split",
+    "summary": "Splitting a long a into the two meaningful words.",
+    "originalFinding": "The quoted material requires yasya plus arthah. The superficially similar option C starts its second word with long a.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:30",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "30",
+    "marks": 1,
+    "page": 6,
+    "topic": "tls-au-av",
+    "summary": "Changing final au to av before a vowel.",
+    "originalFinding": "The dual dvau plus api gives dvavapi.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:31",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "31",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-agent-passive",
+    "summary": "Instrumental marking of the passive agent.",
+    "originalFinding": "The underlined tena expresses the agent in the passive construction, not accompaniment.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:32",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "32",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-nominative-subject",
+    "summary": "Nominative of the subject in an equational sentence.",
+    "originalFinding": "Prithivi is the subject and mata the predicate nominative.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:33",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "33",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-ruc-dative",
+    "summary": "Specific dative construction with ruch.",
+    "originalFinding": "The rule naming the verb is the most precise. The broader sampradana description in A can also apply.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "keyNote": "The printed choices include both the specific rule for ruch and its general case category. Practice expressly asks for the specific rule.",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:34",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "34",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-krte-gen",
+    "summary": "Genitive with krite.",
+    "originalFinding": "Daridranam is genitive plural, governed here by krite.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:35",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "35",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-report-dative",
+    "summary": "Dative recipient of a report.",
+    "originalFinding": "The purpose-specific answer is the dative of notification. The teacher is also the semantic recipient.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "keyNote": "The printed alternatives include the specific use and a general recipient category; the independent exercise asks about the role of the teacher.",
+    "reviewStatus": "qualified"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:36",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "36",
+    "marks": 1,
+    "page": 7,
+    "topic": "tls-instrument-compound",
+    "summary": "Instrumental expansion of a compound meaning afflicted by hunger.",
+    "originalFinding": "The regular expansion is kshudhaya artah. The instrumental option C prints ritah in both scripts.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "keyNote": "The instrumental is present in C but its second word is misprinted. The other three choices have the wrong case.",
+    "reviewStatus": "ungradeable"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:37",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "37",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-possession-compound",
+    "summary": "Genitive expansion for one's two sons.",
+    "originalFinding": "The conventional case expansion is mama putrau. Madiyau putrau is an adjectival paraphrase.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:38",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "38",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-karmadharaya",
+    "summary": "Classifying an adjective and noun referring to one entity.",
+    "originalFinding": "Divya qualifies purusha. The two members refer to the same person, so it is karmadharaya.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:39",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "39",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-kind-speaker",
+    "summary": "A feminine compound denoting a speaker.",
+    "originalFinding": "A woman who speaks pleasantly is priyavadini; the form must denote the speaker and be feminine.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:40",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "40",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-jagat-gen",
+    "summary": "Genitive singular of a jagat compound.",
+    "originalFinding": "The clue tasya demands pranijagatah. Jagati is the locative, jagata the instrumental.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:41",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "41",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-in-feminine",
+    "summary": "Feminine derived from the stem tapasvin.",
+    "originalFinding": "Tapasvini is the directly derived feminine form.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:42",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "42",
+    "marks": 1,
+    "page": 8,
+    "topic": "tls-queen",
+    "summary": "Feminine of the royal title.",
+    "originalFinding": "Rajni means queen; rajani, the marked option, means night.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:43",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "43",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-feminine-participle",
+    "summary": "Feminine of the present participle of wishing.",
+    "originalFinding": "The feminine nominative singular is ichchhanti with a long final i.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:44",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "44",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-guru-feminine",
+    "summary": "Feminine inflection of guru.",
+    "originalFinding": "The derived feminine shown among the choices is gurvi.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:45",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "45",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-manava-feminine",
+    "summary": "Feminine directly derived from manava.",
+    "originalFinding": "Manavi preserves the specified stem. Manushi is derived from a different stem.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:46",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "46",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-dha-hita",
+    "summary": "Recognising dha behind hita in a prefixed derivative.",
+    "originalFinding": "Abhihitam is abhi plus dha plus kta, not the root marked by hand.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:47",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "47",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-kta-result",
+    "summary": "Past participle of labh.",
+    "originalFinding": "The form labdhah is derived with kta. The tick for lyap does not yield that form.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:48",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "48",
+    "marks": 1,
+    "page": 9,
+    "topic": "tls-shatr-present",
+    "summary": "Present participle formed with shatr.",
+    "originalFinding": "Bhramatah is an inflected form of the present participle in the derivation requested.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "C",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:49",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "49",
+    "marks": 1,
+    "page": 10,
+    "topic": "tls-lok-lyap",
+    "summary": "Root of the prefixed absolutive vilokya.",
+    "originalFinding": "The root is lok, associated with seeing.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "B",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "sanskrit-tlh-tls-11-set-a-2024:TLS:50",
+    "paper": "sanskrit-tlh-tls-11-set-a-2024",
+    "number": "50",
+    "marks": 1,
+    "page": 10,
+    "topic": "tls-infinitive",
+    "summary": "Infinitive of sah.",
+    "originalFinding": "The suffix required for sodhum is tumun.",
+    "optionReview": "All four printed options and the stem were read against the source scan.",
+    "answerKey": "A",
+    "reviewStatus": "checked"
   }
 ]

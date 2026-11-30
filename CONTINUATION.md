@@ -9,15 +9,15 @@ The chapter inventory follows the board’s seven subject pages. Counts measure 
 | MTH | 231 | 200 | 88 | 143 | 68 | 13 | 13 |
 | GSC | 241 | 200 | 135 | 106 | 70 | 20 | 20 |
 | SSC | 242 | 200 | 138 | 104 | 79 | 20 | 20 |
-| TLS | 142 | 100 | 51 | 91 | 47 | 23 | 23 |
+| TLS | 190 | 100 | 99 | 91 | 87 | 23 | 23 |
 | TLH | 181 | 100 | 93 | 88 | 78 | 19 | 19 |
-| **Total** | 1400 | 1100 | 637 | 763 | 486 | 151 | 151 |
+| **Total** | 1448 | 1100 | 685 | 763 | 526 | 151 | 151 |
 
-68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 605 historical locations have been indexed. 407 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
+68 historical-source PDFs were acquired (807 pages). 53 qualifying files contain 634 pages. 648 historical locations have been indexed. 456 distinct indexed locations have a directly linked student equivalent. Source files remain at their publishers.
 
-The underlying register contains 1 cross-year exact group, 15 specific similar families (including overlap with the exact group), and 51 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
+The underlying register contains 1 cross-year exact group, 15 specific similar families (including overlap with the exact group), and 50 granular topics observed in two or more years. Different sets in one year contribute once. Every cross-year group in this register has an authored representative in the Repetitions view. It includes the sources for every year used.
 
-310 original MCQs record an independently checked choice with no qualification. 29 carry a qualified choice and an explanation, and 16 have no single defensible choice as printed. 3 source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 486 selected exercises, 240 draw on specific eligible historical evidence and 246 are curriculum selections.
+358 original MCQs record an independently checked choice with no qualification. 31 carry a qualified choice and an explanation, and 17 have no single defensible choice as printed. 3 source keys remain unresolved. Other indexed locations include written responses and earlier page-based reviews with varying depth. A source annotation does not make an editorial answer an official board key. For revision priority, qualified, unresolved or ungradeable source items supply context only. Of the 526 selected exercises, 286 draw on specific eligible historical evidence and 240 are curriculum selections.
 
 ## Remaining historical review
 
@@ -64,7 +64,7 @@ The earlier segmentation produced 1,542 OCR candidate blocks. Blocks may span, d
 | sa2-hindi-sanskrit-ar-axr-10-11-set-a-2023 | 15 | 10 | 2, 9 | Review p. 3, then recheck partial pages |
 | sa2-odia-ar-01-flo-set-c-2023 | 8 | 4 | 2 | Review p. 3, then recheck partial pages |
 | sa2-social-science-ar-17-ssc-set-c-2023 | 15 | 1 | 2 | Review p. 3, then recheck partial pages |
-| sanskrit-tlh-tls-11-set-a-2024 | 10 | 7 | 2, 3 | Review p. 4, then recheck partial pages |
+| sanskrit-tlh-tls-11-set-a-2024 | 10 | 50 | 2, 3, 4, 5, 6, 7, 8, 9, 10 | All printed items 1 to 50 indexed |
 | science-general-ar-16-gsc-set-b-2024 | 14 | 6 | 2, 3 | Review p. 4, then recheck partial pages |
 | science-general-gsc-ar-axr-15-set-a-2025 | 14 | 2 | 2 | Review p. 3, then recheck partial pages |
 | science-general-gsc-ar-axr-15-set-b-2025 | 14 | 2 | 2 | Review p. 3, then recheck partial pages |
@@ -84,6 +84,8 @@ The 2024 English Set C objective booklet now has all 50 numbered locations. The 
 Both parts of the 2026 Social Science Set D objective booklet have been checked from the scan. All 50 numbers have student equivalents. Defective printed options, regional context and later factual corrections have individual notes. The 2024 Hindi Set A objective booklet also has 50 cited student equivalents. Number, case, time expressions and tense items with multiple readings carry an annotation. Hindi literary answers were cross-checked against Hindi Saurabh.
 
 All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked. The file records the original number and page in each set, including re-ordered items used to decipher faint signs and figures. They represent one examination year. The question about an authority for following distance still needs a textbook attribution. The inventory covers questions 1 to 50 in each booklet, while the archive PDFs omit the final printed page after the questions.
+
+The 2024 Sanskrit Set A objective booklet has 50 checked numbered locations. The literature answers cite specific pages of the prescribed Sanskrit reader. The 2024 and 2025 questions about the basis of life both test air (different option positions). The printed expansion of the hunger compound at 2024 question 36 has no fully correct choice. Questions 33 and 35 offer overlapping case descriptions.
 
 ## Chapter coverage
 
@@ -217,29 +219,29 @@ All 150 printed locations in Mathematics 2025 Sets A, B and D have been checked.
 | TLH | विलोम और पर्यायवाची | 9 | exam |
 | TLH | जननी जन्मभूमि | 6 | exam |
 | TLH | उपसर्ग और प्रत्यय | 10 | exam |
-| TLS | सुशिष्यः उपमन्युः | 5 | exam |
-| TLS | शिशुवात्सल्यम् | 4 | exam |
+| TLS | सुशिष्यः उपमन्युः | 8 | exam |
+| TLS | शिशुवात्सल्यम् | 7 | exam |
 | TLS | असाध्यसाधनम् | 4 | exam |
 | TLS | सन्निमित्ते वरं त्यागः | 4 | exam |
 | TLS | बुद्धिर्यस्य बलं तस्य | 4 | exam |
-| TLS | स्त्रीप्रत्ययाः | 7 | exam |
+| TLS | स्त्रीप्रत्ययाः | 12 | exam |
 | TLS | अनुवादः | 10 | exam |
-| TLS | सन्धिः | 11 | exam |
-| TLS | कारकविभक्तिः | 12 | exam |
-| TLS | सिंहशृगालशिशुकथा | 6 | exam |
-| TLS | सीतायाः वनगमनम् | 6 | exam |
+| TLS | सन्धिः | 16 | exam |
+| TLS | कारकविभक्तिः | 17 | exam |
+| TLS | सिंहशृगालशिशुकथा | 8 | exam |
+| TLS | सीतायाः वनगमनम् | 11 | exam |
 | TLS | यशोदेहेन जीवति | 4 | exam |
 | TLS | हीराकुदबन्धः | 9 | exam |
-| TLS | समासः | 9 | exam |
-| TLS | युधिष्ठिरयक्षसंवादः | 6 | exam |
-| TLS | भौतिकं पर्यावरणम् | 8 | exam |
-| TLS | स्वामी विवेकानन्दः | 6 | exam |
+| TLS | समासः | 14 | exam |
+| TLS | युधिष्ठिरयक्षसंवादः | 11 | exam |
+| TLS | भौतिकं पर्यावरणम् | 10 | exam |
+| TLS | स्वामी विवेकानन्दः | 9 | exam |
 | TLS | परबुद्धिर्भयङ्करी | 4 | exam |
 | TLS | सर्वंसहा | 3 | exam |
 | TLS | किं फलमस्ति दानस्य? | 3 | exam |
 | TLS | अहिंसाचरणम् | 3 | exam |
 | TLS | अस्माकं राष्ट्रियः ध्वजः | 4 | exam |
-| TLS | कृदन्ताः | 10 | exam |
+| TLS | कृदन्ताः | 15 | exam |
 
 ## Continuation priorities
 

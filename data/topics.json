@@ -1358,5 +1358,250 @@
     "subject": "MTH",
     "chapter": "ପରିମିତି",
     "topic": "External area of two equal cylinders joined at a base"
+  },
+  "tls-sight": {
+    "subject": "TLS",
+    "chapter": "सुशिष्यः उपमन्युः",
+    "topic": "Restoration of sight in Upamanyu's story"
+  },
+  "tls-boon": {
+    "subject": "TLS",
+    "chapter": "सुशिष्यः उपमन्युः",
+    "topic": "Recipient of the teacher's blessing of knowledge"
+  },
+  "tls-well": {
+    "subject": "TLS",
+    "chapter": "सुशिष्यः उपमन्युः",
+    "topic": "Exact place into which Upamanyu fell"
+  },
+  "tls-jackal-rescue": {
+    "subject": "TLS",
+    "chapter": "सिंहशृगालशिशुकथा",
+    "topic": "Animal that brought the jackal cub home"
+  },
+  "tls-jackal-duty": {
+    "subject": "TLS",
+    "chapter": "सिंहशृगालशिशुकथा",
+    "topic": "Refusing a wrongful act in peril"
+  },
+  "tls-elephant-flight": {
+    "subject": "TLS",
+    "chapter": "सिंहशृगालशिशुकथा",
+    "topic": "The cub's reaction to an elephant"
+  },
+  "tls-earth-descent": {
+    "subject": "TLS",
+    "chapter": "स्वामी विवेकानन्दः",
+    "topic": "Earth as the destination of the great souls"
+  },
+  "tls-narendra-curious": {
+    "subject": "TLS",
+    "chapter": "स्वामी विवेकानन्दः",
+    "topic": "Narendra's thirst for knowledge in childhood"
+  },
+  "tls-human-dharma": {
+    "subject": "TLS",
+    "chapter": "स्वामी विवेकानन्दः",
+    "topic": "The message Vivekananda spread according to the prescribed lesson"
+  },
+  "tls-earth-prakriti": {
+    "subject": "TLS",
+    "chapter": "भौतिकं पर्यावरणम्",
+    "topic": "The element called prakriti in the lesson"
+  },
+  "tls-gita-food": {
+    "subject": "TLS",
+    "chapter": "भौतिकं पर्यावरणम्",
+    "topic": "Source of the verse on food and living beings"
+  },
+  "tls-count-teeth": {
+    "subject": "TLS",
+    "chapter": "शिशुवात्सल्यम्",
+    "topic": "Identity of the child counting teeth"
+  },
+  "tls-puru-lineage": {
+    "subject": "TLS",
+    "chapter": "शिशुवात्सल्यम्",
+    "topic": "The child's Puru lineage"
+  },
+  "tls-restraint": {
+    "subject": "TLS",
+    "chapter": "शिशुवात्सल्यम्",
+    "topic": "Dushyanta's hesitation to inquire about another man's wife"
+  },
+  "tls-valmiki": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "The poet traditionally called Adikavi"
+  },
+  "tls-sita-speaking": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "Sita's epithet for pleasant speech"
+  },
+  "tls-sita-fate": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "Sita's explanation of sharing Rama's fate"
+  },
+  "tls-leaf-bed": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "A leaf bed during forest life"
+  },
+  "tls-rama-message": {
+    "subject": "TLS",
+    "chapter": "सीतायाः वनगमनम्",
+    "topic": "The speaker whose words sadden Sita"
+  },
+  "tls-yaksha-murkha": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "Paired terms in Yudhishthira's textual response"
+  },
+  "tls-yaksha-poverty": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "Poverty metaphor in the literary dialogue"
+  },
+  "tls-yaksha-physician": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "The friend of the sick person"
+  },
+  "tls-yaksha-contentment": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "The householder who rejoices"
+  },
+  "tls-yaksha-greed": {
+    "subject": "TLS",
+    "chapter": "युधिष्ठिरयक्षसंवादः",
+    "topic": "Greed likened to an unending illness"
+  },
+  "tls-visarga-r": {
+    "subject": "TLS",
+    "chapter": "सन्धिः",
+    "topic": "Visarga after i before a vowel"
+  },
+  "tls-a-i-guna": {
+    "subject": "TLS",
+    "chapter": "सन्धिः",
+    "topic": "Combining final a with initial i by guna"
+  },
+  "tls-visarga-avagraha": {
+    "subject": "TLS",
+    "chapter": "सन्धिः",
+    "topic": "Visarga with an initial short a"
+  },
+  "tls-vowel-split": {
+    "subject": "TLS",
+    "chapter": "सन्धिः",
+    "topic": "Splitting a long a into the two meaningful words"
+  },
+  "tls-au-av": {
+    "subject": "TLS",
+    "chapter": "सन्धिः",
+    "topic": "Changing final au to av before a vowel"
+  },
+  "tls-agent-passive": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Instrumental marking of the passive agent"
+  },
+  "tls-nominative-subject": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Nominative of the subject in an equational sentence"
+  },
+  "tls-ruc-dative": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Specific dative construction with ruch"
+  },
+  "tls-krte-gen": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Genitive with krite"
+  },
+  "tls-report-dative": {
+    "subject": "TLS",
+    "chapter": "कारकविभक्तिः",
+    "topic": "Dative recipient of a report"
+  },
+  "tls-instrument-compound": {
+    "subject": "TLS",
+    "chapter": "समासः",
+    "topic": "Instrumental expansion of a compound meaning afflicted by hunger"
+  },
+  "tls-possession-compound": {
+    "subject": "TLS",
+    "chapter": "समासः",
+    "topic": "Genitive expansion for one's two sons"
+  },
+  "tls-karmadharaya": {
+    "subject": "TLS",
+    "chapter": "समासः",
+    "topic": "Classifying an adjective and noun referring to one entity"
+  },
+  "tls-kind-speaker": {
+    "subject": "TLS",
+    "chapter": "समासः",
+    "topic": "A feminine compound denoting a speaker"
+  },
+  "tls-jagat-gen": {
+    "subject": "TLS",
+    "chapter": "समासः",
+    "topic": "Genitive singular of a jagat compound"
+  },
+  "tls-in-feminine": {
+    "subject": "TLS",
+    "chapter": "स्त्रीप्रत्ययाः",
+    "topic": "Feminine derived from the stem tapasvin"
+  },
+  "tls-queen": {
+    "subject": "TLS",
+    "chapter": "स्त्रीप्रत्ययाः",
+    "topic": "Feminine of the royal title"
+  },
+  "tls-feminine-participle": {
+    "subject": "TLS",
+    "chapter": "स्त्रीप्रत्ययाः",
+    "topic": "Feminine of the present participle of wishing"
+  },
+  "tls-guru-feminine": {
+    "subject": "TLS",
+    "chapter": "स्त्रीप्रत्ययाः",
+    "topic": "Feminine inflection of guru"
+  },
+  "tls-manava-feminine": {
+    "subject": "TLS",
+    "chapter": "स्त्रीप्रत्ययाः",
+    "topic": "Feminine directly derived from manava"
+  },
+  "tls-dha-hita": {
+    "subject": "TLS",
+    "chapter": "कृदन्ताः",
+    "topic": "Recognising dha behind hita in a prefixed derivative"
+  },
+  "tls-kta-result": {
+    "subject": "TLS",
+    "chapter": "कृदन्ताः",
+    "topic": "Past participle of labh"
+  },
+  "tls-shatr-present": {
+    "subject": "TLS",
+    "chapter": "कृदन्ताः",
+    "topic": "Present participle formed with shatr"
+  },
+  "tls-lok-lyap": {
+    "subject": "TLS",
+    "chapter": "कृदन्ताः",
+    "topic": "Root of the prefixed absolutive vilokya"
+  },
+  "tls-infinitive": {
+    "subject": "TLS",
+    "chapter": "कृदन्ताः",
+    "topic": "Infinitive of sah"
   }
 }

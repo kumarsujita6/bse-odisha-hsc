@@ -28,7 +28,7 @@ Research snapshot, 30 November 2026. The register tracks all seven subjects from
 | Mathematics | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 185 | 231 |
 | General Science | 2018, 2024, 2025, 2026 | 2018, 2024, 2025, 2026 | 78 | 241 |
 | Social Science | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 63 | 242 |
-| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 21 | 142 |
+| Sanskrit | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 64 | 190 |
 | Hindi | 2018, 2023, 2024, 2025, 2026 | 2018, 2023, 2024, 2025, 2026 | 70 | 181 |
 
 ## Extraction and remaining verification
@@ -84,7 +84,7 @@ Every row links to its publisher or catalogue. A zero in the checked column mean
 | 2024 | MTH | [mathematics-ar-axr-15-mth-set-d-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-ar-axr-15-mth-set-d-2024.pdf) | scan, annual | 15 | 3 |
 | 2024 | MTH | [mathematics-mth-ar-axr-15-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-mathematics-mth-ar-axr-15-set-c-2024.pdf) | scan, annual | 15 | 2 |
 | 2024 | FLO | [odia-flo-ar-01-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-odia-flo-ar-01-set-a-2024.pdf) | scan, annual | 7 | 4 |
-| 2024 | TLS | [sanskrit-tlh-tls-11-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.pdf) | scan, annual | 10 | 7 |
+| 2024 | TLS | [sanskrit-tlh-tls-11-set-a-2024](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-sanskrit-tlh-tls-11-set-a-2024.pdf) | scan, annual | 10 | 50 |
 | 2024 | GSC | [science-general-ar-16-gsc-set-b-2024](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-science-general-ar-16-gsc-set-b-2024.pdf) | scan, annual | 14 | 6 |
 | 2024 | SSC | [social-science-ar-17-ssc-set-c-2024](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-social-science-ar-17-ssc-set-c-2024.pdf) | scan, annual | 14 | 4 |
 | 2023 | SSC | [hy-social-science-004-set-a-140424-2023](https://www.odishaboard.com/papers/odisha-board-class-10-hy-social-science-004-set-a-140424-2023.html) · [PDF](https://www.odishaboard.com/papers/odisha-board-class-10-hy-social-science-004-set-a-140424-2023.pdf) | excluded, Half-yearly examination printed on the cover. | 4 |  |
